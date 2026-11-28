@@ -173,9 +173,9 @@ delete. markers, perform and punch keep their data inside the tape: they follow 
 tape views 1 replaces the [lanes 87 pre-release](https://github.com/hasis/field-packs-releases/releases/tag/lanes-87-experimental):
 copy its three files over the old ones.
 
-## themes SDK 1: make your own look
+### themes SDK 1: make your own look
 
-`themes-sdk-1.zip` holds everything you need to build your own look for the tape screen, the PERFORM face and the mixer. Not a fan of CONSOLE or 89MPH? Make your own.
+The tape views 1 release also has `themes-sdk-1.zip`. It holds everything you need to build your own look for the tape screen, the PERFORM face and the mixer. Not a fan of CONSOLE or 89MPH? Make your own.
 
 - `docs/THEMES-DEV-GUIDE.md` is the developer guide.
 - `theme_hello` is a small walkthrough theme with its host test.

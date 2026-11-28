@@ -1,6 +1,6 @@
 # Changelog
 
-## themes SDK 1, 2026-11-28
+## themes SDK 1 (added to the tape views 1 release), 2026-11-28
 
 `themes-sdk-1.zip` is a kit for building your own look for the themes host (themes 12). It contains:
 
