@@ -173,6 +173,19 @@ delete. markers, perform and punch keep their data inside the tape: they follow 
 tape views 1 replaces the [lanes 87 pre-release](https://github.com/hasis/field-packs-releases/releases/tag/lanes-87-experimental):
 copy its three files over the old ones.
 
+## themes SDK 1: make your own look
+
+`themes-sdk-1.zip` holds everything you need to build your own look for the tape screen, the PERFORM face and the mixer. Not a fan of CONSOLE or 89MPH? Make your own.
+
+- `docs/THEMES-DEV-GUIDE.md` is the developer guide.
+- `theme_hello` is a small walkthrough theme with its host test.
+- The two stock looks are fuller examples.
+- The themes host and its API come with the headers it reads.
+
+You build with Faust's [open-field](https://github.com/LaP0573/open-field) toolchain (`OPEN_FIELD=... bash tools/build_pack.sh theme_hello`). The host tests run on a computer, with no unit needed.
+
+The SDK is **themes 12**. Build `themes.pack` from it together with your look, and install both. tape views 1 ships themes 11 and its looks, so don't mix those with SDK builds.
+
 ## Install
 
 1. **Requirements:** an OP-1 Field on **OS 1.7.3** (the +0 and +1 releases both work) with open-field installed by Faust's install page

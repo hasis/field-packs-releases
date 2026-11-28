@@ -1,5 +1,17 @@
 # Changelog
 
+## themes SDK 1, 2026-11-28
+
+`themes-sdk-1.zip` is a kit for building your own look for the themes host (themes 12). It contains:
+
+- the developer guide;
+- `theme_hello`, a walkthrough theme;
+- the sources of 89MPH and CONSOLE;
+- the host with its API and drawing kit, and the headers of lanes, markers, perform and punch that it reads;
+- the build and test scripts.
+
+theme_hello, both looks and the host build, and the host tests pass, from the zip alone against Faust's stock open-field. Build `themes.pack` from the SDK together with your look; tape views 1's themes 11 and its looks don't mix with SDK builds.
+
 ## fx 1.4, 2026-11-27
 
 A hotfix: **snowtrain 24**. Changing a tape track's wagon (for example a delay to another effect, or to none) could buzz
