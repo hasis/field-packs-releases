@@ -13,7 +13,7 @@ both there the loader runs the earlier file by name, `autotune.pack`, and leaves
 earlier pack offers the same name"). Sounds that use the effect `tune` keep it: the effect's name did not change. The
 page's settings last for the session anyway, so nothing is lost.
 
-Version 29, level 8, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) with open-field 0.24 (base 42) with loader N1 or N2, or an older base from 38.
+Version 30, level 8, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) with open-field 0.24 (base 42) with loader N1 or N2, or an older base from 38.
 
 ## Screenshots
 

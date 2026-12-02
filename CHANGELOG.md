@@ -1,5 +1,10 @@
 # Changelog
 
+## fx 1.5.1, 2026-12-02
+
+TUNE 30: MONITOR switched the input the wrong way round (a live input went off, an off input stayed off). Fixed.
+wagons 23 is fx 1.5's file.
+
 ## fx 1.5, 2026-12-02
 
 **wagons 23** and TUNE 29 (fx 1.3's file); **snowtrain is retired**: delete `snowtrain.pack`. The effects ride Faust's
