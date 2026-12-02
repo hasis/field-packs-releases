@@ -3,24 +3,20 @@
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
 hasis. This repository holds the released pack files only (no sources). Six releases:
 
-## fx 1.4: three effect packs
+## fx 1.5: effect packs
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [snowtrain](packs/snowtrain/README.md) | A light fx train: on each synth and drum sound, TE's T3 effect plus three pack effects as wagons; trains on tape tracks too. Presets. A click on a pack effect's wagon opens its values page. | 24 |
-| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 18 |
+| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 23 |
 | [TUNE](packs/tune/README.md) (`tune.pack`) | Pitch correction on the live input (shift + HELP) with harmonies, and a TUNE effect. | 29 |
 
-**Upgrading from fx 1.3: copy the new `snowtrain.pack` over the old one.** fx 1.4 is a hotfix: changing a tape track's wagon (for example a delay to another effect, or to none) could buzz loudly and restart or freeze the unit. wagons 18 and TUNE 29 are fx 1.3's files.
+**Upgrading from fx 1.4: copy the new `wagons.pack` over the old one.** wagons 23: BEIGNET at under half the cycles and GATE at a quarter, the same sound bit for bit; BOOST's budget 36,000 cycles; the effect pages are made when first shown (a faster start, less memory); BEIGNET's blank page fixed. TUNE 29 is fx 1.3's file.
 
-Upgrading from fx 1.2: also copy `wagons.pack` and delete `beignet.pack` (BEIGNET now lives in wagons; saved sounds and presets keep working).
+**snowtrain is retired** (December 2026; the fx 1.4 zip still holds snowtrain 24, fx 1.5 has none): delete `snowtrain.pack` from the unit. The effects ride Faust's fx train (the wagons pack's effects on its wagons) and the T3 effect list of each sound and the master.
+
+Upgrading from fx 1.2: copy `wagons.pack` and delete `beignet.pack` (BEIGNET now lives in wagons; saved sounds and presets keep working).
 
 GATE, FREEZE and TUNE follow CHERD's chord when CHERD is installed.
-
-| snowtrain | |
-| --- | --- |
-| ![the train](docs/screens/snowtrain-train.png) | ![a wagon's values](docs/screens/snowtrain-values.png) |
-| ![presets](docs/screens/snowtrain-presets.png) | |
 
 | BEIGNET (in wagons) | TUNE |
 | --- | --- |
@@ -57,7 +53,7 @@ on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quic
 ## engines 2: lilith, the clarinet and boarder, synth engines
 
 Three engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
-open-field's engine interface, so TE's T3 effect, snowtrain and fx train apply to them directly, as to TE's own engines.
+open-field's engine interface, so TE's T3 effect and fx train apply to them directly, as to TE's own engines.
 TE's velocity sets lilith's loudness; TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
 
 | Pack | What it does | Version |
@@ -173,25 +169,12 @@ delete. markers, perform and punch keep their data inside the tape: they follow 
 tape views 1 replaces the [lanes 87 pre-release](https://github.com/hasis/field-packs-releases/releases/tag/lanes-87-experimental):
 copy its three files over the old ones.
 
-### themes SDK 1: make your own look
-
-The tape views 1 release also has `themes-sdk-1.zip`. It holds everything you need to build your own look for the tape screen, the PERFORM face and the mixer. Not a fan of CONSOLE or 89MPH? Make your own.
-
-- `docs/THEMES-DEV-GUIDE.md` is the developer guide.
-- `theme_hello` is a small walkthrough theme with its host test.
-- The two stock looks are fuller examples.
-- The themes host and its API come with the headers it reads.
-
-You build with Faust's [open-field](https://github.com/LaP0573/open-field) toolchain (`OPEN_FIELD=... bash tools/build_pack.sh theme_hello`). The host tests run on a computer, with no unit needed.
-
-The SDK is **themes 12**. Build `themes.pack` from it together with your look, and install both. tape views 1 ships themes 11 and its looks, so don't mix those with SDK builds.
-
 ## Install
 
 1. **Requirements:** an OP-1 Field on **OS 1.7.3** (the +0 and +1 releases both work) with open-field installed by Faust's install page
    (it puts the loader and `base.pack` on the unit; open-field's `docs/guide.md`): open-field 0.24 (base 42) with
    loader N1 or N2, or an older base from 38. Nothing else. The packs are built with open-field's stock tools.
-2. Download `fx-1.4.zip`, `cherd-57.zip`, `recstart-13.zip`, `engines-2.zip`, `vu-36.zip` and / or `tape-views-1.zip` from this repository's **Releases** and unzip it (check the files
+2. Download `fx-1.5.zip`, `cherd-57.zip`, `recstart-13.zip`, `engines-2.zip`, `vu-36.zip` and / or `tape-views-1.zip` from this repository's **Releases** and unzip it (check the files
    against `SHA256SUMS` if you like); each zip's own README.md says what is in it. Or take the `.pack` files from
    [`packs/`](packs) here.
 3. Put the unit into disk mode and copy the `.pack` files into the unit's folder **`packs`** (in the bootloader's drive
@@ -200,8 +183,7 @@ The SDK is **themes 12**. Build `themes.pack` from it together with your look, a
 
 Or, once the packs are listed there, tick them on Faust's install page ([catalog.json](catalog.json) holds the entries).
 **If something goes wrong:** hold **HELP** while you switch the unit on and no pack loads; then delete the file that
-misbehaves. **snowtrain and fx train cannot run together:** take fx train off, or the loader keeps fx train and leaves
-snowtrain out.
+misbehaves.
 
 How to play them: **[the Player's Guide](docs/PLAYERS-GUIDE.md)** and each pack's README.
 

@@ -24,12 +24,12 @@ no code was taken from the paper's authors or from any other effect.
 
 **open-field.** Every pack is a pack for [open-field](https://github.com/LaP0573/open-field) by Faust (LaP0573): its
 base, loader, pack format and build tools make these packs possible (MIT). The packs here were built with its stock
-tools (vu.pack, lanes.pack, themes.pack and miditracks.pack with our fork of them at base 34, which adds
-the look and theme lists by name and files per tape; on Faust's stock base those asks are left aside).
+tools (vu.pack, lanes.pack, themes.pack and miditracks.pack with tools that add option words and files per tape,
+open-field PRs #56 / #55, pending; on a base without them those asks are left aside).
 
 **Not included.** No Teenage Engineering firmware, firmware bytes or unit files are in these packs or this repository.
 
-**Whose work this is.** Every pack here was written by hasis: the effects (snowtrain, the wagons BOOST, GATE, FREEZE,
+**Whose work this is.** Every pack here was written by hasis: the effects (the wagons BOOST, GATE, FREEZE,
 TAPE, JUNEAUX and ROTARY, BEIGNET, TUNE's page and harmonies), the engines (lilith, the clarinet, boarder), CHERD,
 recstart, seqx and seqbank (and the patterns in seqbank's banks, written for it; no copied melodies), the tape views (lanes, themes and its looks 89MPH and CONSOLE, perform, punch, markers, miditracks;
 the punch-in effects and the looks' art are our own, no code taken from any effect, DJ mixer or console), vu and its

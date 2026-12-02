@@ -1,16 +1,19 @@
 # Changelog
 
-## themes SDK 1 (added to the tape views 1 release), 2026-11-28
+## fx 1.5, 2026-12-02
 
-`themes-sdk-1.zip` is a kit for building your own look for the themes host (themes 12). It contains:
+**wagons 23** and TUNE 29 (fx 1.3's file); **snowtrain is retired**: delete `snowtrain.pack`. The effects ride Faust's
+fx train (the wagons pack's effects on its wagons) and the T3 effect list of each sound and the master. In wagons since
+fx 1.4's 18:
 
-- the developer guide;
-- `theme_hello`, a walkthrough theme;
-- the sources of 89MPH and CONSOLE;
-- the host with its API and drawing kit, and the headers of lanes, markers, perform and punch that it reads;
-- the build and test scripts.
+- 19: TAPE's soft clip costs less.
+- 20: the effect pages are made the first time each is shown: a faster start and less memory for the session.
+- 21: BEIGNET's page no longer stays blank (issue #54).
+- 22: BEIGNET at under half the cycles, the same sound bit for bit.
+- 23: GATE at a quarter of the cycles, the same sound bit for bit (on the unit: about 3,000 cycles a block, 8,900 at
+  most; wagons 22 took 13,800 / 27,800). BOOST declares 36,000 cycles (was 30,000).
 
-theme_hello, both looks and the host build, and the host tests pass, from the zip alone against Faust's stock open-field. Build `themes.pack` from the SDK together with your look; tape views 1's themes 11 and its looks don't mix with SDK builds.
+Upgrade: copy `wagons.pack` over the old one.
 
 ## fx 1.4, 2026-11-27
 

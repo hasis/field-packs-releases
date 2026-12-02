@@ -1,33 +1,5 @@
 [
   {
-    "id": "snowtrain",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "effects"
-    ],
-    "description": "A light fx train: TE's T3 effect plus three pack effects as wagons on every sound, trains on tape tracks, presets. Not beside fx train.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/snowtrain.pack",
-    "follow": "main",
-    "version": 24,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "snowtrain",
-        "place": "snowtrain"
-      },
-      {
-        "name": "snow tracks",
-        "place": "snowtracks"
-      }
-    ],
-    "picture": {
-      "path": "packs/snowtrain/picture.png"
-    }
-  },
-  {
     "id": "wagons",
     "author": "hasis",
     "status": "listed",
@@ -39,7 +11,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/wagons.pack",
     "follow": "main",
-    "version": 18,
+    "version": 23,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -50,31 +22,6 @@
     ],
     "picture": {
       "path": "packs/wagons/picture.png"
-    }
-  },
-  {
-    "id": "beignet",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "effects",
-      "mixer"
-    ],
-    "description": "BEIGNET, a mastering sweetener for the master slot: glue, tone, width, loud and a -1 dBFS limiter; presets.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/beignet.pack",
-    "follow": "main",
-    "version": 2,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "beignet",
-        "place": "beignet"
-      }
-    ],
-    "picture": {
-      "path": "packs/beignet/picture.png"
     }
   },
   {
@@ -103,7 +50,7 @@
     "categories": [
       "tape"
     ],
-    "description": "recstart: with REC held on a stopped tape, the first sound over TE's input THRESHOLD starts the take. For an MPC or gear on line in.",
+    "description": "recstart: with REC held or armed on a stopped tape, the first sound over TE's THRESHOLD starts the take; armed starts on a key too.",
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/recstart.pack",
     "follow": "main",

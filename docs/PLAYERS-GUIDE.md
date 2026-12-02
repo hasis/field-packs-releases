@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.4** (snowtrain, wagons with BEIGNET, TUNE) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines 2** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart 1** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 1** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of our forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5** (wagons 23 with BEIGNET, TUNE 29; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines 2** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart 1** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 1** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of our forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -25,8 +25,6 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | Gesture | Does | Pack |
 |---|---|---|
 | T3 list | BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY, BEIGNET, TUNE | wagons, tune |
-| T3 | the train: TE's effect and three pack effects as wagons (knob N = wagon N) | snowtrain |
-| HELP on the train | snowtrain's presets | snowtrain |
 | sequencer list | CHERD | cherd |
 | shift + T1 | engine list: lilith | lilith |
 | 1st..4th turn (+ shift) on lilith | cutoff, reso, eg amt, decay (tune, mix, wave, sync) | lilith |
@@ -87,7 +85,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 **Install** open-field first (0.24, base 42, with loader N1 or N2; older bases from 38 work too), with its install page ([open-field](https://github.com/LaP0573/open-field), `docs/guide.md`). Then take the packs you want:
 
 - **With the install page's packs section**, once these packs are in its catalog.
-- **fx 1.4 / CHERD 57 / engines 2 / recstart 13 / vu 34:** download `fx-1.4.zip`, `cherd-57.zip`, `engines-2.zip`, `recstart-13.zip` or `vu-34.zip` from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). Coming from fx 1.3: replace snowtrain.pack (snowtrain 24 fixes a freeze when a tape track's wagon changes). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
+- **fx 1.5 / CHERD 57 / engines 2 / recstart 13 / vu 34:** download `fx-1.5.zip`, `cherd-57.zip`, `engines-2.zip`, `recstart-13.zip` or `vu-34.zip` from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.4 (once fx 1.5 is out): replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
 - **By hand:** put the unit into disk mode, copy the `.pack` files (from the release zip, or built) into the folder `packs`, leave disk mode, switch the unit off and on. In the bootloader's drive mode the folder is `user/pk`. To take a pack away, delete its file there.
 
 **Safe start.** Hold **HELP** while you power on. No packs load. Use this when a pack stops the unit from starting; the disk mode still shows the folder `packs`, so you can delete or replace the file.
@@ -161,50 +159,23 @@ for the unit, `user/pf/cherd/chains.bin`. Details: [MANUAL.md, chapter 10b](../p
 
 ---
 
-## 3. The fx packs: snowtrain, wagons (with BEIGNET), TUNE
+## 3. The fx packs: wagons (with BEIGNET), TUNE
 
-The **fx** release (fx 1.4): three effect packs that work together (BEIGNET, beignet.pack in fx 1.2, is in wagons
+The **fx** release (fx 1.5): effect packs that work together (BEIGNET, beignet.pack in fx 1.2, is in wagons
 18; upgrading: delete beignet.pack), on Faust's stock open-field and on ours. GATE,
 FREEZE and TUNE follow CHERD's chord when CHERD (section 2) is installed.
 
-### 3.1 snowtrain: a light fx train
+### 3.1 Where the effects ride
 
-A train on each synth and drum sound: the **locomotive** is the sound (its name and engine), **wagon 1** is TE's own T3
-effect, **wagons 2 to 4** are any pack effects on the unit (the wagons below, BEIGNET, TUNE, anyone's). The **4th knob
-is wagon 4**: knob N always acts on the wagon drawn above it.
-
-- **Open:** **T3** on a synth or drum screen (on TE's effect page too). **T3 on the train** shows TE's effect page;
-  T1, T2, T4 close the train and go on to TE.
-- **Turn** knob N: pick wagon N's effect by name (wagon 1: TE's list, written after the knob rests; wagons 2 to 4:
-  none, then every pack effect). A pick that would take the chain over its cycle budget is refused: **FULL**, and the
-  LOAD bar turns orange.
-- **Click** knob N: wagon N's values page (four gauges, the effect's own words: GATE's 1/4 .. TRNC, JUNEAUX's I / II /
-  I+II, TUNE's HARD / SMOOTH). On a values page the knobs set the values; a click or T3 goes back.
-- **Hold** knob N (0.4 s): wagon on / off. **shift + hold**: start values. **shift + click**: random values.
-- **shift + turn** (wagons 2 to 4): move the wagon along the train (the knob carries it for 0.6 s).
-- **HELP** or **shift + T3**: presets, `user/pf/snowtrain/01.txt` .. `32.txt`. 1st knob turn moves, click loads (TE's
-  effect too), shift + click saves (a full slot at the second press), HELP again goes back. Sixteen factory chains
-  land on the first start: DUB WASH, CASSETTE, GATE PMP, CHOIR, TRIAD, SPACE, CRUSH, WIDE PAD, SLAP, FREEZE, DRY+TUNE,
-  OCTAVES, RADIO, DRUM BUS, STUTTER, SURF. An effect not on the unit shows **NO PACK**.
-- **Kept** with each sound (and its presets). Nothing to set in settings.
-- **A wagon's word:** OFF, NO PACK (its pack is not on the unit), WAIT, **NO MEMORY** or **CPU OFF**. On Faust's stock
-  base these last two stay until the unit restarts: **restart the unit** (the base keeps a memory record for every
-  effect ever picked into a wagon, and its cycle guard does not switch an effect back on). snowtrain only asks for a new
-  record once the knob has rested 0.7 s, so scrolling through names is free.
-- **Tape tracks:** on the mixer, **shift + the Nth knob's click** opens track N's train (mixer key held: tracks 5-8).
-  On a track's train **T1..T4** open track 1..4's train, and the key of the track shown again its partner 5..8 (T1 on
-  track 1: track 5; again: track 1): shift + 1st click, then T1, is track 5 with no key held. Opened with keys held,
-  the train stays up when they are let go (snowtrain 22). Four of TE's effects (delay, fazer, grid, phone, punch), the same keys, presets in `user/pf/snowtracks/`, kept with
-  the tape; the mixer key goes back, then out. They need no 8 tracks, or our 8 tracks 13: with Faust's 8 tracks 11
-  they are not offered (shift + click stays the unit's).
-- **Not beside fx train:** both use the same two places in the firmware; the loader keeps fx train. Take one off.
-- The base's install question (T1 / T2) and its options page show over the train; snowtrain comes back after.
+**snowtrain is retired** (December 2026; fx 1.4's zip still holds snowtrain 24): delete `snowtrain.pack` from the
+unit. The effects ride **Faust's fx train**: the wagons pack's effects (3.2), BEIGNET and TUNE on its wagons, and in
+the T3 effect list of each synth sound, drum sound and the master. Trains per tape track in fx train are a follow-up.
 
 ### 3.2 wagons: seven effects in TE's lists
 
-Seven effects in one pack (**wagons**: the six below and BEIGNET, 3.3), plus **TUNE** from tune.pack. They show up in TE's own effect lists (T3) for every synth sound, every drum sound and the master. They save with the sound, and TE's LFOs can move them. Each one shows its own face on T3, rides snowtrain's wagons by name, and on our fx train fork (19) shows its own wagon picture (Faust's fx train, 17 and 18, draws the TE effect it rides).
+Seven effects in one pack (**wagons**: the six below and BEIGNET, 3.3), plus **TUNE** from tune.pack. They show up in TE's own effect lists (T3) for every synth sound, every drum sound and the master. They save with the sound, and TE's LFOs can move them. Each one shows its own face on T3, rides fx train's wagons, and on our fx train fork (19) shows its own wagon picture (Faust's fx train, 17 and 18, draws the TE effect it rides).
 
-On Faust's fx train 18 (the one the install page gives now) these effects, and BEIGNET, play on a wagon, but a tap on that wagon opens nothing: fx train 18 opens no pack effect's page, by its own rule. Pick the effect as the sound's own (shift + T3) or on the master to use its face; snowtrain shows a values page for the wagon.
+On Faust's fx train 18 (the one the install page gives now) these effects, and BEIGNET, play on a wagon, but a tap on that wagon opens nothing: fx train 18 opens no pack effect's page, by its own rule. Pick the effect as the sound's own (shift + T3) or on the master to use its face.
 
 | Effect | 1st knob | 2nd knob | 3rd knob | 4th knob |
 |---|---|---|---|---|
@@ -222,7 +193,7 @@ To leave an effect page, press **T3**. The knob clicks do nothing on effect page
 
 ### 3.3 BEIGNET: a mastering sweetener (wagons.pack)
 
-**BEIGNET** (in wagons.pack since wagons 18; it was beignet.pack: delete that file when upgrading, sounds and presets keep working) is a mastering sweetener for the whole mix. On the mixer, open the master effect's list (T3) and pick `beignet`. It also shows in every synth and drum sound's list. Knobs: 1st GLUE (compressor), 2nd TONE (dark to bright tilt), 3rd WIDTH (mono to x2, the lows stay mono), 4th LOUD (drive and saturation). A -1 dBFS limiter is always on. **HELP** on its page opens the presets list, as on snowtrain: 1st knob turn moves, click loads, shift + click saves (twice over a full slot), HELP or T3 goes back. Files are `user/pf/beignet/NN.txt`, with nine factory presets: PLAIN, POWDERED, GOLDEN, CRISPY, PUFFY, LOFI, CLUB, DRUM BUS, EXTRA SUGAR. The face shows the preset's name top right, with `*` once you've turned a knob away from it. T3 switches it off and on, and the page flashes `FX OFF` / `FX ON`. Its face is a beignet: puffier with GLUE, a darker crust with TONE, wider with WIDTH, more sugar with LOUD. It rides punch.
+**BEIGNET** (in wagons.pack since wagons 18; it was beignet.pack: delete that file when upgrading, sounds and presets keep working) is a mastering sweetener for the whole mix. On the mixer, open the master effect's list (T3) and pick `beignet`. It also shows in every synth and drum sound's list. Knobs: 1st GLUE (compressor), 2nd TONE (dark to bright tilt), 3rd WIDTH (mono to x2, the lows stay mono), 4th LOUD (drive and saturation). A -1 dBFS limiter is always on. **HELP** on its page opens the presets list: 1st knob turn moves, click loads, shift + click saves (twice over a full slot), HELP or T3 goes back. Files are `user/pf/beignet/NN.txt`, with nine factory presets: PLAIN, POWDERED, GOLDEN, CRISPY, PUFFY, LOFI, CLUB, DRUM BUS, EXTRA SUGAR. The face shows the preset's name top right, with `*` once you've turned a knob away from it. T3 switches it off and on, and the page flashes `FX OFF` / `FX ON`. Its face is a beignet: puffier with GLUE, a darker crust with TONE, wider with WIDTH, more sugar with LOUD. It rides punch.
 
 ### 3.4 TUNE: pitch correction (tune.pack)
 
@@ -261,7 +232,7 @@ detail.
 - **Sounds:** acid, bass, brass, funk bass, glide lead, prog lead, seq bass, squelch, sync, tortoise, in
   `user/synth_presets/lilith/`. A sound saved on lilith keeps her.
 - TE's T2 (amplitude envelope) and T4 (LFO) work on her as on any engine. CHERD plays on her.
-- **T3:** TE's T3 effect, snowtrain and fx train work on her directly (native, as TE's own engines). TE's velocity sets
+- **T3:** TE's T3 effect and fx train work on her directly (native, as TE's own engines). TE's velocity sets
   her loudness.
 
 ---
@@ -282,7 +253,7 @@ with an animated face and five sounds. **shift + T1** opens TE's engine list: pi
 - **Playing:** one voice, the last key wins. Overlapping keys with LEGATO on SLUR slur (a hole opens, no glide);
   detached keys are tongued. Velocity is how hard you blow. Long notes swell, and the vibrato comes in late.
 - **Sounds:** ballad, chalumeau, creole, klezmer, swing, in `user/synth_presets/clarinet/`. A sound saved on the clarinet keeps it.
-- **T3:** TE's T3 effect, snowtrain and fx train work on it directly (native). TE's pitch bend and glide move it hole
+- **T3:** TE's T3 effect and fx train work on it directly (native). TE's pitch bend and glide move it hole
   by hole. CHERD plays on it (a chord sounds its last note).
 
 ---
@@ -307,7 +278,7 @@ sounds, and an organist on T1 who plays what you play. **shift + T1** opens TE's
 - **Combo modes:** shift + the 4th knob past LEAK: COMBO 1, then COMBO 2. Equal-tempered, no percussion or leakage.
 - **Sounds:** twenty, in `user/synth_presets/boarder/` (fifteen tonewheel; combo, fire, sixties on COMBO 1; garage, surf
   on COMBO 2).
-- **T3:** the ROTARY wagon, TE's T3 effect, snowtrain and fx train work on it directly (native). CHERD plays on it.
+- **T3:** the ROTARY wagon, TE's T3 effect and fx train work on it directly (native). CHERD plays on it.
 
 ---
 
