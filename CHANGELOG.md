@@ -1,5 +1,31 @@
 # Changelog
 
+## tape views 2, 2026-12-04
+
+`tape-views-2.zip`: **lanes 106**, **markers 99**, perform 6 (tape views 1's file), **punch 8**, **themes 20** with
+**theme_89mph 9** and **theme_console 9**, **miditracks 54**. All eight built with open-field's stock tools; on Faust's
+stock base 54 the theme setting shows (settings > PACKS > themes > **theme**). Since tape views 1:
+
+- **The time zoom** (markers 99, with lanes 106, themes 20, miditracks 54): HELP + 2nd turn moves by an eighth of an
+  octave a detent, 0.25 to 32 bars, flashed as `VIEW 5.7 BARS`; HELP + the 2nd knob's click is AUTO again.
+- **lanes:** tall lanes without the small deck: TE's loop sign, speed and input meter top right, the timecode in TE's
+  place (99); touching clips keep TE's own colours and a cut shows (101); a faster tape screen (102, 103); the MIC word
+  the right way round, tracks 5-8 muted with Faust's 8 tracks (104); a stale waveform mends itself (105).
+- **themes and the looks:** the 89MPH timer no longer lags while recording (13, 14); TE's loop and the tape's speed in
+  89MPH, the second STOP explained (`STOP TO ...`, 15); RELEASE named on the face (16); the countdown in bars then
+  beats, the speed in the status line (17, 18); a cut as a 2 px gap, the selected clip shown, the MIC word fixed, tracks
+  5-8 muted (19). theme_89mph 9 and theme_console 9 go with themes 19 and later.
+- **punch:** DUB no longer goes silent on a long hold with WET low (4); **RELEASE**: shift + the 4th knob while a key is
+  held sets how long that effect takes to go back to dry (5); knob moves recorded into PUNCH lanes (6); the face says
+  RELEASE while it is turned (7); the knob values kept with the tape under a name of punch's own (8): values a tape
+  holds from before carry over.
+- **markers:** 8 mute pads over MIDI, by note or by program change (97, 98).
+- **miditracks:** TRANSPOSE a section (3rd knob held + turn, 49); knob automation in a PUNCH lane (51, 52); a selected
+  MIDI track is heard (53).
+
+Upgrade: copy the new files over the old ones. Files kept per tape (lanes' waveforms, miditracks' notes) still don't
+follow TE's tape copy and delete.
+
 ## fx 1.5.1, 2026-12-02
 
 TUNE 30: MONITOR switched the input the wrong way round (a live input went off, an off input stayed off). Fixed.

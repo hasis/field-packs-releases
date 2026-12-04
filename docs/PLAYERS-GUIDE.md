@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5.1** (wagons 23 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines 2** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart 1** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 1** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of our forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5.1** (wagons 23 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines 2** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart 1** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of our forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -35,7 +35,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
 | PATTERN: hold a note's key + 2nd / 3rd / 4th turn | probability / ratchet / length of that note | seqx |
 
-### Tape screen (tape views 1)
+### Tape screen (tape views 2)
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | HELP + 4th turn | height zoom: 8 / 4 / 2 / 1 tracks (right = more), following the selected track | lanes |
@@ -44,7 +44,8 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP + shift + key | clear that marker | markers |
 | shift + marked key | cue it (plays when this section ends); twice quickly: jump now; held 0.5 s: loop it | markers |
 | HELP + left / right arrow | previous / next marker | markers |
-| HELP + 2nd turn | time zoom: 1, 2, 4, AUTO, 8, 16, 32 bars | markers |
+| HELP + 2nd turn | time zoom: an eighth of an octave a detent, 0.25 to 32 bars (lanes without markers: 1 to 32, doubling) | markers |
+| HELP + 2nd click | time zoom back to AUTO | markers |
 | HELP held: 3rd click, 3rd turn, 3rd click | arrange: pick a section, move it, commit (tape stopped; one undo takes it back) | markers |
 | TAPE held + marked key (any screen) | cue that marker | markers |
 | 4th click | tape screen <-> the PERFORM face | perform |
@@ -52,10 +53,12 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | PERFORM: hold one of the 14 white keys from the lowest F (+ 1st..4th turn) | a punch-in effect while held (and its four values) | punch |
 | shift + 4th click | the selected track AUDIO <-> MIDI | miditracks |
 | shift + 1st click | the insert browser (3rd knob = channel, 4th = output: MIDI, SYNTH, DRUM, BOTH, PUNCH) | miditracks + seqbank |
+| PERFORM: a white key held + shift + 4th turn | that effect's RELEASE: 1/64 of a beat to 2 bars | punch |
 | shift + 2nd click / shift + 3rd click twice | insert the last pick again / clear the MIDI track | miditracks |
 | REC held on a MIDI track | record notes (without REC: audition only) | miditracks |
 
 ### Mixer
+| 3rd knob held + its turn (tape stopped, a MIDI track) | TRANSPOSE the loop or the bar: CHERD's scale steps (shift: semitones) | miditracks |
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | tap the mixer key (levels page up) | the next vu look (vu 36: OFF <-> the look HELP picked) | vu |
@@ -402,7 +405,7 @@ look, delete its pack.
 
 ---
 
-## 10. tape views: the tape screen (tape views 1)
+## 10. tape views: the tape screen (tape views 2)
 
 Eight packs for the tape screen, built to be taken in steps: **lanes** alone (waveforms, zoom, tall lanes, TE's look);
 **+ markers + perform and punch** (sections, the PERFORM face, punch-in effects); **+ themes and one look** (the full
@@ -417,14 +420,16 @@ here is on the **tape screen** unless it says otherwise. Settings: shift + COM, 
 - **wave fill** on: with the tape stopped the rest of the tape is read in the background (about 80 s for 2 minutes of tape).
 - **HELP + 4th turn:** 8 / 4 / 2 / 1 tracks; the page follows the selected track (TE's track keys scroll it). Flash:
   `LANES 8`, `LANES 5-8`, `LANE 6`.
-- **tall lanes** (settings > PACKS > lanes, off at first; lanes 93, with markers since lanes 94, the deck in the centre since lanes 98): on TE's own tape screen TE's header stays, its
+- **tall lanes** (settings > PACKS > lanes, off at first; lanes 93, with markers since lanes 94, without the small deck since lanes 99): on TE's own tape screen TE's header stays, its
   ruler moves up under it and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the
-  waveform and MIDI notes; TE's whole deck, small, sits in the centre over the play-head, TE's timecode top right. HELP + 4th turn then runs tall 8 / 4 / 2 / 1,
+  waveform and MIDI notes; TE's loop sign and speed per cent sit top right beside TE's input meter, TE's timecode stays in its place. HELP + 4th turn then runs tall 8 / 4 / 2 / 1,
   `TAPE` (TE's screen with its 8 rows), `TAPE 1-4` / `TAPE 5-8`. Off while a theme paints the tape screen. With markers.pack
   installed (markers 96) its flags hang above the moved ruler.
 - On TE's own screen a clip narrower than about 8 px may show no waveform.
 
 ### 10.2 markers: sections on the tape (markers.pack)
+- Two clips touching on a track (a cut) keep TE's own colours, so the cut shows (lanes 101).
+- Without markers, HELP + 2nd turn is lanes' own time zoom: 1 to 32 bars, doubling.
 
 Up to 16 markers a tape, one a keyboard key, kept in the tape.
 
@@ -436,7 +441,11 @@ Up to 16 markers a tape, one a keyboard key, kept in the tape.
 - **Play:** shift + a marked key cues it (`A CUED`): the tape goes there when the section ends, without a gap; stopped,
   at once. Twice within 0.3 s: jump now. Held 0.5 s: loop that section (hold again inside it to release). From any
   screen: hold TAPE + the key.
-- **Move:** HELP + left / right arrow: previous / next marker. HELP + 2nd turn: bars across the screen.
+- **Move:** HELP + left / right arrow: previous / next marker.
+- **Zoom:** HELP + 2nd turn: each detent an eighth of an octave, 0.25 to 32 bars across (`VIEW 5.7 BARS`); from AUTO
+  the first detent lands on 4 bars (in) or 8 (out). HELP + 2nd click: AUTO again (markers 99).
+- **Mute pads** (markers 97, 98): with *pad lights* on, notes 44-51 (or program changes 9-16) on the pads' channel
+  mute tracks 1-8; a pad is lit while its track plays (5-8 need 8 tracks). `user/pf/markers/pads.txt` sets the notes.
 - **Arrange** (tape stopped, HELP held throughout): 3rd click picks the section, 3rd turn moves it, 3rd click commits.
   This moves audio on the tape; one TE undo takes it back. Try it on a copy of a tape first.
 
@@ -466,19 +475,23 @@ Up to 16 markers a tape, one a keyboard key, kept in the tape.
 On the PERFORM face, hold one of the **14 white keys from the lowest F**: LP, HP, JET, CRUSH, GATE, RISE, DUB, VERB,
 STUTR, GLITCH, DIVE, PUMP, ISO, SCRATCH. Up to 4 at once (a 5th shows FULL). While a key is held, the 1st..4th knobs set
 its four values (1st where / time, 2nd character, 3rd shape, 4th depth; ISO: LOW, MID, HIGH, crossover); the last key
-pressed owns them; kept per tape. Program changes 25-32 / 57-62 hold, 49-56 / 65-70 release, while the face is up. The
+pressed owns them; kept per tape. **RELEASE** (punch 5): shift + the 4th knob while the key is held sets how long the
+effect takes to go back to dry after you let go, 1/64 of a beat to 2 bars (the face says RELEASE). Program changes 25-32 / 57-62 hold, 49-56 / 65-70 release, while the face is up. The
 effects go to the speaker and outputs, not to a tape recording. While EDIT is open the keys are not effects.
 
 ### 10.5 themes and the looks (themes.pack + theme_89mph.pack / theme_console.pack)
 
-- **Faust's stock base (42):** no setting; the look is on whenever installed: install one look only.
-  **A base with Faust's open-field pull requests #55 / #56 (ours, 43h):** settings > PACKS > themes > **theme**: off /
-  89MPH / CONSOLE (only the looks installed are listed).
+- **A base with option words (Faust's stock base 54 and later):** settings > PACKS > themes > **theme**: off / 89MPH /
+  CONSOLE (only the looks installed are listed). **An older base (open-field 0.24, base 42):** no setting; the look is
+  on whenever installed: install one look only.
+- A cut between two touching clips shows as a 2 px gap; TE's selected clip is marked (89MPH: lit, framed in white;
+  CONSOLE: the selected track's other clips dimmed). A cue counts down in whole bars, then beats (`IN 2 BARS`).
 - TE's count-in shows in the look while it counts (`COUNT 3`).
-- **89MPH:** segment readouts (the section's name, bar.beat, time), lamps PLAY / LOOP / CUE, a status line with where
-  the tape goes next, dot-matrix lanes; the PERFORM face as a head unit; and **TE's mixer** levels page in the same look
+- **89MPH:** segment readouts (the section's name, bar.beat, time), lamps PLAY / LOOP / CUE, a status line with the
+  tape's speed while it plays and where the tape goes next (`STOP TO <section> <bar.beat>`: where a second STOP takes
+  it), dot-matrix lanes; the PERFORM face as a head unit; and **TE's mixer** levels page in the same look
   (meters with held peaks, pan, volume, MUTE).
-- **CONSOLE:** an elbow header, pill lanes, a cue countdown (`> BRIDGE IN 3.2`), a set-list face. The mixer stays TE's.
+- **CONSOLE:** an elbow header, pill lanes, a cue countdown (`> BRIDGE IN 2 BARS`), a set-list face. The mixer stays TE's.
 - The word at the right edge says what the 4th click does: `4TH: PERFORM` / `4TH: LANES`. A look steps back for TE's
   dialogs; engines, sequencers and CHERD are never drawn over. 89MPH costs the most processor time.
 
@@ -494,19 +507,24 @@ effects go to the speaker and outputs, not to a tape recording. While EDIT is op
 - Mute, LIFT / DROP and TE's undo work as on audio. PATTERN screen, **shift + 4th click:** EDIT the track's bar in TE's
   grid (again: write it back; shift + 4th turn: next bar).
 - **PUNCH output:** the track's notes hold punch's effects while the tape plays (a look draws them as named blocks). To
-  record one: select it, go to the PERFORM face, hold REC and play the effect keys.
+  record one: select it, go to the PERFORM face, hold REC and play the effect keys. The knobs you turn on a held effect
+  are recorded too and move again as the tape plays (a look draws them as a thin line in the block).
+- **TRANSPOSE** (tape stopped, a MIDI track selected): hold the 3rd knob pressed and turn it: the loop (or the bar under
+  the play-head) moves a step of CHERD's scale a detent (no CHERD: semitones; shift held too: semitones). `SECTION +2
+  STEPS`; one TE undo takes the whole hold back.
 
-### 10.7 On a base without option words and files per tape (open-field 0.24 and older)
+### 10.7 Bases: the theme setting and files per tape
 
-- **No theme setting:** the look is on whenever a look pack is installed (no theme words there): install one look.
-- **Files kept per tape don't follow TE's copy and delete:** the stock base doesn't copy or remove
+- **No theme setting on a base without option words** (open-field 0.24 and older; Faust's stock base 54 has them): the
+  look is on whenever a look pack is installed: install one look.
+- **Files kept per tape don't follow TE's copy and delete,** on any base (open-field #55 was closed): the base doesn't copy or remove
   `user/pf/miditracks/tape<N>.mtk` (nor lanes' `user/pf/lanes/`). miditracks copies the notes itself when the original
   tape was loaded once with it installed (a tape copied before that starts empty); a deleted tape's file stays until a
   new tape takes its number. markers, perform and punch keep their data inside the tape and follow on any base.
-- With Faust's 8 tracks: tracks 5-8 show in the lanes but may look unmuted, a MIDI track on 5-8 can't be muted, and the
-  89MPH mixer shows tracks 1-4.
+- With Faust's 8 tracks: a MIDI track on 5-8 can't be muted, and the 89MPH mixer shows tracks 1-4 (muted tracks 5-8
+  show muted in the lanes since lanes 104 / themes 19).
 
-Little time on a unit so far: the song's EDIT (partly passed), PUNCH lanes (partly passed), the 89MPH mixer.
+Little time on a unit so far: the song's EDIT (partly passed), PUNCH lanes (partly passed) and their knob moves, the 89MPH mixer.
 
 ---
 

@@ -1,23 +1,27 @@
 # themes
 
-Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 1**.
+Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 2**.
 
-Version 11, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
+Version 20, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
 [theme_console](../theme_console/README.md). themes alone has no look of its own: with no look on, every screen is TE's. Without lanes a look has no waveform and
 no height zoom; without markers no flags, sections or cue; without perform no PERFORM face.
 
 ## Choosing a look
 
-- **On Faust's stock base (open-field 0.24, base 42, and older):** there is **no theme setting** (that base does not
-  show settings with words). The look is **on whenever installed**: the look packs you install decide it. Install
-  **one** look pack only; to go back to TE's screen, remove themes.pack (or the look).
-- **On a base with option words (open-field PR #56, pending):** settings > PACKS > themes > **theme**: off, or one of
-  the looks installed (89MPH, CONSOLE). Off = TE's own tape screen (with lanes' waveform, zoom and tall lanes).
+- **On a base with option words (Faust's stock base 54 and later):** settings > PACKS > themes > **theme**: off, or one
+  of the looks installed (89MPH, CONSOLE). Off = TE's own tape screen (with lanes' waveform, zoom and tall lanes).
+- **On an older base (open-field 0.24, base 42, and older):** there is **no theme setting** (that base does not show
+  settings with words). The look is **on whenever installed**: the look packs you install decide it. Install **one**
+  look pack only; to go back to TE's screen, remove themes.pack (or the look).
 
 ## What a look draws
 
 - The **tape screen**: header (time, bar.beat, transport, tempo, the selected track), marker flags, ruler, loop, 8 lanes
-  with clips, MIDI notes (lanes, which adds the waveform and the height zoom, follows in a later release).
+  with clips, MIDI notes (lanes adds the waveform and the height zoom). A cut between two touching clips shows as a
+  2 px gap; TE's selected clip (the one TE draws red) is marked. Muted tracks 5-8 show muted with 8 tracks.
+- A cue's countdown in whole bars, then the last bar's beats (`IN 2 BARS`, `IN 3 BEATS`).
+- A PUNCH lane's recorded knob moves as a thin stepped line in the effect's block; the face names RELEASE while it is
+  turned.
 - The **PERFORM face** (with perform): the parts as a set list, the song, EDIT, the punch-in strip.
 - **TE's mixer** levels page in the 89MPH look (CONSOLE leaves the mixer TE's).
 - TE's count-in while it counts (`COUNT 3`), in the look's own letters.

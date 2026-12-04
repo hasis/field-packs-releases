@@ -370,7 +370,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/lanes.pack",
     "follow": "main",
-    "version": 98,
+    "version": 106,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -395,7 +395,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/themes.pack",
     "follow": "main",
-    "version": 11,
+    "version": 20,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -410,11 +410,11 @@
     "categories": [
       "looks"
     ],
-    "description": "A look for themes: 89MPH, a car head unit's segment readouts and dot-matrix lanes on the tape screen, the face and the mixer.",
+    "description": "A look for themes: 89MPH, a car head unit's segment readouts and dot-matrix lanes on the tape screen, the face and the mixer. Needs themes.",
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/theme_89mph.pack",
     "follow": "main",
-    "version": 5,
+    "version": 9,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -429,11 +429,11 @@
     "categories": [
       "looks"
     ],
-    "description": "A look for themes: CONSOLE, an elbow header and pill lanes on the tape screen, a set list on the PERFORM face.",
+    "description": "A look for themes: CONSOLE, an elbow header and pill lanes on the tape screen, a set list on the PERFORM face. Needs themes.",
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/theme_console.pack",
     "follow": "main",
-    "version": 6,
+    "version": 9,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -475,11 +475,11 @@
       "effects",
       "tape"
     ],
-    "description": "punch: 14 punch-in effects (LP, HP, JET, CRUSH, GATE, DUB, VERB, STUTR ...) held on the white keys on the PERFORM face.",
+    "description": "punch: 14 punch-in effects (LP, HP, JET, DUB, VERB ...) held on the white keys. Played on perform's face or a vu look: needs one.",
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/punch.pack",
     "follow": "main",
-    "version": 3,
+    "version": 8,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -499,11 +499,11 @@
     "categories": [
       "tape"
     ],
-    "description": "markers: up to 16 markers on the tape, one a key: set, name, cue, jump, loop a section, move a section. Kept in the tape.",
+    "description": "markers: 16 markers a tape: set, name, cue, jump, loop, move a section. A move moves the tape's audio; one undo takes it back.",
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/markers.pack",
     "follow": "main",
-    "version": 96,
+    "version": 99,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -528,7 +528,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/miditracks.pack",
     "follow": "main",
-    "version": 47,
+    "version": 54,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
