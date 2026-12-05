@@ -1,5 +1,23 @@
 # Changelog
 
+## engines 3, 2026-12-05
+
+`engines-3.zip`: lilith 16 (engines 2's file), **clarinet 23** and **boarder 33**. Built with open-field's stock tools
+(bases 37 to 56 build the same bytes); the three files are the ones my unit runs. The clarinet and boarder now need
+**base 37 or later** (open-field 0.19: they keep their page's picture between frames); an older base leaves them out.
+
+- **clarinet** (since 16): every note at one level, where the low register sat 15 to 20 dB under the high one (17); as
+  loud as TE's own engines, under a limiter that looks ahead (19, and 2.6 dB more in 23); a slur costs less (20); a new face, the instrument rising across the page, alive with what it plays, over TE's
+  knob row (21); Eb, Ab, Bb in the note names (22).
+- **boarder** (since 22): the bend (shift + arrow) no longer clicks and crackles: a held key ignores it, as a tonewheel
+  does (24; reported by @Vestax222, issue #1); the same sound at about two thirds of the cycles (25); a new face, the
+  pianist at a theatre console whose pipes glow, over TE's knob row (26 to 29); the page repaints only what changed
+  (30); 7.5 dB louder, to sit with TE's own engines (31), with no crackle on full registrations (33). With a CHERD
+  later than CHERD 57 its chord shows in a box on the face (32).
+
+Upgrade: copy `clarinet.pack` and `boarder.pack` over the old ones; saved sounds keep working. The clarinet's five sounds
+have a higher volume (18): delete the folder `user/synth_presets/clarinet/` before you restart to get them.
+
 ## tape views 2, 2026-12-04
 
 `tape-views-2.zip`: **lanes 106**, **markers 99**, perform 6 (tape views 1's file), **punch 8**, **themes 20** with

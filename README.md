@@ -52,17 +52,23 @@ any gear on line in or USB: hold REC, start your gear, and the take begins with 
 WAITING: INPUT shows in the top right corner of the tape screen, with the level. Settings > PACKS > RECSTART: auto start
 on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quick start](docs/recstart-quickstart.pdf).
 
-## engines 2: lilith, the clarinet and boarder, synth engines
+## engines 3: lilith, the clarinet and boarder, synth engines
 
 Three engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
 open-field's engine interface, so TE's T3 effect and fx train apply to them directly, as to TE's own engines.
 TE's velocity sets lilith's loudness; TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
 
+**New in engines 3** (`engines-3.zip`): the **clarinet** plays every note at one level and as loud as TE's own engines,
+with a new face and TE's knob row; **boarder**'s bend (shift + arrow) no longer clicks, it is 7.5 dB louder and costs
+about a third less, with a new face and the same knob row. lilith is engines 2's file.
+**Upgrading from engines 2: copy the new `clarinet.pack` and `boarder.pack` over the old ones.** They need base 37 or
+later (open-field 0.19): an older base leaves them out.
+
 | Pack | What it does | Version |
 | --- | --- | --- |
 | [lilith](packs/lilith/README.md) | A mono virtual-analog bass engine: two oscillators into a Moog-style ladder filter with its own decay envelope, an animated face, ten sounds. [Manual](packs/lilith/MANUAL.md), [quick start](docs/lilith-quickstart.pdf). | 16 |
-| [clarinet](packs/clarinet/README.md) | A clarinet: a physical model of the reed and the bore, not samples, an animated face, five sounds. One voice; long notes breathe, slurs change holes. [Manual](packs/clarinet/MANUAL.md), [quick start](docs/clarinet-quickstart.pdf). | 16 |
-| [boarder](packs/boarder/README.md) | An organ, six voices: tonewheels (nine drawbars, percussion, key click, scanner vibrato and chorus, a driven preamp) and two combo-organ modes; twenty sounds and an organist on T1. Made for the ROTARY wagon. [Manual](packs/boarder/MANUAL.md), [quick start](docs/boarder-quickstart.pdf). | 22 |
+| [clarinet](packs/clarinet/README.md) | A clarinet: a physical model of the reed and the bore, not samples, an animated face, five sounds. One voice; long notes breathe, slurs change holes. [Manual](packs/clarinet/MANUAL.md), [quick start](docs/clarinet-quickstart.pdf). | 23 |
+| [boarder](packs/boarder/README.md) | An organ, six voices: tonewheels (nine drawbars, percussion, key click, scanner vibrato and chorus, a driven preamp) and two combo-organ modes; twenty sounds and a pianist on T1. Made for the ROTARY wagon. [Manual](packs/boarder/MANUAL.md), [quick start](docs/boarder-quickstart.pdf). | 33 |
 
 The engines sit at TE's own engine level; the clarinet's and boarder's sounds have a raised volume. Sounds an earlier
 version wrote into `user/synth_presets/<engine>/` stay as they were: delete that folder before you restart to get these.
@@ -176,7 +182,7 @@ kept with a tape carry over.
 1. **Requirements:** an OP-1 Field on **OS 1.7.3** (the +0 and +1 releases both work) with open-field installed by Faust's install page
    (it puts the loader and `base.pack` on the unit; open-field's `docs/guide.md`): open-field 0.24 (base 42) with
    loader N1 or N2, or an older base from 38. Nothing else. The packs are built with open-field's stock tools.
-2. Download `fx-1.5.1.zip`, `cherd-57.zip`, `recstart-13.zip`, `engines-2.zip`, `vu-36.zip` and / or `tape-views-2.zip` from this repository's **Releases** and unzip it (check the files
+2. Download the zip of the release you want from this repository's **Releases** and unzip it (check the files
    against `SHA256SUMS` if you like); each zip's own README.md says what is in it. Or take the `.pack` files from
    [`packs/`](packs) here.
 3. Put the unit into disk mode and copy the `.pack` files into the unit's folder **`packs`** (in the bootloader's drive

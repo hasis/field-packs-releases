@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5.1** (wagons 23 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines 2** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart 1** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of our forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5.1** (wagons 23 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -88,7 +88,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 **Install** open-field first (0.24, base 42, with loader N1 or N2; older bases from 38 work too), with its install page ([open-field](https://github.com/LaP0573/open-field), `docs/guide.md`). Then take the packs you want:
 
 - **With the install page's packs section**, once these packs are in its catalog.
-- **fx 1.5.1 / CHERD 57 / engines 2 / recstart 13 / vu 34:** download `fx-1.5.1.zip`, `cherd-57.zip`, `engines-2.zip`, `recstart-13.zip` or `vu-34.zip` from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.4 (once fx 1.5 is out): replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
+- **The releases:** download the zip of the release you want from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.4 (once fx 1.5 is out): replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
 - **By hand:** put the unit into disk mode, copy the `.pack` files (from the release zip, or built) into the folder `packs`, leave disk mode, switch the unit off and on. In the bootloader's drive mode the folder is `user/pk`. To take a pack away, delete its file there.
 
 **Safe start.** Hold **HELP** while you power on. No packs load. Use this when a pack stops the unit from starting; the disk mode still shows the folder `packs`, so you can delete or replace the file.
@@ -218,7 +218,7 @@ To leave an effect page, press **T3**. The knob clicks do nothing on effect page
 
 ---
 
-## 4. lilith: a synth engine (engines 2)
+## 4. lilith: a synth engine (engines 3)
 
 **lilith** (lilith.pack) is a mono virtual-analog bass engine: two oscillators (saw to square; the second tunable, with
 hard sync) into a four-pole ladder low-pass in the Moog style, with a decay envelope on the cutoff. **shift + T1** opens
@@ -240,7 +240,7 @@ detail.
 
 ---
 
-## 5. clarinet: a synth engine (engines 2)
+## 5. clarinet: a synth engine (engines 3)
 
 **clarinet** (clarinet.pack) is a clarinet in TE's engine list: a physical model of the reed and the bore, not samples,
 with an animated face and five sounds. **shift + T1** opens TE's engine list: pick **clarinet**. Its own
@@ -261,7 +261,7 @@ with an animated face and five sounds. **shift + T1** opens TE's engine list: pi
 
 ---
 
-## 6. boarder: an organ engine (engines 2)
+## 6. boarder: an organ engine (engines 3)
 
 **boarder** (boarder.pack) is an organ in TE's engine list: tonewheels and two combo-organ modes, six voices, twenty
 sounds, and an organist on T1 who plays what you play. **shift + T1** opens TE's engine list: pick **boarder**. Its own
@@ -272,12 +272,13 @@ sounds, and an organist on T1 who plays what you play. **shift + T1** opens TE's
 | 1st | **LOW**: the bass drawbars, 16' then 5 1/3' | **CLICK**: key click |
 | 2nd | **MID**: 8', then 2 2/3', then 4' | **VIB**: OFF, V1 to V3 (vibrato), C1 to C3 (chorus) |
 | 3rd | **HIGH**: 1 3/5', 1 1/3', 1', then 2' | **DRIVE**: the preamp, clean to driven |
-| 4th | **PERC**: OFF, 3RD / 2ND, FAST / SLOW, NORM / SOFT; the strip reads `3F NORM` ... `2S SOFT` (boarder 19; in a combo mode: **TONE**, flute to reed) | **LEAK**, then **MODE**: COMBO 1, COMBO 2 |
+| 4th | **PERC**: OFF, 3RD / 2ND, FAST / SLOW, NORM / SOFT (in a combo mode: **TONE**, flute to reed) | **LEAK**, then **MODE**: COMBO 1, COMBO 2 |
 
-- **The strip** at the bottom shows the four knobs in order: LOW, MID and HIGH as small drawbars (longer = further
-  out; digits for about a second while you turn), PERC in words. With shift: CLICK, VIB, DRIVE, LEAK or MODE.
+- **The knob row** at the bottom shows the four knobs in order, each as a drop in its knob's colour with the value in
+  it (LOW, MID, HIGH 0 to 99; PERC OFF or 3F ... 2S); the console's drawbars show the registration. With shift:
+  CLICK, VIB, DRIVE, LEAK or MODE.
 - **Playing:** six voices; the key is a switch (the organ stops within ~6 ms of letting go). Percussion is
-  single-trigger: it sounds when no other key is down. Pitch bend does not bend.
+  single-trigger: it sounds when no other key is down. Pitch bend does not bend, and no longer clicks: a held key ignores it.
 - **Combo modes:** shift + the 4th knob past LEAK: COMBO 1, then COMBO 2. Equal-tempered, no percussion or leakage.
 - **Sounds:** twenty, in `user/synth_presets/boarder/` (fifteen tonewheel; combo, fire, sixties on COMBO 1; garage, surf
   on COMBO 2).

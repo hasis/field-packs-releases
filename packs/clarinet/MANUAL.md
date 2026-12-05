@@ -1,6 +1,6 @@
 # clarinet manual
 
-**A clarinet you play from the keys of the OP-1 Field.** clarinet.pack 16, for OP-1 Field OS 1.7.3 (+0 or +1) with Faust's
+**A clarinet you play from the keys of the OP-1 Field.** clarinet.pack 23, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) with Faust's
 [open-field](https://github.com/LaP0573/open-field) 0.12 or later.
 
 The clarinet is a synth engine in TE's own engine list. Its sound is not sampled: it is worked out sample by sample from
@@ -28,23 +28,31 @@ A, then press B.
 
 ![clarinet face](../../docs/screenshots/clarinet-face.png)
 
-*Off the unit (zprobe screenshot).*
+*The unit's firmware in the emulator, clarinet 21, a note sounding.*
 
-- **The clarinet** on the left. While a note sounds, air dots blow into the mouthpiece (more with BREATH, scattered
-  with NOISE), the tone holes close for the note you play, and sound arcs leave the bell (wider with BRIGHT).
-- **The reed** under the mouthpiece is drawn longer and thicker as REED goes up.
-- **The note name** at the top, with a wavy line under it that moves with the vibrato, and an arc over it while
-  LEGATO is on (SLUR).
-- **The four knobs** on the right, each with its name and a row of ticks. Hold shift and they show the second four.
+- **The four knobs** along the top, the 1st to 4th from the left, drawn like the unit's own engine pages: a drop each,
+  its point turning with the value, the value inside it (0 to 99; SLURS says ON or OFF), its name under it in the
+  knob's colour. Hold shift and the same drops show the second four: NOISE, VIB RATE, SCOOP, SLURS.
+- **The clarinet** rises across the page. While a note sounds:
+  - air blows into the mouthpiece: more and faster with the level and BREATH, scattered with NOISE;
+  - the reed under the mouthpiece shakes: wider with the level and a softer REED; a firmer REED draws it thicker;
+  - the keys close for the note you play: a filled pad is a closed hole, a ring an open one, and the first open hole
+    (where the sound leaves the tube) is lit;
+  - the bell fills with light, in four steps with the level, and rings of sound leave it: more with the level, wider
+    with BRIGHT, swelling and shrinking with the vibrato (VIBRATO's depth at VIB RATE's speed);
+  - a slur (a new key while the last is held, SLURS on) shows as a light running along a dotted path from the hole that
+    sounded to the one that sounds now: the hole opens, nothing slides.
+- **The note's name**, large, at the left, spelled as a clarinet player would: Eb, Ab, Bb, but C# and F#. Nothing sounding: the instrument rests, the bell dark.
+- The letters are the unit's own (its font file, read once when the page first shows).
 
 ## 3. The knobs
 
 | Knob | Turn | Hold shift and turn |
 | --- | --- | --- |
 | 1st | **BREATH**: how hard you blow. Low: soft and woody. High: loud, bright and buzzing. Even fully down, and at the softest velocity, the note still speaks. | **NOISE**: the air: breath noise and turbulence. Fully down there is none at all; it grows slowly at first, breathy at the top. It fades with each note, so nothing hisses between notes. |
-| 2nd | **BRIGHT**: dark to bright. Up, the tube loses less of its highs and the low register opens up; down, the low notes go round and dark the way a real clarinet's do. The top register stays open either way. | **RATE**: vibrato speed, about 4.6 to 6.4 times a second. |
+| 2nd | **BRIGHT**: dark to bright. Up, the tube loses less of its highs and the low register opens up; down, the low notes go round and dark the way a real clarinet's do. The top register stays open either way. | **RATE** (VIB RATE on the face): vibrato speed, about 4.6 to 6.4 times a second. |
 | 3rd | **VIBRATO**: depth of the vibrato. It never starts at the attack: notes under about a third of a second stay straight, and it grows over the next second. Subtle in the lower half, a wide singing vibrato (about a quarter tone either way) at the top. | **SCOOP**: how far a tongued note bends up into pitch from below. Lower half: none to half a semitone, quick. Upper half: a lip scoop of up to 3 semitones over about a third of a second, on the first note of a phrase; notes tongued inside a phrase keep the half semitone. |
-| 4th | **REED**: the embouchure. Down: a loose reed, softer and rounder. Up: a firm reed, edgier and higher in its buzz. | **LEGATO**: OFF, every note tongued; SLUR (the upper half), overlapping notes slur. |
+| 4th | **REED**: the embouchure. Down: a loose reed, softer and rounder. Up: a firm reed, edgier and higher in its buzz. | **LEGATO** (SLURS on the face): OFF, every note tongued; ON (the upper half), overlapping notes slur. |
 
 The knobs act straight on the model: TE's LFO does not move them.
 
@@ -78,10 +86,10 @@ Change any knob and save the sound as usual; a sound saved on the engine keeps i
 
 ## 6. With other packs
 
-- **TE's T3 effect, snowtrain and fx train** work on it directly, as on TE's own engines.
+- **TE's T3 effect and fx train** work on it directly, as on TE's own engines.
 - **CHERD, MIDI in, tape MIDI and sequencers** play it like any engine. A chord plays its last note: the clarinet is one
   voice.
-- It runs on Faust's stock base and on ours, beside the fx and CHERD releases.
+- It runs on open-field 0.24 (base 42) with loader N1 or N2, or an older base from 38, beside the fx and CHERD releases.
 
 ## 7. Install and remove
 
@@ -109,7 +117,7 @@ misbehaves.
 The reed and bore follow the model published by Ph. Guillemain, J. Kergomard and Th. Voinier, "Real-time synthesis of
 clarinet-like instruments using digital impedance models", *Journal of the Acoustical Society of America* 118 (1),
 2005: a mass-spring reed that beats against the lay, the flow through its channel worked out exactly every sample, and
-the bore as a delay line with a loss filter. The code is our own, written from those equations in fixed point for the
+the bore as a delay line with a loss filter. The code is my own, written from those equations in fixed point for the
 unit's processor; no code was copied from the paper's authors or from any other clarinet synthesizer. The phrasing
 (slurs as a hole opening, living breath, the late vibrato) and the sounds were tuned by ear; clarinet 13 measured a New Orleans player's recording (spectra per register, vibrato, scoops, attacks) and moved the tone, vibrato, scoop and creole toward it. MIT licence.
 

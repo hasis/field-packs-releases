@@ -1,7 +1,7 @@
 # boarder manual
 
-**A tonewheel organ you play from the keys of the OP-1 Field.** boarder.pack 22, for OP-1 Field OS 1.7.3 (+0 or +1) with
-Faust's [open-field](https://github.com/LaP0573/open-field) 0.12 or later.
+**A tonewheel organ you play from the keys of the OP-1 Field.** boarder.pack 33, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) with
+Faust's [open-field](https://github.com/LaP0573/open-field) 0.24 (base 42) with loader N1 or N2, or an older base from 38.
 
 boarder is a synth engine in TE's own engine list. It works like the electromechanical organs it is modelled on:
 91 wheels turn on one shaft, and each one gives a pure tone. Each key picks nine of those wheels, one per drawbar, at
@@ -29,29 +29,43 @@ A, then press B.
 
 *Host render: a held chord.*
 
-**The organist.** A dapper 1920s gent in pixel art: slicked hair with a shine, a waistcoat over white shirt sleeves,
-hunched eagerly over a two-manual console drawn in line art. You see him from behind. He plays what you play:
+**The pianist.** Klipspringer, "the boarder", who hammers the organ at Gatsby's house: a great auburn mop of curls, a
+plum waistcoat over cream shirt sleeves, at a theatre console with a rank of pipes behind it. You see him from behind.
+He plays what you play, and how hard you play it:
 
-- **His hands** reach out by pitch: the left one for the lowest key sounding, the right one for the highest. A single
-  note uses the hand on its side. Each new note dips the hand, and chords of three or more keys wiggle his fingers.
-- **His head** nods at each new note. A held chord sways him.
-- **Percussion** gives a finger stab: the hand jumps up at each single-trigger.
-- **VIB on C3** and he hunches further in over the keys.
-- **Silence:** he waits. Now and then he straightens his collar or turns a page on the music rack.
-- **The console's drawbar strip** (left of his head) shows the registration as lengths. The 1' goes dim while
-  percussion takes it.
+- **His hands** land on the keys you hold: the left on the lowest, the right on the highest, anywhere along the manual,
+  out to both ends for a wide chord. One finger goes down for a single key; the fingers spread for a chord. Keys behind
+  him (a narrow chord at the middle) are played just either side of him, never over his head. A hand with no key rests
+  in his lap.
+- **Energy.** He counts your notes a second, with about a second's memory. Played slowly he sways a little and nods at
+  each note. Played fast he sways wider, nods harder, flings his mop to the side you are playing and throws his whole
+  body toward that register.
+- **Percussion** on a single note throws a finger up (at most every second and a half, so a quick line stays readable).
+  On a chord both hands bounce off the keys.
+- **DRIVE** leans him in: three postures, his neck sinking between his shoulders as you turn it up, and harder nods.
+- **The pipes** glow with the energy: an ember at rest, the glow climbing as you play harder, flickering at the top. The
+  long pipes on the left are the low register, the short ones on the right the high: the pipes over the keys you hold
+  glow brightest, and flare on new notes when you are playing hard.
+- **The drawbars** run across the console, five left of him and four right, each pulled out to its real length and in
+  its knob's colour: light blue for the 1st knob (LOW), light brown for the 2nd (MID), grey for the 3rd (HIGH). The 1'
+  goes dim while percussion takes it.
+- **COMBO 1 and COMBO 2** swap the console for a flat combo top on a chrome stand, red for COMBO 1, grey-blue for COMBO 2,
+  its drawbar tabs set in the top. No pipes.
+- **Silence:** he waits, and now and then he drums his fingers, runs a hand through his hair, or laces his fingers over
+  his head and cracks his knuckles.
+- **CHERD** (optional, cherd 64 or later): while CHERD plays a chord its name shows in black in a filled white box at the top
+  left, in CHERD's own letters. While CHERD's Spice is on (held or locked) the box and the pipes ripple in Spice's seven
+  colours, as CHERD's own page does. Without CHERD, or with no chord held, there is no box.
 
-**The strip at the bottom** shows the four knobs in order, each with its number and name: **1 LOW · 2 MID · 3 HIGH ·
-4 PERC**.
-- Beside LOW, MID and HIGH sit their drawbars, drawn as on the console: one small bar per drawbar, longer the further
-  it is out (0 to 8). LOW has two bars, MID three, HIGH four.
-- While you turn one of those knobs, its drawbars show as digits for about a second (**88**, **800**, **0000**), then
-  as bars again.
-- PERC shows its value in words: OFF, or 3 or 2 (3RD or 2ND), F or S (fast or slow), then NORM or SOFT (**3F NORM**,
-  **2S SOFT**).
+**The knob row at the bottom** (since boarder 27) is the one the unit's own engine pages use, as on the clarinet: over
+each knob a drop in that knob's colour (light blue, light brown, grey, orange for the 1st to 4th), its point turning
+with the knob, the value inside it, and the parameter's name under it.
+- **LOW**, **MID** and **HIGH** show where their knob is, 0 to 99 (the console's drawbars show the registration itself).
+- **PERC** shows its choice: **OFF**, or 3 or 2 (3RD or 2ND) and F or S (fast or slow): **3F**, **2S**. Soft percussion
+  reads **PERC SOFT** under the drop. In a combo mode the 4th knob is **TONE**, 0 to 99.
 
-Hold shift and the strip shows **1 CLICK · 2 VIB · 3 DRIVE · 4 LEAK** (CLICK, DRIVE and LEAK as 0 to 99), with
-SHIFT above it. Nothing depends on colour.
+Hold shift and the same places show **CLICK** (0 to 99), **VIB** (OFF, V1 to V3, C1 to C3), **DRIVE** and **LEAK** (0 to
+99). Past LEAK the 4th knob is **MODE**: **C1** (COMBO 1) or **C2** (COMBO 2).
 
 ## 3. The knobs
 
@@ -60,7 +74,7 @@ SHIFT above it. Nothing depends on colour.
 | 1st | LOW | the bass drawbars: the 16' comes in first (00 to 80), then the 5 1/3' (to 88) |
 | 2nd | MID | the 8' first (000 to 800), then the 2 2/3' (to 808), then the 4' (to 888) |
 | 3rd | HIGH | the 1 3/5' first, then the 1 1/3', then the 1', then the 2' (0000 to 0800, 0880, 0888, 8888) |
-| 4th | PERC | OFF, 3RD FAST, 2ND FAST, 3RD SLOW, 2ND SLOW (NORM), then the same four SOFT |
+| 4th | PERC | OFF, 3RD FAST, 2ND FAST, 3RD SLOW, 2ND SLOW, then the same four SOFT (the drop: 3F, 2F, 3S, 2S; soft: PERC SOFT under it) |
 | shift + 1st | CLICK | key click: at 0 a key fades in; turned up, its nine contacts close one after the other and bounce |
 | shift + 2nd | VIB | the scanner: OFF, vibrato V1 to V3, chorus C1 to C3 (chorus mixes the straight sound in) |
 | shift + 3rd | DRIVE | the preamp: clean at 0, a growl in the middle, overdriven at the top |
@@ -74,7 +88,7 @@ set: MID 860, for example, because 2 2/3' comes before 4'.
 
 Turn **shift + the 4th knob** past its first two thirds (LEAK) and boarder becomes a transistor combo organ, of the
 kind that played sixties garage and psych: **COMBO 1** (bright and buzzy) further on, **COMBO 2** (thin and piercing) at the
-end. The face says the mode under the title, and the strip shows MODE.
+end. The face swaps the console for a combo top, and with shift the 4th knob's name reads MODE (C1 or C2).
 
 - Every note is a divider oscillator, so the tuning is equal-tempered and there is no leakage, no percussion and no
   contact chatter.
@@ -94,7 +108,8 @@ end. The face says the mode under the title, and the strip shows MODE.
 - **Percussion is single-trigger.** It sounds when you press a key while no other key is down. Play legato and the
   next note has none; lift every key and the next note pings again. Percussion takes the 1' drawbar away, and
   normal (not soft) percussion takes the other drawbars down a little.
-- **Pitch bend does not bend.** A tonewheel cannot bend: each voice plays the nearest key.
+- **Pitch bend does not bend.** A tonewheel cannot bend: a held key keeps the note it began on, whatever the bend
+  (or glide) does; the next key you press plays the nearest key to its pitch.
 
 ## 5. The sounds
 
@@ -126,9 +141,10 @@ back finds it again. onions takes the 2 2/3' with its 4' (the MID path brings 2 
 
 ## 6. With other packs
 
-- **TE's T3 effect, snowtrain and fx train** work on the organ directly, as on TE's own engines.
+- **TE's T3 effect and fx train** work on the organ directly, as on TE's own engines.
 - **ROTARY** (the wagons): the organ is mono and made for it.
-- **CHERD** plays it like any engine: its chords sound on the organ's six voices.
+- **CHERD** plays it like any engine: its chords sound on the organ's six voices. With cherd 64 or later the face shows
+  CHERD's chord and lights the pipes in Spice's colours while Spice is on (boarder works the same without CHERD).
 
 ## 7. Install and remove
 
@@ -142,9 +158,16 @@ with no packs.
 
 - Plays on the unit.
 - One manual of 61 keys (C2 to C7 in MIDI 36 to 96). Notes outside fold back into it by octaves.
-- The organ's work is spread over the voice renders (since boarder 15): the host model puts the worst case (six keys
-  struck together, every drawbar out, CLICK and LEAK full) at about 28k cycles a render, under the 40k it declares.
-  The unit has not measured boarder 15 or later yet.
+- Each voice renders its own key (since boarder 22). Boarder 25, in the emulator running the unit's firmware: a held key
+  31k cycles a render on average with every drawbar out (24k for the classic registrations), at most 35.4k held over
+  all twenty sounds, under the 40k it declares; a key's first render (its click) goes over, up to ~59k. The unit has not
+  measured boarder 25 yet.
+
+- Level (boarder 31): each key goes through an output gain of +7.5 dB, so the default sound sits with TE's own
+  engines; a limiter keeps every voice under -1 dBFS. Thin registrations get the full +7.5 dB; full registrations
+  (gospel, full, rock, fire) reach the ceiling and stay about 7 to 8 dB over the default.
+  Since boarder 33 the limiter holds its gain for half a second after it comes down, so a held chord on a full
+  registration keeps a steady level (31's limiter moved the gain every block, which crackled).
 
 ## 9. Reference card
 

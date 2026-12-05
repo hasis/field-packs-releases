@@ -1,7 +1,7 @@
 # lilith manual
 
-**A mono virtual-analog bass engine for the OP-1 Field.** lilith.pack 16, for OP-1 Field OS 1.7.3 (+0 or +1) with Faust's
-[open-field](https://github.com/LaP0573/open-field) 0.12 or later. Released as **engines 2**.
+**A mono virtual-analog bass engine for the OP-1 Field.** lilith.pack 16, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) with Faust's
+[open-field](https://github.com/LaP0573/open-field) 0.12 or later. Released in **engines 3** (the same file as in engines 2).
 
 lilith is a new synth engine in the unit's engine list, beside TE's own. Two oscillators run into a four-pole ladder
 low-pass filter in the Moog style, and every note opens the filter with its own decay envelope: the classic recipe for
@@ -91,7 +91,7 @@ its own sounds. Pick them as you pick any sound; a sound you save on lilith keep
 - **T2, the envelope:** TE's amplitude envelope shapes her as it shapes any engine (her filter envelope is the 3rd and
   4th knobs).
 - **T4, the LFO:** TE's LFO moves her knobs as it moves any engine's.
-- **T3, the effect:** TE's T3 effect, snowtrain and fx train work on her directly, as on TE's own engines.
+- **T3, the effect:** TE's T3 effect and fx train work on her directly, as on TE's own engines.
 - **Velocity:** the unit's velocity sets her loudness, as for TE's own engines.
 - **CHERD** (chord sequencer, its own release): its arpeggios play on her; a chord sounds as its last note. So do TE's sequencers.
 - **BEIGNET** (fx 1.1; in wagons since wagons 18) on the master works on her like on everything else.
@@ -103,7 +103,7 @@ loader and `base.pack` on the unit; open-field's `docs/guide.md`). Nothing else.
 
 **Install by hand:**
 
-1. Download `engines-2.zip` from the releases repository's Releases and unzip it (check it against `SHA256SUMS` if you
+1. Download `engines-3.zip` from the releases repository's Releases and unzip it (check it against `SHA256SUMS` if you
    like).
 2. Put the unit into disk mode and copy `packs/lilith.pack` into the unit's folder **`packs`** (in the bootloader's
    drive mode: `user/pk`).
@@ -119,7 +119,7 @@ misbehaves.
 
 ## 7. Limits
 
-- OS 1.7.3 (+0 or +1), with open-field.
+- OS 1.7.3 (the +0 and +1 releases both work), with open-field.
 - No settings or files of her own besides the ten sounds.
 - She renders in the unit's own voices through open-field's engine interface and shows under her own name; TE's engines all stay.
 
