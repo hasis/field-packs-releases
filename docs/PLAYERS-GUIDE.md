@@ -18,6 +18,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | Gesture | Does | Pack |
 |---|---|---|
 | REC held, tape stopped (audio track) | WAITING: INPUT and the level; sound over the threshold (TE's input THRESHOLD or recstart's own) starts the take | recstart |
+| shift + REC, let go (armed), tape stopped | the same as REC held: WAITING: INPUT; the first key or sound over the threshold starts the take (14; on TE's own only PLAY or a MIDI note starts an armed take); the sound's start waits until shift is let go (15) | recstart |
 | shift + HELP | the TUNE page (shift + HELP or plain HELP closes it); tune 29: not on the tape screen while markers is there (markers' HELP there) | tune |
 | HELP at power-on | safe start: no packs load | base |
 
@@ -294,13 +295,14 @@ start it too: good for an MPC, a drum machine or any gear on line in or USB.
 1. Stop the tape and pick an audio track. Have a source on the input (recstart looks only at the input's level).
 2. Set TE's **THRESHOLD** on the input screen (-24 to 0; -12 by default; the number x 2 is dBFS). recstart uses the
    same level, or its own (below).
-3. Hold **REC**. **WAITING: INPUT** and the level it waits for (TE -24: TE's THRESHOLD in dBFS; -36 dB: its own) show in the top right corner of the tape screen. A key still starts the take,
-   as on TE's own.
-4. The first sound over the threshold starts the take: recstart presses PLAY for you, once per REC hold.
+3. Hold **REC**, or arm with **shift + REC** and let go. **WAITING: INPUT** and the level it waits for (TE -24: TE's THRESHOLD in dBFS; -36 dB: its own) show in the top right corner of the tape screen. A key still starts the take,
+   as on TE's own with REC held, and armed too: on TE's own an armed take starts only on PLAY or a MIDI note (recstart 14).
+4. The first sound over the threshold starts the take: recstart presses PLAY for you, once per wait. Armed, it starts at once too (no count-in), as with REC held, once shift is let go: TE takes PLAY with shift held as shift + PLAY, which runs the tape in reverse (recstart 15).
 
-The flash goes when the take starts.
+The flash goes when the take starts. While deck paints the tape screen, its header shows ARM and the input's level, and
+the flash stays away.
 
-Settings (shift + COM, T1, PACKS, RECSTART): **auto start** on / off (off: REC behaves as stock) and **threshold**:
+Settings (shift + COM, T1, PACKS, RECSTART): **auto start** on / off (off: sound no longer starts a take; a key still starts an armed take, as with REC held) and **threshold**:
 TE (the default: TE's THRESHOLD) or its own -60, -54, -48, -42, -36, -30 or -24 dBFS, quieter than TE's knob reaches.
 The base keeps them; no files of its own.
 

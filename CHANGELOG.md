@@ -1,5 +1,17 @@
 # Changelog
 
+## recstart 15, 2026-12-05
+
+`recstart-15.zip`: **recstart 15**, built with open-field's stock tools. Since recstart 13, both by @atticusmas:
+
+- 14: **armed is REC held.** Arm with shift + REC and let go, and the first key starts the take, as with REC held (on
+  TE's own an armed take starts only on PLAY or a MIDI note). Sound starts an armed take at once too, with no count-in.
+  The key start does not ask auto start: with auto start off, an armed take still starts on a key.
+- 15: **never backward.** With the input already loud at shift + REC, the take could start while shift was still
+  down, and TE took that as shift + PLAY: it recorded in reverse. Now the sound's start waits until shift is let go.
+
+Upgrade: copy `recstart.pack` over the old one. Its settings stay.
+
 ## engines 3, 2026-12-05
 
 `engines-3.zip`: lilith 16 (engines 2's file), **clarinet 23** and **boarder 33**. Built with open-field's stock tools

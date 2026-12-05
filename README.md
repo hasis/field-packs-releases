@@ -44,13 +44,16 @@ held + a flavor key locks that flavor onto every chord). Chains are not in this 
 | --- | --- |
 | ![CHERD](docs/screens/cherd.png) | ![CHERD, another flavor](docs/screens/cherd2.png) |
 
-## recstart 13: sound starts the recording
+## recstart 15: sound starts the recording
 
-[recstart](packs/recstart/README.md) (`recstart.pack`, version 13): with REC held on a stopped tape, TE starts the take
+[recstart](packs/recstart/README.md) (`recstart.pack`, version 15): with REC held on a stopped tape, TE starts the take
 on the first key; recstart starts it on the first **sound** over TE's input THRESHOLD too. For an MPC, a drum machine or
 any gear on line in or USB: hold REC, start your gear, and the take begins with its first sound. While it waits,
 WAITING: INPUT shows in the top right corner of the tape screen, with the level. Settings > PACKS > RECSTART: auto start
 on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quick start](docs/recstart-quickstart.pdf).
+**New in recstart 15** (`recstart-15.zip`; thanks @atticusmas): armed (shift + REC, let go) works as REC held does: the
+first key or the first sound starts the take; and a take the sound starts waits until shift is let go, so it never
+records backward. Upgrading from recstart 13: copy the new `recstart.pack` over the old one.
 
 ## engines 3: lilith, the clarinet and boarder, synth engines
 
