@@ -1,8 +1,22 @@
-{"changes": [
-  {"version": 20, "date": "2026-12-09", "items": [
+{
+ "changes": [
+  {
+   "version": 21,
+   "date": "2026-12-09",
+   "items": [
+    "Fixed: as a car in a train with another sequencer after it, the page went black at every note.",
+    "Odds that drift (MUTATE) redraw the wheel less often; short loops cost less frame time."
+   ]
+  },
+  {
+   "version": 20,
+   "date": "2026-12-09",
+   "items": [
     "First beta. A sequencer of chance for the synth: each note has odds, and every step a bottle spins and lands on one.",
     "The page is a wheel: a slice as wide as its note's chance, pegs for ratchets, orange edges where MUTATE moved the odds.",
     "SCALE, LOCK and HOLD are buttons beside their knobs; 16 saved patterns behind HELP.",
     "Known: at very fast rates and high MUTATE the page costs more frame time than I want."
-  ]}
-]}
+   ]
+  }
+ ]
+}
