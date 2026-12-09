@@ -1,0 +1,11 @@
+{
+ "changes": [
+  {
+   "version": 57,
+   "date": "2026-11-26",
+   "items": [
+    "The LOCK word no longer covers the note view: it shows beside it while a flavor is locked."
+   ]
+  }
+ ]
+}
