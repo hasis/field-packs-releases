@@ -1,6 +1,6 @@
 # theme_89mph
 
-A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **tape views 2**. Version 9. Needs themes (alone it loads and does nothing).
+A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **tape views 3**. Version 13. Needs themes (alone it loads and does nothing).
 
 - **Tape screen:** a header of segment readouts (the section's name in big letters, bar.beat, the time M:SS:FF), lamps
   (PLAY, LOOP, CUE), the tempo and the selected track; a status line with the tape's speed while it plays (`100%`) and where the tape goes next (`CUE CHORUS IN 2 BARS`,

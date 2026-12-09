@@ -1,6 +1,6 @@
 # themes
 
-Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 2**.
+Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 3**.
 
 Version 20, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
 [theme_console](../theme_console/README.md). themes alone has no look of its own: with no look on, every screen is TE's. Without lanes a look has no waveform and

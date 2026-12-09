@@ -1,5 +1,32 @@
 # Changelog
 
+## tape views 3, 2026-12-09
+
+`tape-views-3.zip`: **lanes 113**, **markers 110**, **perform 10**, punch 8 (tape views 2's), **themes 28** with
+**theme_89mph 13** and **theme_console 11**, miditracks 54 (tape views 2's). All built with open-field's stock tools
+(base 65). Since tape views 2:
+
+- **DECK, a second look for tall lanes** (lanes 110 to 112, by @atticusmas): settings > PACKS > lanes > **look**. A
+  header in TE's own letters (tape, timecode, bar and beat, tempo, section, loop, what comes next), 4 or 8 numbered
+  lanes with waveforms, no reels. Tall lanes also on the stock 4-track screen.
+- **Track names** (markers 104, lanes 107, themes 21): HELP + the 3rd turn names the selected track (DRM, BAS, GTR,
+  KEY, PAD ...), kept in the tape, shown on TE's screen and in both looks.
+- **The song on the PERFORM face** (perform 7 to 10, markers 107 and 108, themes 25 to 27): the timer is the song's
+  playtime; one hit on another part queues it, a second makes it next, and nothing jumps in the middle of a section;
+  the song is kept in its tape now (before, it was lost at a restart).
+- **lanes on TE's screen** (109): no `INPUT OFF` words, the input meter greyed instead; `SNAP 1/16` small by the
+  timecode; lanes' words in the Field's own font.
+- **A new empty tape starts with TE's loop off** (markers 109).
+- **With Faust's current packs** (lanes 113, markers 110, themes 28): the lanes and both looks tell the base where
+  their rows are, so tape automation's marks land on them (base 55 on); the waveforms and flags of tracks 5-8 work
+  with 8 tracks 17 and later.
+
+Not seen on a unit: tape automation's marks over the lanes (emulator only); the waveforms of tracks 5-8 with 8 tracks
+17 on (computer tests only).
+
+Upgrade: copy the new files over the old ones. Files kept per tape (lanes' waveforms, miditracks' notes) still don't
+follow TE's tape copy and delete; DECK's own files do.
+
 ## recstart 15, 2026-12-05
 
 `recstart-15.zip`: **recstart 15**, built with open-field's stock tools. Since recstart 13, both by @atticusmas:

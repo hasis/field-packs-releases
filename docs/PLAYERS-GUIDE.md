@@ -36,7 +36,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
 | PATTERN: hold a note's key + 2nd / 3rd / 4th turn | probability / ratchet / length of that note | seqx |
 
-### Tape screen (tape views 2)
+### Tape screen (tape views 3)
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | HELP + 4th turn | height zoom: 8 / 4 / 2 / 1 tracks (right = more), following the selected track | lanes |
@@ -52,14 +52,14 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | 4th click | tape screen <-> the PERFORM face | perform |
 | PERFORM: hold HELP (HELP + 4th click keeps it) | EDIT the song: knobs PICK / MOVE / TIMES / BARS, clicks CUE / COPY / X2 / done, shift + 2nd click OUT, a marked key ADD | perform |
 | PERFORM: hold one of the 14 white keys from the lowest F (+ 1st..4th turn) | a punch-in effect while held (and its four values) | punch |
+| PERFORM: a white key held + shift + 4th turn | that effect's RELEASE: 1/64 of a beat to 2 bars | punch |
 | shift + 4th click | the selected track AUDIO <-> MIDI | miditracks |
 | shift + 1st click | the insert browser (3rd knob = channel, 4th = output: MIDI, SYNTH, DRUM, BOTH, PUNCH) | miditracks + seqbank |
-| PERFORM: a white key held + shift + 4th turn | that effect's RELEASE: 1/64 of a beat to 2 bars | punch |
 | shift + 2nd click / shift + 3rd click twice | insert the last pick again / clear the MIDI track | miditracks |
 | REC held on a MIDI track | record notes (without REC: audition only) | miditracks |
+| 3rd knob held + its turn (tape stopped, a MIDI track) | TRANSPOSE the loop or the bar: CHERD's scale steps (shift: semitones) | miditracks |
 
 ### Mixer
-| 3rd knob held + its turn (tape stopped, a MIDI track) | TRANSPOSE the loop or the bar: CHERD's scale steps (shift: semitones) | miditracks |
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | tap the mixer key (levels page up) | the next vu look (vu 36: OFF <-> the look HELP picked) | vu |
@@ -408,7 +408,7 @@ look, delete its pack.
 
 ---
 
-## 10. tape views: the tape screen (tape views 2)
+## 10. tape views: the tape screen (tape views 3)
 
 Eight packs for the tape screen, built to be taken in steps: **lanes** alone (waveforms, zoom, tall lanes, TE's look);
 **+ markers + perform and punch** (sections, the PERFORM face, punch-in effects); **+ themes and one look** (the full
@@ -428,11 +428,11 @@ here is on the **tape screen** unless it says otherwise. Settings: shift + COM, 
   waveform and MIDI notes; TE's loop sign and speed per cent sit top right beside TE's input meter, TE's timecode stays in its place. HELP + 4th turn then runs tall 8 / 4 / 2 / 1,
   `TAPE` (TE's screen with its 8 rows), `TAPE 1-4` / `TAPE 5-8`. Off while a theme paints the tape screen. With markers.pack
   installed (markers 96) its flags hang above the moved ruler.
+- Two clips touching on a track (a cut) keep TE's own colours, so the cut shows (lanes 101).
+- Without markers, HELP + 2nd turn is lanes' own time zoom: 1 to 32 bars, doubling.
 - On TE's own screen a clip narrower than about 8 px may show no waveform.
 
 ### 10.2 markers: sections on the tape (markers.pack)
-- Two clips touching on a track (a cut) keep TE's own colours, so the cut shows (lanes 101).
-- Without markers, HELP + 2nd turn is lanes' own time zoom: 1 to 32 bars, doubling.
 
 Up to 16 markers a tape, one a keyboard key, kept in the tape.
 

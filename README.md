@@ -127,7 +127,7 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
-## tape views 2: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 3: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 

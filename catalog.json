@@ -370,7 +370,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/lanes.pack",
     "follow": "main",
-    "version": 106,
+    "version": 113,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -395,7 +395,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/themes.pack",
     "follow": "main",
-    "version": 20,
+    "version": 28,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -414,7 +414,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/theme_89mph.pack",
     "follow": "main",
-    "version": 9,
+    "version": 13,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -433,7 +433,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/theme_console.pack",
     "follow": "main",
-    "version": 9,
+    "version": 11,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -452,7 +452,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/perform.pack",
     "follow": "main",
-    "version": 6,
+    "version": 10,
     "firmware": "1.7.3",
     "needs": [
       "markers"
@@ -503,7 +503,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/markers.pack",
     "follow": "main",
-    "version": 99,
+    "version": 110,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [

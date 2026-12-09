@@ -1,6 +1,6 @@
 # perform
 
-The PERFORM face and the song arranger on the tape screen. Part of **tape views 2**. Version 6. **Needs
+The PERFORM face and the song arranger on the tape screen. Part of **tape views 3**. Version 10. **Needs
 [markers](../markers/README.md).** Works with [themes](../themes/README.md) (the face in a look), [punch](../punch/README.md)
 (effects on the face), [miditracks](../miditracks/README.md). Without markers it does not load; without themes it
 draws its own plain face; without punch the face has no effects.
