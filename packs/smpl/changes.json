@@ -1,0 +1,8 @@
+{"changes": [
+  {"version": 41, "date": "2026-12-09", "items": [
+    "First beta. A sampler engine: plays SFZ instruments and SoundFonts (.sf2) from its USB folder, smpl.",
+    "Edit on the unit: record a key, trim, pitch, lock to the tempo, save as an SFZ map. Originals are never changed.",
+    "Auto-sample: plays a MIDI synth note by note, records it and builds a bank.",
+    "The instrument that played comes back after a restart."
+  ]}
+]}
