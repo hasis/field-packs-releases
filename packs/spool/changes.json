@@ -1,0 +1,8 @@
+{"changes": [
+  {"version": 11, "date": "2026-12-09", "items": [
+    "First beta. A synth engine that plays SoundFonts (.sf2), SFZ maps and .tar archives of them from its USB folder, spool.",
+    "Blue steps families, ochre steps patches, a press of either loads, red goes back.",
+    "The instrument that played comes back after a restart.",
+    "It asks 31 MiB of the base's spare memory at start; without it only small instruments load."
+  ]}
+]}
