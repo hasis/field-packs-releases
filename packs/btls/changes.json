@@ -1,6 +1,14 @@
 {
  "changes": [
   {
+   "version": 22,
+   "date": "2026-12-09",
+   "items": [
+    "Note names use flats (Db, Eb, Gb, Ab, Bb), as CHERD does.",
+    "Fixed: the pack wrote hundreds of log lines in the first seconds after each start."
+   ]
+  },
+  {
    "version": 21,
    "date": "2026-12-09",
    "items": [

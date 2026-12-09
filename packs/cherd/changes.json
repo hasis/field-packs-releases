@@ -1,0 +1,13 @@
+{
+ "changes": [
+  {
+   "version": 67,
+   "date": "2026-12-09",
+   "items": [
+    "With chief of staff: hold help and press a left key to lock a flavor from a train's page too.",
+    "The NEXT row of chords shows on the page a train opened.",
+    "In a train, Flow takes its colour from the chord before, as it does on CHERD's own page."
+   ]
+  }
+ ]
+}

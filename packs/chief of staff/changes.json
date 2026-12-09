@@ -1,0 +1,16 @@
+{
+ "changes": [
+  {
+   "version": 27,
+   "date": "2026-12-09",
+   "items": [
+    "First beta. A score your notes run through, on the synth and the drum, with up to four cars, each on its own knob.",
+    "Cars: CHERD (chords, with cherd.pack), ARP, SPLIT into two lanes by key, by velocity or as a layer, and TE ARP (the unit's own arpeggio).",
+    "Turn a knob to pick its car, press for its values, hold to switch it off or on, hold shift and turn to move it.",
+    "While you play, every note runs along the staff as a bright head at its pitch with a tail of light, in the colour of the car it left.",
+    "help opens 16 presets; six come with the pack. Under a CHERD car: its key, scale and the last chord, with real flat and diminished signs.",
+    "In the sequencer list it is called chiefofstaff."
+   ]
+  }
+ ]
+}
