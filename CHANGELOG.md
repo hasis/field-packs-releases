@@ -1,5 +1,34 @@
 # Changelog
 
+## tape views 4, 2026-12-10
+
+`tape-views-4.zip`: lanes 113 (tape views 3's), **markers 111**, **perform 11**, punch 8 (tape views 2's),
+**themes 31** with **theme_89mph 14** and theme_console 11 (tape views 3's), **miditracks 55**. All built with
+open-field's stock tools (base 65). Beside the zip, **vu 39** as one file, `packs/vu.pack` (its looks are unchanged).
+Since tape views 3:
+
+- **Markers at the play-head in FREE tempo** (markers 111): with the tape's tempo mode FREE, HELP + a key puts the
+  marker exactly where the play-head is. In the synced modes it snaps to the beat as before. Tapes marked by either
+  version open in the other.
+- **The record level on the looks** (themes 29 and 30): the level set with the orange knob on the tape screen shows
+  as an orange cap on the input meter in 89MPH and CONSOLE, and as a number (0 to 100) while the knob turns and for a
+  moment after.
+- **89MPH reads better** (theme_89mph 14): clips outside the section that is playing were faint green dots; they are
+  about two thirds brighter. The orange section and the selected clip are as before.
+- **TAPE held belongs to tape automation** (themes 31, perform 11, miditracks 55): with Faust's tape automation
+  installed, holding TAPE leaves the screen to its level page and the 4th knob's click to it; these packs stop
+  painting and stop taking that click while TAPE is down.
+- **VU gets its audio beside fx train and punch** (themes 31, vu 39): the two packs' sound stages declare 10,000
+  cycles each (20,000 and 24,000 before; they use about 8,500 at most). On a stock base that is the difference between
+  VU showing NO AUDIO TAP and VU working when fx train and punch are installed too. vu 39 also holds vu 38's EQ turns
+  recorded and played with a PUNCH track.
+
+Seen on a unit: themes 30's cap and number, theme_89mph 14, themes 31 and vu 39 with the tape playing (no block over
+the new figures), TAPE held with tape automation. Not seen on a unit: markers 111 in FREE tempo (the emulator and
+computer tests).
+
+Upgrade: copy the new files over the old ones.
+
 ## tape views 3, 2026-12-09
 
 `tape-views-3.zip`: **lanes 113**, **markers 110**, **perform 10**, punch 8 (tape views 2's), **themes 28** with

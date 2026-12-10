@@ -155,7 +155,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/vu.pack",
     "follow": "main",
-    "version": 36,
+    "version": 39,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -395,7 +395,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/themes.pack",
     "follow": "main",
-    "version": 28,
+    "version": 31,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -414,7 +414,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/theme_89mph.pack",
     "follow": "main",
-    "version": 13,
+    "version": 14,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -452,7 +452,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/perform.pack",
     "follow": "main",
-    "version": 10,
+    "version": 11,
     "firmware": "1.7.3",
     "needs": [
       "markers"
@@ -503,7 +503,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/markers.pack",
     "follow": "main",
-    "version": 110,
+    "version": 111,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -528,7 +528,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/miditracks.pack",
     "follow": "main",
-    "version": 54,
+    "version": 55,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [

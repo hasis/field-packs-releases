@@ -36,7 +36,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
 | PATTERN: hold a note's key + 2nd / 3rd / 4th turn | probability / ratchet / length of that note | seqx |
 
-### Tape screen (tape views 3)
+### Tape screen (tape views 4)
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | HELP + 4th turn | height zoom: 8 / 4 / 2 / 1 tracks (right = more), following the selected track | lanes |
@@ -408,7 +408,7 @@ look, delete its pack.
 
 ---
 
-## 10. tape views: the tape screen (tape views 3)
+## 10. tape views: the tape screen (tape views 4)
 
 Eight packs for the tape screen, built to be taken in steps: **lanes** alone (waveforms, zoom, tall lanes, TE's look);
 **+ markers + perform and punch** (sections, the PERFORM face, punch-in effects); **+ themes and one look** (the full

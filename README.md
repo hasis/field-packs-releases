@@ -83,7 +83,7 @@ version wrote into `user/synth_presets/<engine>/` stay as they were: delete that
 
 ## vu 36: visualizers on the mixer
 
-[vu](packs/vu/README.md) (`vu.pack`, version 36) paints the master mix (after the master effect) on TE's mixer levels
+[vu](packs/vu/README.md) (`vu.pack`, version 39) paints the master mix (after the master effect) on TE's mixer levels
 page. **HELP** on the levels page opens a picker of the looks installed (1st knob moves, click picks, HELP closes); a tap
 of the mixer key (let go within 0.3 s) turns the picked look on / off (OFF = TE's own mixer). On a look the 1st to 4th knobs turn TE's master EQ
 (LOW, MID, HIGH, ALL). With punch 3+ and **punch keys** on, the white keys hold punch's effects on a look (the effect's
@@ -127,7 +127,7 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
-## tape views 3: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 4: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 

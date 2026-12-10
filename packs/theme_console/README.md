@@ -1,6 +1,6 @@
 # theme_console
 
-A look for [themes](../themes/README.md): **CONSOLE**, an elbow header and pill lanes. Part of **tape views 3**.
+A look for [themes](../themes/README.md): **CONSOLE**, an elbow header and pill lanes. Part of **tape views 4**.
 Version 9. Needs themes (alone it loads and does nothing).
 
 - **Tape screen:** the elbow header with the tape number, the big time and bar.beat, the transport as a shape and a
