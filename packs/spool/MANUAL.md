@@ -50,7 +50,7 @@ SFZ instruments are listed before the SoundFonts. If you also have SMPL, SPOOL l
 
 | | |
 |---|---|
-| Sample memory | 31 MiB for the instrument that plays |
+| Sample memory | 31 MiB for the instrument that plays; 16 or 15 MiB when other packs have taken memory first |
 | SoundFonts | up to 16, with up to 1,024 presets each |
 | SFZ | up to 64 maps, 1,024 regions and 256 WAVs a map |
 | Sample data | 16-bit (24-bit SoundFonts are not read) |

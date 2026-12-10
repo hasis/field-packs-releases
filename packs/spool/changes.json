@@ -1,4 +1,8 @@
 {"changes": [
+  {"version": 12, "date": "2026-12-10", "items": [
+    "The sample memory is asked in two parts (16 + 15 MiB). When other packs have taken memory first, SPOOL keeps 16 or 15 MiB where version 11 fell back to 256 KiB.",
+    "With nothing in its way it has the full 31 MiB, as before."
+  ]},
   {"version": 11, "date": "2026-12-09", "items": [
     "First beta. A synth engine that plays SoundFonts (.sf2), SFZ maps and .tar archives of them from its USB folder, spool.",
     "Blue steps families, ochre steps patches, a press of either loads, red goes back.",
