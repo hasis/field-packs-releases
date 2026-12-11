@@ -1,8 +1,8 @@
 # themes
 
-Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 4**.
+Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 5**.
 
-Version 31, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
+Version 32, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
 [theme_console](../theme_console/README.md). themes alone has no look of its own: with no look on, every screen is TE's. Without lanes a look has no waveform and
 no height zoom; without markers no flags, sections or cue; without perform no PERFORM face.
 
@@ -10,7 +10,6 @@ no height zoom; without markers no flags, sections or cue; without perform no PE
 | --- | --- |
 | ![The tape screen in 89MPH](89mph-tape.png) | ![The tape screen in CONSOLE](console-tape.png) |
 | ![The PERFORM face in 89MPH](89mph-perform.png) | ![The PERFORM face in CONSOLE](console-perform.png) |
-
 
 ## Choosing a look
 
@@ -29,6 +28,8 @@ no height zoom; without markers no flags, sections or cue; without perform no PE
 - A PUNCH lane's recorded knob moves as a thin stepped line in the effect's block; the face names RELEASE while it is
   turned.
 - The **PERFORM face** (with perform): the parts as a set list, the song, EDIT, the punch-in strip.
+- **Tape automation's level page** (themes 32, with Faust's tape automation 13 or later): while TAPE is held, the look
+  keeps its header and draws the selected track's levels and fades in its own style.
 - **TE's mixer** levels page in the 89MPH look (CONSOLE leaves the mixer TE's).
 - TE's count-in while it counts (`COUNT 3`), in the look's own letters.
 - It steps back for TE's dialogs and menus; engines, sequencers and CHERD are never drawn over.

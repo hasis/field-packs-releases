@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.5.1** (wagons 23 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.6** (wagons 24 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **seq 1** (seqx, seqbank) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -36,7 +36,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
 | PATTERN: hold a note's key + 2nd / 3rd / 4th turn | probability / ratchet / length of that note | seqx |
 
-### Tape screen (tape views 4)
+### Tape screen (tape views 5)
 | Gesture | Does | Pack |
 | --- | --- | --- |
 | HELP + 4th turn | height zoom: 8 / 4 / 2 / 1 tracks (right = more), following the selected track | lanes |
@@ -89,7 +89,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 **Install** open-field first (0.24, base 42, with loader N1 or N2; older bases from 38 work too), with its install page ([open-field](https://github.com/LaP0573/open-field), `docs/guide.md`). Then take the packs you want:
 
 - **With the install page's packs section**, once these packs are in its catalog.
-- **The releases:** download the zip of the release you want from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.4 (once fx 1.5 is out): replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
+- **The releases:** download the zip of the release you want from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.5.1: replace wagons.pack (wagons 24: the pages in the layout of TE's own effect pages, the same sound). Coming from fx 1.4: replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
 - **By hand:** put the unit into disk mode, copy the `.pack` files (from the release zip, or built) into the folder `packs`, leave disk mode, switch the unit off and on. In the bootloader's drive mode the folder is `user/pk`. To take a pack away, delete its file there.
 
 **Safe start.** Hold **HELP** while you power on. No packs load. Use this when a pack stops the unit from starting; the disk mode still shows the folder `packs`, so you can delete or replace the file.
@@ -165,7 +165,7 @@ for the unit, `user/pf/cherd/chains.bin`. Details: [MANUAL.md, chapter 10b](../p
 
 ## 3. The fx packs: wagons (with BEIGNET), TUNE
 
-The **fx** release (fx 1.5.1): effect packs that work together (BEIGNET, beignet.pack in fx 1.2, is in wagons
+The **fx** release (fx 1.6): effect packs that work together (BEIGNET, beignet.pack in fx 1.2, is in wagons
 18; upgrading: delete beignet.pack), on Faust's stock open-field and on ours. GATE,
 FREEZE and TUNE follow CHERD's chord when CHERD (section 2) is installed.
 
@@ -408,7 +408,7 @@ look, delete its pack.
 
 ---
 
-## 10. tape views: the tape screen (tape views 4)
+## 10. tape views: the tape screen (tape views 5)
 
 Eight packs for the tape screen, built to be taken in steps: **lanes** alone (waveforms, zoom, tall lanes, TE's look);
 **+ markers + perform and punch** (sections, the PERFORM face, punch-in effects); **+ themes and one look** (the full

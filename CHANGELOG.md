@@ -1,5 +1,23 @@
 # Changelog
 
+## tape views 5, 2026-12-11
+
+`tape-views-5.zip`: **lanes 114**, **markers 113**, **themes 32**; perform 11, punch 8, theme_89mph 14, theme_console 11
+and miditracks 55 are tape views 4's files. All built with open-field's stock tools (base 65); markers 113 and themes
+32 are byte for byte the files on my unit. Since tape views 4:
+
+- **Tape automation's level page in the looks** (themes 32): with Faust's tape automation 13, holding TAPE on the
+  tape screen shows its level page drawn in 89MPH or CONSOLE, under the look's own header.
+- **Nothing painted over tape automation's page** (lanes 114, markers 112): lanes' waveforms and markers' flags step
+  aside while the page is up.
+- **A hold inside a longer loop** (markers 113): when the loop playing spans several sections, holding one of them
+  loops that section. Before, it said UNLOOP and the tape ran on.
+
+Seen on a unit: themes 32's page (the tape automation play test), lanes 114 and markers 113 running in my set.
+markers 113's hold inside a longer loop was checked on the computer and in the emulator.
+
+Upgrade: copy `lanes.pack`, `markers.pack` and `themes.pack` over the old ones.
+
 ## fx 1.6, 2026-12-11
 
 `fx-1.6.zip`: **wagons 24** and TUNE 30 (fx 1.5.1's file). Both built with open-field's stock tools (base 65); wagons 24

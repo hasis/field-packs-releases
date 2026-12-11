@@ -370,7 +370,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/lanes.pack",
     "follow": "main",
-    "version": 113,
+    "version": 114,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [
@@ -395,7 +395,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/themes.pack",
     "follow": "main",
-    "version": 31,
+    "version": 32,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [],
@@ -503,7 +503,7 @@
     "repository": "https://github.com/hasis/field-packs-releases",
     "path": "packs/markers.pack",
     "follow": "main",
-    "version": 111,
+    "version": 113,
     "firmware": "1.7.3",
     "needs": [],
     "folders": [

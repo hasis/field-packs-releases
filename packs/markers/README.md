@@ -1,6 +1,6 @@
 # markers
 
-Markers on the tape: set, name, cue, jump, loop and move sections. Part of **tape views 4**. Version 111. Needs nothing
+Markers on the tape: set, name, cue, jump, loop and move sections. Part of **tape views 5**. Version 113. Needs nothing
 else; [perform](../perform/README.md) needs it. With lanes' tall lanes the flags hang above the moved ruler;
 without lanes or themes they sit in TE's own layout; without
 punch, program changes go on to TE; without 8 tracks a move carries tracks 1-4.
@@ -14,7 +14,7 @@ Up to 16 markers a tape, one a keyboard key, kept inside the tape itself. On the
 | **HELP + shift + key** | clear it |
 | **shift + a marked key** | cue it: the tape goes there when the current section ends |
 | the same twice quickly | jump now |
-| shift + marked key **held 0.5 s** | loop that section (hold again inside the loop: release) |
+| shift + marked key **held 0.5 s** | loop that section (hold again inside that loop: release; inside a longer loop it loops this section) |
 | **HELP + left / right arrow** | previous / next marker |
 | **HELP + 2nd turn** | time zoom: a detent moves the view by an eighth of an octave, 0.25 to 32 bars across (flash `VIEW 5.7 BARS`) |
 | **HELP + 2nd click** | the time zoom back to AUTO |
