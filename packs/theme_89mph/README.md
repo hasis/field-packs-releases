@@ -2,6 +2,12 @@
 
 A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **tape views 4**. Version 14. Needs themes (alone it loads and does nothing).
 
+| | |
+| --- | --- |
+| ![The tape screen in 89MPH](89mph-tape.png) | ![The PERFORM face in 89MPH](89mph-perform.png) |
+| ![A punch-in effect held on the PERFORM face](89mph-punch.png) | ![The mixer in 89MPH](89mph-mixer.png) |
+
+
 - **Tape screen:** a header of segment readouts (the section's name in big letters, bar.beat, the time M:SS:FF), lamps
   (PLAY, LOOP, CUE), the tempo and the selected track; a status line with the tape's speed while it plays (`100%`) and where the tape goes next (`CUE CHORUS IN 2 BARS`,
   `LOOP ...`, `STOP TO <section> <bar.beat>` where a second STOP takes it); TE's loop lights LOOP; dot-matrix lanes, the

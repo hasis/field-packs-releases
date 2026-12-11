@@ -2,9 +2,15 @@
 
 Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 4**.
 
-Version 20, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
+Version 31, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
 [theme_console](../theme_console/README.md). themes alone has no look of its own: with no look on, every screen is TE's. Without lanes a look has no waveform and
 no height zoom; without markers no flags, sections or cue; without perform no PERFORM face.
+
+| 89MPH | CONSOLE |
+| --- | --- |
+| ![The tape screen in 89MPH](89mph-tape.png) | ![The tape screen in CONSOLE](console-tape.png) |
+| ![The PERFORM face in 89MPH](89mph-perform.png) | ![The PERFORM face in CONSOLE](console-perform.png) |
+
 
 ## Choosing a look
 
