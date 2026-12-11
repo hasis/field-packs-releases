@@ -202,9 +202,9 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
 - **BTLS 22**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-22-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/btls/MANUAL.md)
-- **Chief of Staff 27**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
+- **Chief of Staff 28**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
   arpeggio, or a split that sends each hand a different way.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-27-beta) ·
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-28-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
 - **CHERD 67**: chords from single keys. The left hand picks the kind of chord, the right hand the root, in your key
   and scale. This beta works with Chief of Staff.
