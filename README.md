@@ -3,16 +3,18 @@
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
 hasis. This repository holds the released pack files only (no sources). Six releases:
 
-## fx 1.5.1: effect packs
+## fx 1.6: effect packs
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 23 |
+| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 24 |
 | [TUNE](packs/tune/README.md) (`tune.pack`) | Pitch correction on the live input (shift + HELP) with harmonies, and a TUNE effect. | 30 |
+
+**Upgrading from fx 1.5.1: copy the new `wagons.pack` over the old one.** wagons 24 draws its pages the way TE draws its own effect pages: the effect's picture in the middle, the four values in the corners in the knobs' colours, and TE's FX OFF while it is off. BEIGNET's presets list looks like TE's effect list. The knobs that pick a setting (JUNEAUX's MODE, GATE's PATTERN, FREEZE's PITCH and FOLLOW, ROTARY's SPEED) move one setting a detent. The sound is the same. The new pages are by [@atticusmas](https://github.com/atticusmas). TUNE 30 is fx 1.5.1's file.
 
 **Upgrading from fx 1.5: copy the new `tune.pack` over the old one.** TUNE 30 fixes MONITOR, which switched the input the wrong way (a live input went off, an off input stayed off).
 
-**Upgrading from fx 1.4: copy the new `wagons.pack` over the old one.** wagons 23: BEIGNET at under half the cycles and GATE at a quarter, the same sound bit for bit; BOOST's budget 36,000 cycles; the effect pages are made when first shown (a faster start, less memory); BEIGNET's blank page fixed. TUNE 29 is fx 1.3's file.
+**Upgrading from fx 1.4: copy the new `wagons.pack` over the old one.** wagons 23 (fx 1.5): BEIGNET at under half the cycles and GATE at a quarter, the same sound bit for bit; BOOST's budget 36,000 cycles; the effect pages are made when first shown (a faster start, less memory); BEIGNET's blank page fixed.
 
 **snowtrain is retired** (December 2026; the fx 1.4 zip still holds snowtrain 24, fx 1.5 has none): delete `snowtrain.pack` from the unit. The effects ride Faust's fx train (the wagons pack's effects on its wagons) and the T3 effect list of each sound and the master.
 
@@ -20,15 +22,21 @@ Upgrading from fx 1.2: copy `wagons.pack` and delete `beignet.pack` (BEIGNET now
 
 GATE, FREEZE and TUNE follow CHERD's chord when CHERD is installed.
 
-| BEIGNET (in wagons) | TUNE |
-| --- | --- |
-| ![BEIGNET on the master](docs/screens/beignet.png) | ![TUNE](docs/screens/tune.png) |
-| ![BEIGNET's presets](docs/screens/beignet-presets.png) | |
+| wagons | | |
+| --- | --- | --- |
+| ![BOOST](docs/screenshots/wagons-boost.png) | ![GATE](docs/screenshots/wagons-gate.png) | ![FREEZE](docs/screenshots/wagons-freeze.png) |
+| BOOST | GATE | FREEZE |
+| ![TAPE](docs/screenshots/wagons-tape.png) | ![JUNEAUX](docs/screenshots/wagons-juneaux.png) | ![ROTARY](docs/screenshots/wagons-rotary.png) |
+| TAPE | JUNEAUX | ROTARY |
+| ![wagons on fx train](docs/screenshots/wagons-train.png) | | |
+| on fx train: BOOST and JUNEAUX as wagons | | |
 
-| wagons | |
-| --- | --- |
-| ![GATE](docs/screens/gate.png) | ![TAPE](docs/screens/tape.png) |
-| ![JUNEAUX](docs/screens/juneaux.png) | |
+| BEIGNET (in wagons) | | TUNE |
+| --- | --- | --- |
+| ![BEIGNET](docs/screenshots/wagons-beignet.png) | ![BEIGNET's presets](docs/screenshots/wagons-beignet-presets.png) | ![TUNE](docs/screens/tune.png) |
+| at POWDERED's values | its presets (HELP) | |
+| ![BEIGNET, GOLDEN](docs/screenshots/wagons-beignet-golden.png) | ![BEIGNET, LOFI](docs/screenshots/wagons-beignet-lofi.png) | |
+| GOLDEN loaded | LOFI loaded | |
 
 Screens captured on an OP-1 Field.
 

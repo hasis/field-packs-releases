@@ -1,5 +1,20 @@
 # Changelog
 
+## fx 1.6, 2026-12-11
+
+`fx-1.6.zip`: **wagons 24** and TUNE 30 (fx 1.5.1's file). Both built with open-field's stock tools (base 65); wagons 24
+is byte for byte the file on my unit. wagons 24's pages are by [@atticusmas](https://github.com/atticusmas):
+
+- **TE's effect-page layout:** each effect's picture in the middle, the four values in the corners in the knobs'
+  colours (blue, ochre, grey, orange), numbers 0 to 99 in TE's letters; BOOST's MIX is TE's ten-bar column.
+- **Switched off**, the page dims under TE's own FX OFF, as TE's effects do.
+- **BEIGNET's presets list** looks like TE's effect list; the second click on a preset asks `replace?`.
+- **Knobs that pick a setting move one setting a detent:** JUNEAUX's MODE, GATE's PATTERN, FREEZE's PITCH (a semitone)
+  and FOLLOW, ROTARY's SPEED. FREEZE's FOLLOW took 24 to 51 detents to flip before.
+- **The sound is wagons 23's**, and the pages take less time to draw.
+
+Upgrade: copy the new `wagons.pack` over the old one.
+
 ## tape views 4, 2026-12-10
 
 `tape-views-4.zip`: lanes 113 (tape views 3's), **markers 111**, **perform 11**, punch 8 (tape views 2's),

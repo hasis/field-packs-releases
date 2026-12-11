@@ -6,7 +6,7 @@
 repository's root: `OPEN_FIELD=<open-field> make wagons` (or `make check` for every pack); inside this folder its own
 `make pack` / `make check` work as before. The built file: [`dist/wagons.pack`](../wagons.pack).*
 
-Part of the **fx** release (wagons 23 in fx 1.5; wagons 18 in fx 1.3 and 1.4; wagons 17 in fx 1.2). Since wagons 20 an effect's page is made the first time it is opened, one slow frame, instead of all seven at the unit's start; since wagons 22 and 23 BEIGNET and GATE cost under half and a quarter of the cycles, the same sound bit for bit (CHANGELOG.md). Seven effects for the OP-1 Field, in one pack for [open-field](https://github.com/LaP0573/open-field) 0.12 (OS 1.7.3):
+Part of the **fx** release (wagons 24 in fx 1.6, its pages in the layout of TE's own effect pages; wagons 23 in fx 1.5 and 1.5.1; wagons 18 in fx 1.3 and 1.4; wagons 17 in fx 1.2). Since wagons 20 an effect's page is made the first time it is opened, one slow frame, instead of all seven at the unit's start; since wagons 22 and 23 BEIGNET and GATE cost under half and a quarter of the cycles, the same sound bit for bit (CHANGELOG.md). Seven effects for the OP-1 Field, in one pack for [open-field](https://github.com/LaP0573/open-field) 0.12 (OS 1.7.3):
 **BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY and BEIGNET** (ROTARY since wagons 15, fx 1.2; [BEIGNET](#beignet-a-mastering-sweetener),
 a mastering sweetener for the master slot, since wagons 18: it was `beignet.pack`, see [Install](#install)). Each one joins the unit's own effect lists (T3) for every synth sound, drum
 sound and the master, is saved with the sound, can be moved by the LFOs, and shows a faceplate of its own that moves
@@ -16,16 +16,23 @@ with the sound.
 
 ## Screenshots
 
-Renders from the packs' own pictures (`python3 -I src/face.py preview`, `src/wagon_art.py preview`; the texts in a stand-in font), also in [`pictures/`](pictures).
+wagons 24's pages, captured on an OP-1 Field: each effect on a wagon of fx train 29, opened with a tap, at its
+starting values. The renders of the older faceplates are in [`pictures/`](pictures).
 
 | | |
 |---|---|
 | ![BOOST](../../docs/screenshots/wagons-boost.png) | ![GATE](../../docs/screenshots/wagons-gate.png) |
-| **BOOST** (render) | **GATE** (render) |
+| **BOOST** | **GATE** |
 | ![FREEZE](../../docs/screenshots/wagons-freeze.png) | ![TAPE](../../docs/screenshots/wagons-tape.png) |
-| **FREEZE** (render) | **TAPE** (render) |
-| ![JUNEAUX](../../docs/screenshots/wagons-juneaux.png) | ![fx train](../../docs/screenshots/wagons-train.png) |
-| **JUNEAUX** (render) | **On fx train 18+** (render): JUNEAUX, TAPE, GATE, FREEZE as wagons. |
+| **FREEZE** | **TAPE** |
+| ![JUNEAUX](../../docs/screenshots/wagons-juneaux.png) | ![ROTARY](../../docs/screenshots/wagons-rotary.png) |
+| **JUNEAUX** | **ROTARY** |
+| ![BEIGNET](../../docs/screenshots/wagons-beignet.png) | ![BEIGNET's presets](../../docs/screenshots/wagons-beignet-presets.png) |
+| **BEIGNET** at POWDERED's values | **BEIGNET**'s presets (HELP) |
+| ![BEIGNET, GOLDEN](../../docs/screenshots/wagons-beignet-golden.png) | ![BEIGNET, LOFI](../../docs/screenshots/wagons-beignet-lofi.png) |
+| **BEIGNET**, GOLDEN loaded | **BEIGNET**, LOFI loaded |
+| ![fx train](../../docs/screenshots/wagons-train.png) | |
+| **On fx train**: BOOST and JUNEAUX as wagons, with their own pictures. | |
 
 ## The effects
 
