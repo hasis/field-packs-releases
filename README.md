@@ -186,6 +186,53 @@ its number. markers, perform and punch keep their data inside the tape: they fol
 **Upgrading from tape views 1:** copy the new files over the old ones (perform 6 is the same file). punch's knob values
 kept with a tape carry over.
 
+## Betas
+
+Packs that work on my unit but have not had enough players yet. Each is a pre-release with its `.pack` and manual; they
+live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) branch. If something breaks, tell me in
+[the issues](https://github.com/hasis/field-packs-releases/issues).
+
+- **SMPL 41**: a sampler engine for the synth and drum tracks. It plays SFZ instruments and SoundFonts you copy onto the
+  unit, and edits them on the unit: record a key, trim it, pitch it, lock it to the tempo, sample a whole synth over MIDI.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/smpl-41-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/smpl/MANUAL.md)
+- **SPOOL 12**: the same player as SMPL with no editor and 31 MiB of sample memory, for big SoundFonts.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/spool-12-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/spool/MANUAL.md)
+- **BTLS 22**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-22-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/btls/MANUAL.md)
+- **Chief of Staff 27**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
+  arpeggio, or a split that sends each hand a different way.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-27-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
+- **CHERD 67**: chords from single keys. The left hand picks the kind of chord, the right hand the root, in your key
+  and scale. This beta works with Chief of Staff.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-67-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/cherd/MANUAL.md)
+
+| SMPL | | |
+| --- | --- | --- |
+| ![SMPL playing an instrument](docs/screens/betas/smpl-playing.png) | ![SMPL's browser](docs/screens/betas/smpl-browse.png) | ![SMPL editing a key](docs/screens/betas/smpl-edit.png) |
+| playing | browsing the instruments | editing a key |
+
+| BTLS | |
+| --- | --- |
+| ![BTLS playing](docs/screens/betas/btls-playing.png) | ![BTLS's saved patterns](docs/screens/betas/btls-patterns.png) |
+| playing: the bottle lands on Gb2 | saved patterns |
+
+| Chief of Staff | |
+| --- | --- |
+| ![Chief of Staff's staff](docs/screens/betas/chief-of-staff-staff.png) | ![Chief of Staff's presets](docs/screens/betas/chief-of-staff-presets.png) |
+| a split: one hand into CHERD, the other into MAQAM | the presets |
+
+| CHERD | |
+| --- | --- |
+| ![CHERD playing G7](docs/screens/betas/cherd-chord.png) | ![CHERD's ARP page](docs/screens/betas/cherd-arp.png) |
+| G7, with the next chords to try | the ARP page (shift held) |
+
+Screens captured on an OP-1 Field.
+
 ## Install
 
 1. **Requirements:** an OP-1 Field on **OS 1.7.3** (the +0 and +1 releases both work) with open-field installed by Faust's install page
