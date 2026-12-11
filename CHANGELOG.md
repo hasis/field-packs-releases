@@ -13,8 +13,8 @@ and miditracks 55 are tape views 4's files. All built with open-field's stock to
 - **A hold inside a longer loop** (markers 113): when the loop playing spans several sections, holding one of them
   loops that section. Before, it said UNLOOP and the tape ran on.
 
-Seen on a unit: themes 32's page (the tape automation play test), lanes 114 and markers 113 running in my set.
-markers 113's hold inside a longer loop was checked on the computer and in the emulator.
+Seen on a unit: themes 32's page (the tape automation play test), markers 113's hold inside a longer loop (it cues the
+section, lands and loops it), lanes 114 and markers 113 running in my set.
 
 Upgrade: copy `lanes.pack`, `markers.pack` and `themes.pack` over the old ones.
 
