@@ -4,6 +4,8 @@ Waveforms and a height zoom on the OP-1 Field's own tape screen, in TE's look. P
 
 Version 114, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs nothing else; works alone.
 
+![TE's tape screen with lanes' waveforms in the clips (markers' flags above)](lanes-tape.png)
+
 ## What it does
 
 - **Waveforms** inside TE's clip bars. Settings > PACKS > lanes > **waveform** on (off at first). The tape has to have

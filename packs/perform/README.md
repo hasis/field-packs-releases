@@ -5,6 +5,10 @@ The PERFORM face and the song arranger on the tape screen. Part of **tape views 
 (effects on the face), [miditracks](../miditracks/README.md). Without markers it does not load; without themes it
 draws its own plain face; without punch the face has no effects.
 
+| 89MPH | CONSOLE |
+| --- | --- |
+| ![The PERFORM face in 89MPH: the markers as a set list](89mph-perform.png) | ![The PERFORM face in CONSOLE](console-perform.png) |
+
 ## The face
 
 - On the tape screen, **click the 4th knob** (no shift, no HELP): the tape screen <-> PERFORM. Kept after a restart.

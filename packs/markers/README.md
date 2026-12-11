@@ -5,6 +5,10 @@ else; [perform](../perform/README.md) needs it. With lanes' tall lanes the flags
 without lanes or themes they sit in TE's own layout; without
 punch, program changes go on to TE; without 8 tracks a move carries tracks 1-4.
 
+| On TE's tape screen (with lanes) | In the 89MPH look |
+| --- | --- |
+| ![Markers' flags DROP and PRE over TE's tape screen, the loop between them](markers-tape.png) | ![Markers in 89MPH: the part playing, the loop, the flags](89mph-tape.png) |
+
 Up to 16 markers a tape, one a keyboard key, kept inside the tape itself. On the tape screen:
 
 | Gesture | Does |
