@@ -1,5 +1,19 @@
 # Changelog
 
+## tape views 5.1, 2026-12-12
+
+`tape-views-5.1.zip`: **miditracks 56**, a hotfix; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph
+14 and theme_console 11 are tape views 5's files. Built with open-field's stock tools (base 65).
+
+- **MIDI tracks on the stock base** (miditracks 56): miditracks 55 asked the base for its working memory as the 4th
+  of its asks, but the stock tools leave one ask out (files per tape), so there the memory is the 3rd and the pack never
+  had it: no MIDI tracks, and shift + the 4th click did nothing. It now finds the memory by its kind. Reported by
+  [@dzwerg](https://github.com/dzwerg) in [open-field#279](https://github.com/LaP0573/open-field/issues/279).
+
+Seen on a unit: miditracks 55 from tape views 5 makes no MIDI track; this file, the same unit, does.
+
+Upgrade: copy `miditracks.pack` over the old one.
+
 ## tape views 5, 2026-12-11
 
 `tape-views-5.zip`: **lanes 114**, **markers 113**, **themes 32**; perform 11, punch 8, theme_89mph 14, theme_console 11
