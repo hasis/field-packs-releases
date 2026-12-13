@@ -1,683 +1,723 @@
 {
- "packs": [
-  {
-   "id": "miditracks",
-   "name": "miditracks",
-   "version": 57,
-   "line": "Any tape track can be a MIDI track: record notes against the tape, play them to the synth, the drum or MIDI out.",
-   "gestures": [
+  "packs": [
     {
-     "title": "Make a track MIDI",
-     "does": "The selected track AUDIO <-> MIDI.",
-     "steps": [
-      {
-       "say": "On the tape screen, pick a track",
-       "press": [
-        "tape",
-        "t3"
-       ],
-       "shot": "img/mt-t3.png"
-      },
-      {
-       "say": "Hold shift, click the 4th knob: the flash names it (T3 CH3 MIDI)",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k4"
-       ],
-       "shot": "img/mt-t3-midi.png"
-      }
-     ]
+      "id": "miditracks",
+      "name": "miditracks",
+      "version": 57,
+      "line": "Any tape track can be a MIDI track: record notes against the tape, play them to the synth, the drum or MIDI out.",
+      "gestures": [
+        {
+          "title": "Make a track MIDI",
+          "does": "The selected track AUDIO <-> MIDI.",
+          "steps": [
+            {
+              "say": "On the tape screen, pick a track",
+              "press": [
+                "tape",
+                "t3"
+              ],
+              "shot": "img/mt-t3.png"
+            },
+            {
+              "say": "Hold shift, click the 4th knob: the flash names it (T3 CH3 MIDI)",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "shot": "img/mt-t3-midi.png",
+              "why": "A MIDI track keeps notes against the tape instead of audio and plays them to the synth, the drum or MIDI out. Any track 1-4 can be one; 8 tracks adds 5-8."
+            }
+          ]
+        },
+        {
+          "title": "Record notes",
+          "does": "REC held on a MIDI track records: play keys or send MIDI in. Playing without REC only auditions.",
+          "steps": [
+            {
+              "say": "Pick the MIDI track",
+              "press": [
+                "t3"
+              ]
+            },
+            {
+              "say": "Hold REC, play keys",
+              "hold": [
+                "rec"
+              ],
+              "press": [
+                "c4",
+                "e4",
+                "g4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "ROUTING page",
+          "does": "The ROUTING page of the selected MIDI track: channel, output, to track, transpose.",
+          "steps": [
+            {
+              "say": "Hold the 4th knob, click the 3rd",
+              "hold": [
+                "k4"
+              ],
+              "press": [
+                "k3"
+              ],
+              "shot": "img/mt-routing.png",
+              "why": "The page shows where the track goes (e.g. T6 > SYNTH > T7), with a knob for each setting."
+            },
+            {
+              "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th TRANSPOSE",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ],
+              "shot": "img/mt-routing-set.png",
+              "why": "CHANNEL: the MIDI channel. OUTPUT: where the notes play: MIDI out, the synth, the drum, BOTH, or PUNCH (the notes hold punch's effects). TO TRACK: the audio track GO selects, kept with the tape. TRANSPOSE: as the 3rd knob's hold."
+            },
+            {
+              "say": "With a TO TRACK set, the 3rd click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there",
+              "press": [
+                "k3"
+              ],
+              "shot": "img/mt-routing-go.png",
+              "why": "To put a MIDI part onto an audio track: you hear it on the synth, and REC + PLAY records it there. GO only selects the track."
+            },
+            {
+              "say": "HELP, T1-T4, the tape key or the same gesture close it",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Insert browser",
+          "does": "Genres, slots, NOW / MIDI FILES (needs seqbank). A click on a slot inserts it (tape stopped).",
+          "steps": [
+            {
+              "say": "Hold shift, click the 1st knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ],
+              "shot": "img/mt-browser.png",
+              "why": "Inserting puts a slot from seqbank's genres, or a MIDI file, onto the MIDI track. The tape has to be stopped."
+            },
+            {
+              "say": "3rd knob: MIDI channel. 4th knob: output (MIDI, SYNTH, DRUM, BOTH, PUNCH)",
+              "turn": [
+                "k3+",
+                "k4+"
+              ],
+              "shot": "img/mt-browser.png"
+            }
+          ]
+        },
+        {
+          "title": "Insert the last pick again",
+          "does": "The last pick from the insert browser, once more.",
+          "steps": [
+            {
+              "say": "Hold shift, click the 2nd knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Transpose the loop",
+          "does": "Tape stopped: the loop (or the bar under the play-head) a step of CHERD's scale a detent (no CHERD: semitones). One TE undo takes the hold back.",
+          "steps": [
+            {
+              "say": "Hold the 3rd knob and turn it",
+              "hold": [
+                "k3"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "why": "Moves the notes up or down. With CHERD, a detent is a step of CHERD's scale, so the notes stay in its key; without CHERD, a semitone."
+            },
+            {
+              "say": "shift too: semitones",
+              "hold": [
+                "k3",
+                "shift"
+              ],
+              "turn": [
+                "k3+"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clear the MIDI track",
+          "does": "The whole MIDI track (tape stopped).",
+          "steps": [
+            {
+              "say": "Hold shift, click the 3rd knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k3"
+              ]
+            },
+            {
+              "say": "Again within 1.5 s",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "EDIT in the PATTERN grid",
+          "does": "The MIDI track's bar in TE's grid.",
+          "steps": [
+            {
+              "say": "On the PATTERN screen: hold shift, click the 4th knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "why": "EDIT puts the MIDI track's bar into TE's PATTERN grid, so you change its notes there; with seqx, note lengths too."
+            },
+            {
+              "say": "shift + 4th turn: next bar",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ]
+            },
+            {
+              "say": "shift + 4th click again: write it back",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "why": "Writes the edited bar back onto the tape's MIDI track."
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Record notes",
-     "does": "REC held on a MIDI track records: play keys or send MIDI in. Playing without REC only auditions.",
-     "steps": [
-      {
-       "say": "Pick the MIDI track",
-       "press": [
-        "t3"
-       ]
-      },
-      {
-       "say": "Hold REC, play keys",
-       "hold": [
-        "rec"
-       ],
-       "press": [
-        "c4",
-        "e4",
-        "g4"
-       ]
-      }
-     ]
+      "id": "markers",
+      "name": "markers",
+      "version": 113,
+      "line": "16 markers a tape: set, name, cue, jump, loop, move a section. A move moves the tape's audio; one undo takes it back.",
+      "gestures": [
+        {
+          "title": "Set and name a marker",
+          "does": "One marker a keyboard key, at the play-head, on the beat.",
+          "steps": [
+            {
+              "say": "Hold HELP, press a key (here G)",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "g3"
+              ],
+              "shot": "img/tape-flags.png",
+              "why": "A marker is a named place on the tape, one a keyboard key, up to 16 a tape, kept inside the tape itself (TE's tape copy and delete carry them)."
+            },
+            {
+              "say": "Keep HELP held, turn the 1st knob: INTRO, VERSE, PRE, CHORUS, BRIDGE, BREAK, BUILD, DROP, SOLO, OUTRO, or a letter",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/markers-name.png"
+            }
+          ]
+        },
+        {
+          "title": "Clear a marker",
+          "does": "A key that already has a marker is not moved: clear it, then set it.",
+          "steps": [
+            {
+              "say": "Hold HELP and shift, press the key",
+              "hold": [
+                "help",
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cue and jump",
+          "does": "The tape goes there when the current section ends; twice quickly jumps now.",
+          "steps": [
+            {
+              "say": "Hold shift, press a marked key",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "A cue waits: the tape goes to that marker when the current section ends, not at once."
+            },
+            {
+              "say": "The same twice quickly: jump now",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "A jump goes there now, mid-section."
+            },
+            {
+              "say": "Any screen: hold TAPE, press a marked key: the same cue",
+              "hold": [
+                "tape"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "The same cue without going to the tape screen."
+            }
+          ]
+        },
+        {
+          "title": "Loop a section",
+          "does": "Loops the section from that marker. Hold again inside that loop: release.",
+          "steps": [
+            {
+              "say": "Hold shift, hold a marked key 0.5 s",
+              "hold": [
+                "shift",
+                "g3"
+              ],
+              "shot": "img/tape-flags.png",
+              "why": "The tape repeats that section; inside a longer loop it loops this section."
+            }
+          ]
+        },
+        {
+          "title": "Previous / next marker",
+          "does": "Steps to the previous or next marker.",
+          "steps": [
+            {
+              "say": "Hold HELP, press left",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "left"
+              ]
+            },
+            {
+              "say": "Hold HELP, press right",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "right"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Time zoom",
+          "does": "0.25 to 32 bars across, an eighth of an octave a detent.",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 2nd knob (flash VIEW 9.5 BARS)",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/markers-zoom.png",
+              "why": "The time zoom sets how much of the tape the screen shows across: 0.25 to 32 bars."
+            },
+            {
+              "say": "Hold HELP, click the 2nd knob: back to AUTO",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k2"
+              ],
+              "why": "Lets go of your zoom: AUTO again."
+            }
+          ]
+        },
+        {
+          "title": "Arrange: move a section",
+          "does": "Tape stopped. Arrange moves audio on the tape: try it on a copy of a tape first. One TE undo takes it back.",
+          "steps": [
+            {
+              "say": "Hold HELP, click the 3rd knob: pick a section",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k3"
+              ],
+              "why": "Arrange moves a whole section, its audio on the tape's tracks (1-4 without 8 tracks), to another place on the tape."
+            },
+            {
+              "say": "Turn the 3rd knob: move it",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k3+"
+              ]
+            },
+            {
+              "say": "Click the 3rd knob: commit",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k3"
+              ],
+              "why": "Commit moves the audio. One TE undo takes it back."
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "ROUTING page",
-     "does": "The ROUTING page of the selected MIDI track: channel, output, to track, transpose.",
-     "steps": [
-      {
-       "say": "Hold the 4th knob, click the 3rd",
-       "hold": [
-        "k4"
-       ],
-       "press": [
-        "k3"
-       ],
-       "shot": "img/mt-routing.png"
-      },
-      {
-       "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th TRANSPOSE",
-       "turn": [
-        "k1+",
-        "k2+",
-        "k3+",
-        "k4+"
-       ],
-       "shot": "img/mt-routing-set.png"
-      },
-      {
-       "say": "With a TO TRACK set, the 3rd click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there",
-       "press": [
-        "k3"
-       ],
-       "shot": "img/mt-routing-go.png"
-      },
-      {
-       "say": "HELP, T1-T4, the tape key or the same gesture close it",
-       "press": [
-        "help"
-       ]
-      }
-     ]
+      "id": "cherd",
+      "name": "CHERD",
+      "version": 57,
+      "line": "A chord sequencer in the synth's sequencer list. Keys play chords, with flavors, strum, comp, arp and a FEEL page.",
+      "gestures": [
+        {
+          "title": "Turn it on",
+          "does": "CHERD is the eighth entry of the sequencer list.",
+          "steps": [
+            {
+              "say": "Synth mode",
+              "press": [
+                "synth"
+              ]
+            },
+            {
+              "say": "Hold shift, press the sequencer key: the sequencer list",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "seq"
+              ]
+            },
+            {
+              "say": "Pick CHERD, the eighth entry",
+              "shot": "img/cherd-page.png"
+            }
+          ]
+        },
+        {
+          "title": "Play chords",
+          "does": "Right octave keys are roots: each plays its chord. The left octave picks its flavor.",
+          "steps": [
+            {
+              "say": "Press a right octave key",
+              "press": [
+                "g4"
+              ],
+              "shot": "img/cherd-page.png",
+              "why": "With no left key held, a root plays the chord your key and scale give that note: in C, C gives C, D gives Dm, G gives G."
+            },
+            {
+              "say": "NEXT names up to three likely next chords: press the key with the big white 1",
+              "press": [
+                "g4"
+              ],
+              "shot": "img/cherd-next.png",
+              "why": "NEXT is a hint, never a rule: chords that often come next in your key and Flow, the likeliest first. Off: settings > PACKS > cherd > hints."
+            },
+            {
+              "say": "Hold a left key (D = 7th), press a root",
+              "hold": [
+                "d4"
+              ],
+              "press": [
+                "g4"
+              ],
+              "shot": "img/cherd-chord.png",
+              "why": "A left key overrides the chord: hold 7th and C becomes Cmaj7, hold minor and it becomes Cm."
+            },
+            {
+              "say": "Hold ALT (C#), press a root",
+              "hold": [
+                "c#4"
+              ],
+              "press": [
+                "g4"
+              ],
+              "why": "Alt turns any root into a dominant seventh, altered (alone: the 7b9). It ignores the key, the scale and the genre, so it plays the same chord on that root every time."
+            }
+          ]
+        },
+        {
+          "title": "Key, Scale, Spread, Flow",
+          "does": "The key and scale the roots play in, the chord's shape, and a genre.",
+          "steps": [
+            {
+              "say": "1st: Key (circle of fifths)",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/cherd-page.png",
+              "why": "The key you play in. It moves round the circle of fifths, so each step is a close neighbour."
+            },
+            {
+              "say": "2nd: Scale",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/cherd-page.png",
+              "why": "Which notes are in the key. With a scale set, each root plays its own chord from that scale; off plays plain major chords."
+            },
+            {
+              "say": "3rd: Spread (close, open, wide, bass, lead)",
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/cherd-page.png",
+              "why": "The shape of the chord: close (tight), open (airy), wide, bass (a bass note under it). Lead turns the keys into single melody notes in your key and scale."
+            },
+            {
+              "say": "4th: Flow (off, color, jazz, pop, soul, gospel, bossa, ambient, blues, rock, monk, django)",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/cherd-page.png",
+              "why": "A genre that dresses the chords you didn't choose yourself, adding its sevenths, ninths or suspensions. Jazz is a good first try. Off plays them plain."
+            }
+          ]
+        },
+        {
+          "title": "FEEL, strum, comp, arp",
+          "does": "The FEEL page, strum, comp and the arpeggiator.",
+          "steps": [
+            {
+              "say": "1st click: FEEL page (Smooth, Swing, Human, comp pattern)",
+              "press": [
+                "k1"
+              ],
+              "shot": "img/cherd-feel.png",
+              "why": "Smooth: each chord takes the inversion nearest the last, so changes move by steps. Swing: comp off-beats late. Human: small loudness and timing differences, like a real hand. Comp pattern: the rhythm the 3rd click turns on."
+            },
+            {
+              "say": "2nd click: strum off, up, down, alt (on FEEL: the SNAP grid)",
+              "press": [
+                "k2"
+              ],
+              "why": "Plays the chord's notes one after another, like a strum, instead of all at once."
+            },
+            {
+              "say": "3rd click: comp on / off",
+              "press": [
+                "k3"
+              ],
+              "why": "Comp plays the held chord in a rhythm (picked on the FEEL page)."
+            },
+            {
+              "say": "4th click: arp on / off",
+              "press": [
+                "k4"
+              ],
+              "why": "Hold a chord and the arp plays its tones one after another on the sequencer clock; the ARP page sets it up."
+            }
+          ]
+        },
+        {
+          "title": "ARP page",
+          "does": "CHERD's own arpeggiator: mode, rate, gate, octaves.",
+          "steps": [
+            {
+              "say": "Hold shift",
+              "hold": [
+                "shift"
+              ],
+              "shot": "img/cherd-arp.png",
+              "why": "1st Mode (UP, DOWN, UP-DOWN, RANDOM), 2nd Rate (1/4 to 1/32), 3rd Gate (how long each note sounds, 10-100% of a step), 4th Octaves (1-3)."
+            },
+            {
+              "say": "shift + 4th click keeps it open (again: lets it go)",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "shot": "img/cherd-arp.png",
+              "why": "Keeps the page open, so both hands are free to play while you turn its knobs."
+            },
+            {
+              "say": "HELP (let go, no key under it): one step back",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "LOCK a flavor",
+          "does": "That flavor stays on every chord as if held, until HELP + the key again. Saved with the tape.",
+          "steps": [
+            {
+              "say": "Hold HELP, press a left key (E = Spice)",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "e4"
+              ],
+              "why": "Spice (the E key) plays the full, rich chord: a seventh with its ninth, and the 13th (on minor the 11th) in place of the fifth. Locked, every chord plays that way with no key held."
+            }
+          ]
+        },
+        {
+          "title": "Record",
+          "does": "With REC held the flavor keys go to CHERD only and do not start the tape; only a root starts it.",
+          "steps": [
+            {
+              "say": "Hold REC, hold a flavor",
+              "hold": [
+                "rec",
+                "d4"
+              ],
+              "why": "So you can set a flavor before the take starts."
+            },
+            {
+              "say": "Press a root: the tape starts",
+              "hold": [
+                "rec",
+                "d4"
+              ],
+              "press": [
+                "g4"
+              ]
+            },
+            {
+              "say": "Tap the sequencer key to come back to CHERD's page: TE keeps recording",
+              "press": [
+                "seq"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Insert browser",
-     "does": "Genres, slots, NOW / MIDI FILES (needs seqbank). A click on a slot inserts it (tape stopped).",
-     "steps": [
-      {
-       "say": "Hold shift, click the 1st knob",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k1"
-       ],
-       "shot": "img/mt-browser.png"
-      },
-      {
-       "say": "3rd knob: MIDI channel. 4th knob: output (MIDI, SYNTH, DRUM, BOTH, PUNCH)",
-       "turn": [
-        "k3+",
-        "k4+"
-       ],
-       "shot": "img/mt-browser.png"
-      }
-     ]
-    },
-    {
-     "title": "Insert the last pick again",
-     "does": "shift + 2nd click.",
-     "steps": [
-      {
-       "say": "Hold shift, click the 2nd knob",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k2"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Transpose the loop",
-     "does": "Tape stopped: the loop (or the bar under the play-head) a step of CHERD's scale a detent (no CHERD: semitones). One TE undo takes the hold back.",
-     "steps": [
-      {
-       "say": "Hold the 3rd knob and turn it",
-       "hold": [
-        "k3"
-       ],
-       "turn": [
-        "k3+"
-       ]
-      },
-      {
-       "say": "shift too: semitones",
-       "hold": [
-        "k3",
-        "shift"
-       ],
-       "turn": [
-        "k3+"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Clear the MIDI track",
-     "does": "The whole MIDI track (tape stopped).",
-     "steps": [
-      {
-       "say": "Hold shift, click the 3rd knob",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k3"
-       ]
-      },
-      {
-       "say": "Again within 1.5 s",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k3"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "EDIT in the PATTERN grid",
-     "does": "The MIDI track's bar in TE's grid.",
-     "steps": [
-      {
-       "say": "On the PATTERN screen: hold shift, click the 4th knob",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k4"
-       ]
-      },
-      {
-       "say": "shift + 4th turn: next bar",
-       "hold": [
-        "shift"
-       ],
-       "turn": [
-        "k4+"
-       ]
-      },
-      {
-       "say": "shift + 4th click again: write it back",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k4"
-       ]
-      }
-     ]
+      "id": "lanes",
+      "name": "lanes",
+      "version": 114,
+      "line": "Waveforms in the tape screen's clips, a height zoom (HELP + 4th knob) and tall lanes, in TE's own look.",
+      "gestures": [
+        {
+          "title": "Waveforms",
+          "does": "Settings > PACKS > lanes > waveform on (off at first). The tape has to have been heard first; wave fill reads the rest with the tape stopped.",
+          "steps": [
+            {
+              "say": "Settings > PACKS > lanes > waveform",
+              "shot": "img/tape-flags.png",
+              "why": "Draws each clip's audio as a waveform inside TE's clip bars. A part not played since you switched it on shows a dotted line until the tape plays over it; wave fill (same menu) fills the rest with the tape stopped."
+            }
+          ]
+        },
+        {
+          "title": "Height zoom",
+          "does": "8 / 4 / 2 / 1 tracks (turning right shows more). The page follows the selected track.",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 4th knob (flash LANES 1-4)",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k4-"
+              ],
+              "shot": "img/lanes-zoom.png",
+              "why": "The height zoom shows fewer tracks, each taller: 8, 4, 2 or 1."
+            },
+            {
+              "say": "TE's track keys scroll it",
+              "press": [
+                "t1",
+                "t2",
+                "t3",
+                "t4"
+              ],
+              "shot": "img/lanes-zoom.png"
+            }
+          ]
+        },
+        {
+          "title": "Track names",
+          "does": "With markers: names the selected track (DRM, BAS, GTR, KEY ...).",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 3rd knob",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "why": "The name stands beside the track's digit and on the lanes' tags."
+            }
+          ]
+        },
+        {
+          "title": "Tall lanes and DECK",
+          "does": "Settings > PACKS > lanes > tall lanes (off at first). DECK, by @atticusmas: settings > PACKS > lanes > look: tall / deck.",
+          "steps": [
+            {
+              "say": "Settings > PACKS > lanes > tall lanes",
+              "why": "Tall lanes: TE's header stays, its ruler moves up and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform and MIDI notes."
+            },
+            {
+              "say": "HELP + the 4th turn zooms it: tall 8 / 4 / 2 / 1, TAPE, TAPE 1-4 / TAPE 5-8",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "why": "TAPE is TE's own screen with its 8 rows. DECK, by @atticusmas, is a second look for tall lanes: a header with the tape, timecode, bar and beat, tempo and the section, and numbered lanes."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "markers",
-   "name": "markers",
-   "version": 113,
-   "line": "16 markers a tape: set, name, cue, jump, loop, move a section. A move moves the tape's audio; one undo takes it back.",
-   "gestures": [
-    {
-     "title": "Set and name a marker",
-     "does": "One marker a keyboard key, at the play-head, on the beat.",
-     "steps": [
-      {
-       "say": "Hold HELP, press a key (here G)",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "g3"
-       ],
-       "shot": "img/tape-flags.png"
-      },
-      {
-       "say": "Keep HELP held, turn the 1st knob: INTRO, VERSE, PRE, CHORUS, BRIDGE, BREAK, BUILD, DROP, SOLO, OUTRO, or a letter",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k1+"
-       ],
-       "shot": "img/markers-name.png"
-      }
-     ]
-    },
-    {
-     "title": "Clear a marker",
-     "does": "A key that already has a marker is not moved: clear it, then set it.",
-     "steps": [
-      {
-       "say": "Hold HELP and shift, press the key",
-       "hold": [
-        "help",
-        "shift"
-       ],
-       "press": [
-        "g3"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Cue and jump",
-     "does": "The tape goes there when the current section ends; twice quickly jumps now.",
-     "steps": [
-      {
-       "say": "Hold shift, press a marked key",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "g3"
-       ]
-      },
-      {
-       "say": "The same twice quickly: jump now",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "g3"
-       ]
-      },
-      {
-       "say": "Any screen: hold TAPE, press a marked key: the same cue",
-       "hold": [
-        "tape"
-       ],
-       "press": [
-        "g3"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Loop a section",
-     "does": "Hold again inside that loop: release.",
-     "steps": [
-      {
-       "say": "Hold shift, hold a marked key 0.5 s",
-       "hold": [
-        "shift",
-        "g3"
-       ],
-       "shot": "img/tape-flags.png"
-      }
-     ]
-    },
-    {
-     "title": "Previous / next marker",
-     "does": "HELP + left / right arrow.",
-     "steps": [
-      {
-       "say": "Hold HELP, press left",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "left"
-       ]
-      },
-      {
-       "say": "Hold HELP, press right",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "right"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Time zoom",
-     "does": "0.25 to 32 bars across, an eighth of an octave a detent.",
-     "steps": [
-      {
-       "say": "Hold HELP, turn the 2nd knob (flash VIEW 9.5 BARS)",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k2+"
-       ],
-       "shot": "img/markers-zoom.png"
-      },
-      {
-       "say": "Hold HELP, click the 2nd knob: back to AUTO",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "k2"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Arrange: move a section",
-     "does": "Tape stopped. Arrange moves audio on the tape: try it on a copy of a tape first. One TE undo takes it back.",
-     "steps": [
-      {
-       "say": "Hold HELP, click the 3rd knob: pick a section",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "k3"
-       ]
-      },
-      {
-       "say": "Turn the 3rd knob: move it",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k3+"
-       ]
-      },
-      {
-       "say": "Click the 3rd knob: commit",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "k3"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cherd",
-   "name": "CHERD",
-   "version": 57,
-   "line": "A chord sequencer in the synth's sequencer list. Keys play chords, with flavors, strum, comp, arp and a FEEL page.",
-   "gestures": [
-    {
-     "title": "Turn it on",
-     "does": "CHERD is the eighth entry of the sequencer list.",
-     "steps": [
-      {
-       "say": "Synth mode",
-       "press": [
-        "synth"
-       ]
-      },
-      {
-       "say": "Hold shift, press the sequencer key: the sequencer list",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "seq"
-       ]
-      },
-      {
-       "say": "Pick CHERD, the eighth entry",
-       "shot": "img/cherd-page.png"
-      }
-     ]
-    },
-    {
-     "title": "Play chords",
-     "does": "Right octave keys are roots: each plays its chord. The left octave picks its flavor.",
-     "steps": [
-      {
-       "say": "Press a right octave key",
-       "press": [
-        "g4"
-       ],
-       "shot": "img/cherd-page.png"
-      },
-      {
-       "say": "NEXT names up to three likely next chords: press the key with the big white 1",
-       "press": [
-        "g4"
-       ],
-       "shot": "img/cherd-next.png"
-      },
-      {
-       "say": "Hold a left key (D = 7th), press a root",
-       "hold": [
-        "d4"
-       ],
-       "press": [
-        "g4"
-       ],
-       "shot": "img/cherd-chord.png"
-      }
-     ]
-    },
-    {
-     "title": "Key, Scale, Spread, Flow",
-     "does": "The four knobs.",
-     "steps": [
-      {
-       "say": "1st: Key (circle of fifths)",
-       "turn": [
-        "k1+"
-       ],
-       "shot": "img/cherd-page.png",
-       "why": "The key you play in. It moves round the circle of fifths, so each step is a close neighbour."
-      },
-      {
-       "say": "2nd: Scale",
-       "turn": [
-        "k2+"
-       ],
-       "shot": "img/cherd-page.png",
-       "why": "Which notes are in the key. With a scale set, each root plays its own chord from that scale; off plays plain major chords."
-      },
-      {
-       "say": "3rd: Spread (close, open, wide, bass, lead)",
-       "turn": [
-        "k3+"
-       ],
-       "shot": "img/cherd-page.png",
-       "why": "The shape of the chord: close (tight), open (airy), wide, bass (a bass note under it). Lead turns the keys into single melody notes in your key and scale."
-      },
-      {
-       "say": "4th: Flow (off, color, jazz, pop, soul, gospel, bossa, ambient, blues, rock, monk, django)",
-       "turn": [
-        "k4+"
-       ],
-       "shot": "img/cherd-page.png",
-       "why": "A genre that dresses the chords you didn't choose yourself, adding its sevenths, ninths or suspensions. Jazz is a good first try. Off plays them plain."
-      }
-     ]
-    },
-    {
-     "title": "FEEL, strum, comp, arp",
-     "does": "The four clicks.",
-     "steps": [
-      {
-       "say": "1st click: FEEL page (Smooth, Swing, Human, comp pattern)",
-       "press": [
-        "k1"
-       ],
-       "shot": "img/cherd-feel.png",
-       "why": "Smooth: each chord takes the inversion nearest the last, so changes move by steps. Swing: comp off-beats late. Human: small loudness and timing differences, like a real hand. Comp pattern: the rhythm the 3rd click turns on."
-      },
-      {
-       "say": "2nd click: strum off, up, down, alt (on FEEL: the SNAP grid)",
-       "press": [
-        "k2"
-       ],
-       "why": "Plays the chord's notes one after another, like a strum, instead of all at once."
-      },
-      {
-       "say": "3rd click: comp on / off",
-       "press": [
-        "k3"
-       ],
-       "why": "Comp plays the held chord in a rhythm (picked on the FEEL page)."
-      },
-      {
-       "say": "4th click: arp on / off",
-       "press": [
-        "k4"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "ARP page",
-     "does": "Mode, rate, gate, octaves.",
-     "steps": [
-      {
-       "say": "Hold shift",
-       "hold": [
-        "shift"
-       ],
-       "shot": "img/cherd-arp.png"
-      },
-      {
-       "say": "shift + 4th click keeps it open (again: lets it go)",
-       "hold": [
-        "shift"
-       ],
-       "press": [
-        "k4"
-       ],
-       "shot": "img/cherd-arp.png"
-      },
-      {
-       "say": "HELP (let go, no key under it): one step back",
-       "press": [
-        "help"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "LOCK a flavor",
-     "does": "That flavor stays on every chord as if held, until HELP + the key again. Saved with the tape.",
-     "steps": [
-      {
-       "say": "Hold HELP, press a left key (E = Spice)",
-       "hold": [
-        "help"
-       ],
-       "press": [
-        "e4"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Record",
-     "does": "With REC held the flavor keys go to CHERD only and do not start the tape; only a root starts it.",
-     "steps": [
-      {
-       "say": "Hold REC, hold a flavor",
-       "hold": [
-        "rec",
-        "d4"
-       ]
-      },
-      {
-       "say": "Press a root: the tape starts",
-       "hold": [
-        "rec",
-        "d4"
-       ],
-       "press": [
-        "g4"
-       ]
-      },
-      {
-       "say": "Tap the sequencer key to come back to CHERD's page: TE keeps recording",
-       "press": [
-        "seq"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lanes",
-   "name": "lanes",
-   "version": 114,
-   "line": "Waveforms in the tape screen's clips, a height zoom (HELP + 4th knob) and tall lanes, in TE's own look.",
-   "gestures": [
-    {
-     "title": "Waveforms",
-     "does": "Settings > PACKS > lanes > waveform on (off at first). The tape has to have been heard first; wave fill reads the rest with the tape stopped.",
-     "steps": [
-      {
-       "say": "Settings > PACKS > lanes > waveform",
-       "shot": "img/tape-flags.png"
-      }
-     ]
-    },
-    {
-     "title": "Height zoom",
-     "does": "8 / 4 / 2 / 1 tracks (turning right shows more). The page follows the selected track.",
-     "steps": [
-      {
-       "say": "Hold HELP, turn the 4th knob (flash LANES 1-4)",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k4-"
-       ],
-       "shot": "img/lanes-zoom.png"
-      },
-      {
-       "say": "TE's track keys scroll it",
-       "press": [
-        "t1",
-        "t2",
-        "t3",
-        "t4"
-       ],
-       "shot": "img/lanes-zoom.png"
-      }
-     ]
-    },
-    {
-     "title": "Track names",
-     "does": "With markers: names the selected track (DRM, BAS, GTR, KEY ...).",
-     "steps": [
-      {
-       "say": "Hold HELP, turn the 3rd knob",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k3+"
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Tall lanes and DECK",
-     "does": "Settings > PACKS > lanes > tall lanes (off at first). DECK, by @atticusmas: settings > PACKS > lanes > look: tall / deck.",
-     "steps": [
-      {
-       "say": "Settings > PACKS > lanes > tall lanes"
-      },
-      {
-       "say": "HELP + the 4th turn zooms it: tall 8 / 4 / 2 / 1, TAPE, TAPE 1-4 / TAPE 5-8",
-       "hold": [
-        "help"
-       ],
-       "turn": [
-        "k4+"
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
