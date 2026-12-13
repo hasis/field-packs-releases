@@ -234,6 +234,10 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
   and scale. This beta works with Chief of Staff.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-67-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/cherd/MANUAL.md)
+- **seqbank 20**: banks of patterns for TE's PATTERN, ENDLESS and FINGER. `help` on a sequencer opens 8 genres of 16;
+  turning loads one while it plays. Released in seq 20; a beta on the install page.
+  [Release](https://github.com/hasis/field-packs-releases/releases/tag/seq-20) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/seqbank/MANUAL.md)
 
 | SMPL | | |
 | --- | --- | --- |
