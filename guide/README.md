@@ -44,3 +44,5 @@ Steinberg Media Technologies GmbH, SIL Open Font License 1.1 (`font/OFL.txt`), s
 only in the CSS. Body text is the system font.
 
 Gestures and words come from the packs' READMEs and CHANGELOG.md only.
+
+A step may carry `why`: one or two plain sentences under the step text, for a control that needs explaining (CHERD's Spread, Flow, FEEL).

@@ -96,6 +96,7 @@ function show() {
   parts.shot.setAttribute("href", s.shot || "");
   $("count").textContent = `Step ${step + 1} of ${gesture.steps.length}`;
   $("say").innerHTML = ink(s.say);
+  $("why").innerHTML = s.why ? ink(s.why) : "";
   $("pause").innerHTML = playing ? "&#10074;&#10074;" : "&#9654;";
   $("pause").setAttribute("aria-label", playing ? "Pause" : "Play");
   clearTimeout(timer);
