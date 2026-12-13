@@ -63,6 +63,54 @@
     }
   },
   {
+    "id": "seqx",
+    "author": "hasis",
+    "status": "listed",
+    "categories": [
+      "sequencing"
+    ],
+    "description": "seqx: probability, ratchet and note length for each note of TE's PATTERN sequencer, synth and drum: hold a note's key, turn a knob.",
+    "repository": "https://github.com/hasis/field-packs-releases",
+    "path": "packs/seqx.pack",
+    "follow": "main",
+    "version": 6,
+    "firmware": "1.7.3",
+    "needs": [],
+    "folders": [
+      {
+        "name": "seqx",
+        "place": "seqx"
+      }
+    ],
+    "picture": {
+      "path": "packs/seqx/picture.png"
+    }
+  },
+  {
+    "id": "seqbank",
+    "author": "hasis",
+    "status": "listed",
+    "categories": [
+      "sequencing"
+    ],
+    "description": "seqbank: HELP on PATTERN, ENDLESS or FINGER opens 128 patterns in 8 genres; turning loads one as TE plays. Save your own.",
+    "repository": "https://github.com/hasis/field-packs-releases",
+    "path": "packs/seqbank.pack",
+    "follow": "main",
+    "version": 20,
+    "firmware": "1.7.3",
+    "needs": [],
+    "folders": [
+      {
+        "name": "seqbank",
+        "place": "seqbank"
+      }
+    ],
+    "picture": {
+      "path": "packs/seqbank/picture.png"
+    }
+  },
+  {
     "id": "cherd",
     "author": "hasis",
     "status": "listed",

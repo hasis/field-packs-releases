@@ -1,5 +1,27 @@
 # Changelog
 
+## seq 20, 2026-12-13
+
+The first seq release, `seq-20.zip`, named after seqbank's version: **seqx 6** and **seqbank 20**, with seqbank's six
+banks (`seqbank/*.sqb`, copied into the unit's folder `seqbank`, drive mode `user/pf/seqbank/`). Built with
+open-field's stock tools; both packs are the files my unit runs.
+
+- **seqx 6** (`seqx.pack`): probability (100 / 75 / 50 / 25 %), ratchet (1 to 4 hits) and note length (1 to 16 steps)
+  for each note of TE's PATTERN sequencer, synth and drum. Hold a note's key on the cursor's step and turn the 2nd, 3rd
+  or 4th knob; a lane under TE's grid shows the key's steps. Saved in `user/pf/seqx/seqx.bin`. **CHERD CHORDS**
+  (settings > packs > seqx, **on** at first): with CHERD a synth step plays CHERD's chord, and CHERD's chain can become
+  the PATTERN.
+- **seqbank 20** (`seqbank.pack`): HELP on PATTERN, ENDLESS or FINGER opens a bank of 8 genres of 16 patterns; turning
+  loads a slot as TE plays, click keeps it, shift + click saves yours. FINGER has 9 groups: 7 genres, **JAZZ** (ride,
+  brushes, waltz, la pompe, bebop, bossa, samba ...) and **YOURS** (16 empty slots for your own). New FINGER banks:
+  my own patterns, TE's play mode JOIN (its factory value), every key 4 / 8 / 16 / 32 steps with the downbeat on step
+  1. The bank file's version 2 names its groups; seqbank 20 reads the old version 1 banks too, seqbank 19 refuses the
+  new FINGER banks (update the pack). Synth patterns land in CHERD's key; seqx's extras come back with a slot. No slot
+  names a song, an artist, a person or a label.
+
+If you saved patterns of your own into a bank, copy the unit's `.sqb` files to your computer before you copy the new
+banks over them.
+
 ## tape views 5.1, 2026-12-12
 
 `tape-views-5.1.zip`: **miditracks 56**, a hotfix; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph

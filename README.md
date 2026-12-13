@@ -1,7 +1,7 @@
 # field-packs releases
 
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
-hasis. This repository holds the released pack files only (no sources). Six releases:
+hasis. This repository holds the released pack files only (no sources). Seven releases:
 
 ## fx 1.6: effect packs
 
@@ -135,6 +135,22 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
+## seq 20: TE's sequencers, extended
+
+Two packs for TE's own sequencers, named after seqbank's version, and seqbank's six banks of patterns.
+
+| Pack | What it does | Version |
+| --- | --- | --- |
+| [seqx](packs/seqx/README.md) | Probability, ratchet and note length for each note of TE's PATTERN sequencer, synth and drum: hold a note's key, turn the 2nd, 3rd or 4th knob. CHERD CHORDS (on at first): with CHERD a synth step becomes CHERD's chord. | 6 |
+| [seqbank](packs/seqbank/README.md) | Banks of patterns: HELP on PATTERN, ENDLESS or FINGER opens 8 genres of 16 patterns (FINGER: 9 groups, with JAZZ and an empty YOURS for your own); turning loads one as TE plays; save your own. | 20 |
+
+**The banks are files, not packs.** `seq-20.zip` holds them in its folder `seqbank/` (also in
+[packs/seqbank/banks](packs/seqbank/banks)). After seqbank has started once, the unit shows a folder `seqbank` in disk
+mode (drive mode: `user/pf/seqbank/`): copy the six `.sqb` files into it. **If you saved patterns of your own into a
+bank, copy the unit's old `.sqb` files to your computer first:** the new files replace them. seqbank 20 still reads the
+old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
+programming (no TE patterns); every slot is named by its style, never after a song or an artist.
+
 ## tape views 5.1: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
@@ -251,7 +267,7 @@ Screens captured on an OP-1 Field.
    [`packs/`](packs) here.
 3. Put the unit into disk mode and copy the `.pack` files into the unit's folder **`packs`** (in the bootloader's drive
    mode: `user/pk`). Take only the ones you want.
-4. Leave disk mode and switch the unit off and on.
+4. Leave disk mode and switch the unit off and on. (seq 20's banks: see its section above.)
 
 Or, once the packs are listed there, tick them on Faust's install page ([catalog.json](catalog.json) holds the entries).
 **If something goes wrong:** hold **HELP** while you switch the unit on and no pack loads; then delete the file that
