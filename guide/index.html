@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>field packs: the gestures</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>field packs</h1>
+  <p>The gestures, on the OP-1 Field.</p>
+</header>
+<main>
+  <section id="packs" aria-label="Packs"></section>
+  <aside id="stage" aria-label="The gesture on the device">
+    <div id="device"></div>
+    <div id="player" hidden>
+      <p id="count"></p>
+      <p id="say" aria-live="polite"></p>
+      <div class="ctl">
+        <button id="prev" type="button" aria-label="Previous step">&#8249;</button>
+        <button id="pause" type="button" aria-label="Pause">&#10074;&#10074;</button>
+        <button id="next" type="button" aria-label="Next step">&#8250;</button>
+      </div>
+    </div>
+  </aside>
+</main>
+<script src="guide.js"></script>
+</body>
+</html>

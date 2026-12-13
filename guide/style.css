@@ -1,0 +1,61 @@
+:root {
+  --bg: #0c0c0d; --card: #161618; --line: #2a2a2e; --text: #ececee; --dim: #8b8b92;
+  --k1: #4a7fd4; --k2: #3fae6a; --k3: #e6e6e6; --k4: #ff7a1a; --lit: #ffffff;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, sans-serif; }
+header { padding: 32px 32px 8px; }
+h1 { margin: 0; font-size: 34px; letter-spacing: -0.02em; }
+header p { margin: 4px 0 0; color: var(--dim); }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 32px; padding: 16px 32px 64px; align-items: start; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } #stage { order: -1; } }
+
+#packs { display: grid; gap: 14px; }
+details.pack { background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+details.pack > summary { list-style: none; cursor: pointer; padding: 18px 20px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; border-radius: 18px; }
+details.pack > summary::-webkit-details-marker { display: none; }
+summary h2 { margin: 0; font-size: 18px; }
+summary .v { color: var(--dim); font-size: 13px; align-self: center; }
+summary .v::after { content: " \25BE"; }
+details[open] summary .v::after { content: " \25B4"; }
+summary p { margin: 0; color: var(--dim); grid-column: 1 / -1; }
+.gestures { list-style: none; margin: 0; padding: 0 12px 12px; }
+.gestures li { padding: 12px 8px; border-top: 1px solid var(--line); }
+.gestures h3 { margin: 0; font-size: 15px; }
+.gestures p { margin: 2px 0 8px; color: var(--dim); font-size: 14px; }
+button { font: inherit; color: var(--text); background: #222226; border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+button:hover { background: #2c2c31; }
+button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--k1); outline-offset: 2px; }
+.readme { color: var(--dim); font-size: 13px; margin: 4px 8px 0; display: inline-block; }
+
+#stage { position: sticky; top: 16px; }
+#device svg { width: 100%; height: auto; display: block; }
+#player { margin-top: 12px; text-align: center; }
+#count { margin: 0; color: var(--dim); font-size: 13px; }
+#say { margin: 4px auto 10px; min-height: 2.9em; max-width: 46em; }
+.ctl { display: flex; gap: 8px; justify-content: center; }
+.ctl button { width: 44px; height: 36px; padding: 0; }
+
+/* the device */
+.body { fill: #141416; stroke: #55555c; stroke-width: 1.5; }
+.key { fill: none; stroke: #6b6b73; stroke-width: 1.2; transition: fill .15s, stroke .15s; }
+.glyph { fill: #8b8b92; font-size: 10px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.grill { fill: #3a3a40; }
+.knob .ring { fill: none; stroke: #6b6b73; stroke-width: 1.2; }
+.knob .cap { stroke: none; }
+.screen { fill: #000; stroke: #6b6b73; }
+.held { fill: var(--lit); stroke: var(--lit); }
+.held + .glyph, .key.held ~ .glyph { fill: #000; }
+.press { stroke: var(--lit); stroke-width: 2.5; animation: tap 0.9s ease-in-out infinite; }
+@keyframes tap { 0%, 100% { fill: transparent; } 40% { fill: rgba(255,255,255,.75); } }
+.knob.held .ring { fill: var(--lit); stroke: var(--lit); }
+.knob.press .ring { stroke: var(--lit); stroke-width: 2.5; animation: tap 0.9s ease-in-out infinite; }
+.turn { fill: none; stroke: var(--lit); stroke-width: 2; stroke-linecap: round; display: none; }
+.knob.turn-up g.turn-up .turn, .knob.turn-down g.turn-down .turn { display: inline; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .press, .knob.press .ring { fill: rgba(255,255,255,.35); }
+}

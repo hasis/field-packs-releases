@@ -1,0 +1,42 @@
+# guide
+
+The packs' gestures, played on a line drawing of the OP-1 Field. Plain static files: `index.html`, `style.css`,
+`guide.js`, `packs.json`, `img/`. No build, no dependencies; relative paths only, so it works from GitHub Pages too.
+
+## Run
+
+```
+python3 -m http.server 8765 --directory guide
+```
+
+then open http://localhost:8765/ (`#cherd` etc. opens that pack's card).
+
+## Add a pack
+
+Add an entry to `packs.json`, screenshots (480x216 or 960x432 PNG) to `img/`:
+
+```jsonc
+{
+  "id": "markers",                 // the pack's folder in packs/ (the README link)
+  "name": "markers",
+  "version": 113,
+  "line": "One line, as in catalog.json.",
+  "gestures": [
+    {
+      "title": "Time zoom",
+      "does": "What it does, from the pack's README.",
+      "steps": [
+        { "say": "Hold HELP, turn the 2nd knob", "hold": ["help"], "turn": ["k2+"], "shot": "img/markers-zoom.png" }
+      ]
+    }
+  ]
+}
+```
+
+A step: `say` (shown under the device; 1st..4th are coloured as their knob), and any of `hold` (lit solid),
+`press` (pulses), `turn` (`k1+` .. `k4-`: an arrow around the knob, + clockwise), `shot` (shown in the screen).
+
+Names, as the probe's: `help metro synth drum tape mixer t1..t4 s1..s8 seq lift drop cut rec play stop left right
+shift mic com k1..k4` (the knobs; held or pressed = their click) and the keyboard `f3 f#3 g3 .. e5`.
+
+Gestures and words come from the packs' READMEs and CHANGELOG.md only.
