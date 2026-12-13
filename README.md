@@ -151,7 +151,7 @@ bank, copy the unit's old `.sqb` files to your computer first:** the new files r
 old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
 programming (no TE patterns); every slot is named by its style, never after a song or an artist.
 
-## tape views 5.1: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 5.2: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -178,7 +178,7 @@ Packs for the **tape screen**. Take the ones for what you want:
 | [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 32 |
 | [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 14 |
 | [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 11 |
-| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes. Needs nothing else. | 56 |
+| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 57 |
 
 Every pack works alone except perform (needs markers) and a look (needs themes); each one that is there adds to the
 others (flags and notes drawn in a look, effects on the face, PUNCH lanes, ...).

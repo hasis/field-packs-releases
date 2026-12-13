@@ -1,5 +1,24 @@
 # Changelog
 
+## tape views 5.2, 2026-12-13
+
+`tape-views-5.2.zip`: **miditracks 57**; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph 14 and
+theme_console 11 are tape views 5's files. Built with open-field's stock tools (base 65).
+
+- **The ROUTING page** (miditracks 57, [#42](https://github.com/hasis/field-packs/issues/42)): on the tape screen, a
+  MIDI track selected, hold the 4th knob pressed and press the 3rd. The page shows where the track goes (`T6 > SYNTH >
+  T7`) and a knob for each setting: 1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH: PUNCH is no longer
+  behind the insert browser), 3rd TO TRACK (off or an audio track, kept with the tape), 4th TRANSPOSE (as the 3rd
+  knob's hold; one TE undo takes a visit back). The 3rd knob's click is GO: the page closes and that track is
+  selected; the MIDI track plays on to the synth, so you hear it there and REC + PLAY records it onto that track. HELP,
+  T1-T4, the tape key or the same gesture close it. GO only selects the track: hearing or recording on another track
+  while the MIDI track stays selected is not built. The insert browser still sets channel and output too.
+
+Seen on my unit (the same code, built with my base's tools): the page opens, its knobs and GO work.
+
+Upgrade: copy `miditracks.pack` over the old one. Going back to miditracks 56 or older resets the settings of a MIDI
+track that has a TO TRACK, its mute included.
+
 ## seq 20, 2026-12-13
 
 The first seq release, `seq-20.zip`, named after seqbank's version: **seqx 6** and **seqbank 20**, with seqbank's six
