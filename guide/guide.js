@@ -120,24 +120,36 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "ArrowRight") $("next").click();
 });
 
-// ---- cards
+// ---- cards, under their section's heading
+const readme = (id) => `https://github.com/hasis/field-packs-releases/blob/main/packs/${encodeURIComponent(id)}/README.md`;
+const pic = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.remove()">`;
 fetch("packs.json").then((r) => r.json()).then(({ packs }) => {
   const host = $("packs");
+  let section = null;
   for (const p of packs) {
+    if (p.section !== section) {
+      section = p.section;
+      const h = document.createElement("h2");
+      h.className = "section"; h.textContent = section;
+      host.appendChild(h);
+    }
     const d = document.createElement("details");
     d.className = "pack"; d.id = p.id;
-    d.innerHTML = `<summary><h2>${esc(p.name)}</h2><span class="v">${p.version}</span><p>${ink(p.line)}</p></summary><ul class="gestures"></ul>
-      <a class="readme" href="https://github.com/hasis/field-packs-releases/blob/main/packs/${encodeURIComponent(p.id)}/README.md">README</a>`;
-    const ul = d.querySelector("ul");
-    for (const g of p.gestures) {
+    const looks = (p.looks || []).map((l) => `<li id="${esc(l.id)}">${l.shot ? pic(l.shot, l.name) : ""}<b>${esc(l.name)}</b> <span class="v">${l.version}</span><span>${ink(l.line)}</span></li>`).join("");
+    d.innerHTML = `<summary><h3>${esc(p.name)}${p.beta ? ' <span class="beta">beta</span>' : ""}</h3><span class="v">${p.version}</span><p>${ink(p.line)}</p></summary>
+      ${p.shot ? `<div class="shot">${pic(p.shot, p.name)}</div>` : ""}${looks ? `<ul class="looks">${looks}</ul>` : ""}<ul class="gestures"></ul>
+      <a class="readme" href="${readme(p.id)}">README</a>`;
+    const ul = d.querySelector(".gestures");
+    for (const g of p.gestures || []) {
       const li = document.createElement("li");
-      li.innerHTML = `<h3>${esc(g.title)}</h3><p>${ink(g.does)}</p><button type="button" aria-pressed="false">Show the gesture</button>`;
+      li.innerHTML = `<h4>${esc(g.title)}</h4><p>${ink(g.does)}</p><button type="button" aria-pressed="false">Show the gesture</button>`;
       li.querySelector("button").onclick = (e) => start(g, e.currentTarget);
       ul.appendChild(li);
     }
     host.appendChild(d);
   }
   const first = location.hash && document.getElementById(location.hash.slice(1));
-  if (first?.tagName === "DETAILS") first.open = true;
+  const card = first?.closest("details");
+  if (card) { card.open = true; first.scrollIntoView(); }
 });
 drawDevice();

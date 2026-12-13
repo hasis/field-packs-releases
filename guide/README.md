@@ -45,4 +45,5 @@ only in the CSS. Body text is the system font.
 
 Gestures and words come from the packs' READMEs and CHANGELOG.md only.
 
-A step may carry `why`: one or two plain sentences under the step text, for a control that needs explaining (CHERD's Spread, Flow, FEEL).
+A pack may carry `section` (its heading; packs are listed in order, a heading where it changes), `shot` (a card picture),
+`looks` ([{id, name, version, line, shot}], a group card's looks) and `beta: true`. A step may carry `why`: one or two plain sentences under the step text, for a control that needs explaining (CHERD's Spread, Flow, FEEL).

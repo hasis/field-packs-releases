@@ -7,7 +7,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, sans-serif; }
-h1, h2, h3, #say { font-family: "Field Sans", system-ui, sans-serif; font-weight: normal; }
+h1, h2, h3, h4, #say { font-family: "Field Sans", system-ui, sans-serif; font-weight: normal; }
 header { padding: 28px 32px 4px; }
 h1 { margin: 0; font-size: 44px; line-height: 1.1; }
 header p { margin: 2px 0 0; color: var(--dim); }
@@ -18,14 +18,23 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); ga
 details.pack { background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
 details.pack > summary { list-style: none; cursor: pointer; padding: 14px 18px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; border-radius: 14px; }
 details.pack > summary::-webkit-details-marker { display: none; }
-summary h2 { margin: 0; font-size: 26px; }
+summary h3 { margin: 0; font-size: 26px; }
+h2.section { margin: 18px 4px 0; font-size: 30px; }
+h2.section:first-child { margin-top: 0; }
+.beta { font: 600 11px/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .06em; border: 1px solid var(--ink); border-radius: 999px; padding: 2px 7px; vertical-align: middle; }
+.shot img, .looks img { width: 100%; height: auto; display: block; background: #000; border-radius: 6px; image-rendering: pixelated; }
+.shot { padding: 0 18px 10px; }
+.looks { list-style: none; margin: 0; padding: 0 18px 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 12px; }
+.looks li { font-size: 13px; color: var(--dim); }
+.looks li img { margin-bottom: 4px; }
+.looks b { color: var(--text); }
 summary .v { color: var(--dim); font-size: 13px; align-self: center; }
 summary .v::after { content: " \25BE"; }
 details[open] summary .v::after { content: " \25B4"; }
 summary p { margin: 0; color: var(--dim); grid-column: 1 / -1; }
 .gestures { list-style: none; margin: 0; padding: 0 10px 10px; }
 .gestures li { padding: 10px 8px; border-top: 1px solid var(--line); }
-.gestures h3 { margin: 0; font-size: 19px; }
+.gestures h4 { margin: 0; font-size: 19px; }
 .gestures p { margin: 0 0 8px; color: var(--dim); font-size: 14px; }
 button { font: inherit; font-size: 14px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
 button:hover { border-color: var(--ink); }
@@ -63,3 +72,4 @@ b { font-weight: 700; }
   * { animation: none !important; transition: none !important; }
   .key.press, .knob.press .ring { fill: #b9b9b5; }
 }
+.looks li > span:last-child { display: block; }
