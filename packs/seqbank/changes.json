@@ -1,0 +1,43 @@
+{
+ "changes": [
+  {
+   "version": 20,
+   "date": "2026-12-13",
+   "items": [
+    "First beta. HELP on PATTERN, ENDLESS or FINGER opens a bank of genres; turning loads a pattern while it plays.",
+    "New FINGER banks of my own: 7 genres, JAZZ (ride, brushes, la pompe, bossa) and YOURS, 16 empty slots for your saves.",
+    "FINGER keys are 4, 8, 16 or 32 steps and two held keys play together, so the kick stays on beat 1.",
+    "A bank can name its genres and hold a 9th; the page shows the names. The big FINGER bank opens without a stutter.",
+    "Put seqbank 20 on before the new FINGER banks: seqbank 19 and older cannot read them."
+   ]
+  },
+  {
+   "version": 19,
+   "date": "2026-11-25",
+   "items": [
+    "A smaller file; it plays the same."
+   ]
+  },
+  {
+   "version": 18,
+   "date": "2026-11-25",
+   "items": [
+    "No slot is named after a song, an artist or a label any more; the patterns are the same. Copy the new banks over to see the names."
+   ]
+  },
+  {
+   "version": 17,
+   "date": "2026-11-25",
+   "items": [
+    "Other packs can browse the banks and preview a slot: miditracks' insert browser uses this."
+   ]
+  },
+  {
+   "version": 16,
+   "date": "2026-11-22",
+   "items": [
+    "First version: banks of 128 patterns in 8 genres for PATTERN, ENDLESS and FINGER, synth and drum; save your own."
+   ]
+  }
+ ]
+}
