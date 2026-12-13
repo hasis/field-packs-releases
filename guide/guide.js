@@ -44,7 +44,7 @@ function drawDevice() {
     const g = el("g", { class: "knob" }, svg);
     el("rect", { class: "key", x: cx - U + 3, y: cy - U + 3, width: 2 * U - 6, height: 2 * U - 6, rx: 9 }, g);
     el("circle", { class: "ring", cx, cy, r: 24 }, g);
-    el("circle", { class: "cap", cx, cy, r: 11, fill: `var(--k${k})` }, g);
+    el("circle", { class: "cap", cx, cy, r: 11, fill: k === 3 ? "#fff" : `var(--k${k})` }, g);
     const t = el("g", { transform: `translate(${cx} ${cy})` }, g);
     for (const dir of ["up", "down"]) {
       const m = el("g", { class: "turn-" + dir, transform: dir === "down" ? "scale(-1 1)" : "" }, t);

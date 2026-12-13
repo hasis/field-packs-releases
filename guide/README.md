@@ -39,4 +39,8 @@ A step: `say` (shown under the device; 1st..4th are coloured as their knob), and
 Names, as the probe's: `help metro synth drum tape mixer t1..t4 s1..s8 seq lift drop cut rec play stop left right
 shift mic com k1..k4` (the knobs; held or pressed = their click) and the keyboard `f3 f#3 g3 .. e5`.
 
+Headers and display text are in Field Sans, CHERD's font: `font/PetalumaScript.otf`, Petaluma Script (c) 2018
+Steinberg Media Technologies GmbH, SIL Open Font License 1.1 (`font/OFL.txt`), shipped unmodified and named "Field Sans"
+only in the CSS. Body text is the system font.
+
 Gestures and words come from the packs' READMEs and CHANGELOG.md only.
