@@ -1300,7 +1300,8 @@
           ]
         }
       ],
-      "section": "sequencers"
+      "section": "sequencers",
+      "beta": true
     },
     {
       "id": "seqbank",
@@ -1413,6 +1414,426 @@
           ]
         }
       ],
+      "section": "sequencers",
+      "beta": true,
+      "doc": "beta/packs/seqbank/MANUAL.md"
+    },
+    {
+      "id": "btls",
+      "name": "BTLS",
+      "version": 22,
+      "beta": true,
+      "line": "A sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.",
+      "shot": "img/btls-playing.png",
+      "gestures": [
+        {
+          "title": "Open it",
+          "does": "Puts BTLS on the synth track as its sequencer.",
+          "steps": [
+            {
+              "say": "Press the synth key",
+              "press": [
+                "synth"
+              ]
+            },
+            {
+              "say": "Hold shift, press the sequencer key: the sequencer list",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "seq"
+              ]
+            },
+            {
+              "say": "Choose BTLS, then press the sequencer key for its page",
+              "press": [
+                "seq"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Play",
+          "does": "Hold a key and BTLS plays from step 1, the notes counted from that key.",
+          "steps": [
+            {
+              "say": "Hold a key (here C4)",
+              "why": "The bottle points at the note that landed and it is written large at the right. The grid at the left is the loop: the notes that landed in this pass.",
+              "hold": [
+                "c4"
+              ],
+              "shot": "img/btls-playing.png"
+            },
+            {
+              "say": "Another key moves the root (here E4); let go of the last key and it stops",
+              "press": [
+                "e4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Set the odds",
+          "does": "The four knobs shape the wheel: a wide slice is a likely note, a thin one rare, and one slice is REST.",
+          "steps": [
+            {
+              "say": "1st NOTE: which slice you have in hand",
+              "why": "The slice in hand has the blue band round the wheel.",
+              "turn": [
+                "k1+"
+              ]
+            },
+            {
+              "say": "2nd CHANCE: how wide that slice is, 0 to 16",
+              "turn": [
+                "k2+"
+              ]
+            },
+            {
+              "say": "3rd RATCHET: how often that note repeats 2-4 times in its step",
+              "why": "Drawn as pegs on its slice.",
+              "turn": [
+                "k3+"
+              ]
+            },
+            {
+              "say": "4th MUTATE: how much the odds drift by themselves every pass",
+              "why": "A slice that has drifted gets an orange edge; the slice in hand shows a dashed line where you left it.",
+              "turn": [
+                "k4+"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lock and hold",
+          "does": "Knob presses are the buttons beside the knobs; filled means on.",
+          "steps": [
+            {
+              "say": "Press the 3rd knob: LOCK, the loop repeats exactly and MUTATE rests",
+              "press": [
+                "k3"
+              ]
+            },
+            {
+              "say": "Press the 4th knob: HOLD, it keeps playing with no key held",
+              "press": [
+                "k4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Scale and key",
+          "does": "Pick the scale and the key the notes come from.",
+          "steps": [
+            {
+              "say": "Press the 2nd knob: SCALE",
+              "press": [
+                "k2"
+              ],
+              "shot": "img/btls-scale.png"
+            },
+            {
+              "say": "1st the scale, 2nd the key (or HELD KEY to follow the key you hold)",
+              "why": "With CHERD installed, FROM CHERD follows its key and scale.",
+              "turn": [
+                "k1+",
+                "k2+"
+              ]
+            },
+            {
+              "say": "Press the 2nd knob again to go back",
+              "press": [
+                "k2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shift layer",
+          "does": "Length, swing, rate and seed of the run.",
+          "steps": [
+            {
+              "say": "Hold shift: 1st LENGTH 1-16 steps, 2nd SWING 50-75, 3rd RATE whole to 1/32, 4th SEED 00-99",
+              "why": "RATE has straight and triplet values. The same seed gives the same run of throws.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ]
+            },
+            {
+              "say": "Hold shift, press the 4th knob: a new seed",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Saved patterns",
+          "does": "A bank of 16 patterns to save and load.",
+          "steps": [
+            {
+              "say": "Press HELP",
+              "press": [
+                "help"
+              ],
+              "shot": "img/btls-patterns.png"
+            },
+            {
+              "say": "Turn the 1st knob to a slot, press it to load",
+              "press": [
+                "k1"
+              ],
+              "turn": [
+                "k1+"
+              ]
+            },
+            {
+              "say": "Hold shift, press the 1st knob to save",
+              "why": "A full slot asks you to press again to replace it.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ]
+            },
+            {
+              "say": "HELP goes back",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        }
+      ],
+      "doc": "beta/packs/btls/MANUAL.md",
+      "section": "sequencers"
+    },
+    {
+      "id": "chief-of-staff",
+      "name": "Chief of Staff",
+      "version": 28,
+      "beta": true,
+      "line": "Up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an arpeggio, or a split that sends each hand a different way.",
+      "shot": "img/chief-of-staff-staff.png",
+      "gestures": [
+        {
+          "title": "Open it",
+          "does": "Puts the train on the synth or the drum. With no cars it plays the keys as they are.",
+          "steps": [
+            {
+              "say": "Press the synth key (or drum)",
+              "press": [
+                "synth"
+              ]
+            },
+            {
+              "say": "Hold shift, press the sequencer key: the sequencer list",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "seq"
+              ]
+            },
+            {
+              "say": "Choose chiefofstaff in the list and switch it on; press the sequencer key for its page",
+              "why": "A five-line staff: what you play goes in at the left, each knob has one car, and what leaves the last car is what sounds.",
+              "press": [
+                "seq"
+              ],
+              "shot": "img/chief-of-staff-staff.png"
+            }
+          ]
+        },
+        {
+          "title": "Build a train",
+          "does": "Each knob is one car, from left to right; turn it to choose what the car is.",
+          "steps": [
+            {
+              "say": "Turn a car's knob: CHERD, ARP, SPLIT, TE ARP or an empty place",
+              "why": "CHERD: every note becomes CHERD's chord (needs cherd.pack). ARP: held notes one after another. SPLIT: two lanes. TE ARP: the unit's own arpeggio, synth only. On a base that runs one sequencer inside another, a car can be another sequencer pack.",
+              "turn": [
+                "k1+",
+                "k2+"
+              ],
+              "shot": "img/chief-of-staff-playing.png"
+            },
+            {
+              "say": "Hold a car's knob (0.4 s): switches the car off or on",
+              "why": "A dark car passes its notes on unchanged; the word under it says why: OFF, NOT HERE, IN USE, NEEDS CHERD, NO NOTES, SYNTH ONLY.",
+              "hold": [
+                "k2"
+              ]
+            },
+            {
+              "say": "Hold shift, turn a car's knob: moves the car one place",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k2+"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "ARP car values",
+          "does": "How the arpeggio steps.",
+          "steps": [
+            {
+              "say": "Press the ARP car's knob (here the 2nd)",
+              "why": "The picture under the knobs shows the steps it plays when you hold C, E and G.",
+              "press": [
+                "k2"
+              ],
+              "shot": "img/chief-of-staff-arp.png"
+            },
+            {
+              "say": "1st DIRECTION, 2nd STEP 1/4-1/32, 3rd NOTE LENGTH 10-100%, 4th OCTAVES 1-4",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ]
+            },
+            {
+              "say": "Press the knob again to go back",
+              "press": [
+                "k2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "CHERD car values",
+          "does": "The chord colour and octave of a CHERD car.",
+          "steps": [
+            {
+              "say": "Hold shift, press the CHERD car's knob (here the 1st)",
+              "why": "A plain press opens CHERD's own page with cherd.pack 58 or newer; the sequencer key comes back. Key, scale and spread are set on CHERD's page.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ],
+              "shot": "img/chief-of-staff-cherd.png"
+            },
+            {
+              "say": "1st CHORD COLOUR, 2nd OCTAVE (two down to two up)",
+              "turn": [
+                "k1+",
+                "k2+"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SPLIT car",
+          "does": "Sends the notes two ways, lane A above and lane B below: by key, by velocity, or both.",
+          "steps": [
+            {
+              "say": "Press the SPLIT car's knob (here the 1st)",
+              "press": [
+                "k1"
+              ],
+              "shot": "img/chief-of-staff-split.png"
+            },
+            {
+              "say": "1st SPLIT BY, 2nd SPLIT POINT, 3rd BRANCH B, 4th LOW KEYS GO TO",
+              "why": "SPLIT POINT is the note or velocity where B begins (with BOTH, how many octaves B moves). BRANCH B is the car lane B starts at; the cars before it are lane A. A lane without a car plays as you played.",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Presets",
+          "does": "16 slots of trains. Nine come with the pack.",
+          "steps": [
+            {
+              "say": "Press HELP",
+              "why": "The train of the slot in hand is drawn under the list.",
+              "press": [
+                "help"
+              ],
+              "shot": "img/chief-of-staff-presets.png"
+            },
+            {
+              "say": "Turn the 1st knob to a slot, press it to load",
+              "press": [
+                "k1"
+              ],
+              "turn": [
+                "k1+"
+              ]
+            },
+            {
+              "say": "Hold shift, press the 1st knob to save",
+              "why": "A full slot asks you to press again to replace it.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ]
+            },
+            {
+              "say": "HELP goes back",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Train on a MIDI tape track",
+          "does": "Each MIDI track of the tape can have its own train; it shapes playback, the notes on tape stay as recorded.",
+          "steps": [
+            {
+              "say": "Press the mixer key",
+              "press": [
+                "mixer"
+              ]
+            },
+            {
+              "say": "Hold shift, press the knob of a MIDI track (here the 1st)",
+              "why": "Needs miditracks.pack 48 or newer. The same staff page opens for that track.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ]
+            },
+            {
+              "say": "The mixer key goes back",
+              "press": [
+                "mixer"
+              ]
+            }
+          ]
+        }
+      ],
+      "doc": "beta/packs/chief%20of%20staff/MANUAL.md",
       "section": "sequencers"
     },
     {
@@ -1934,6 +2355,357 @@
           ]
         }
       ],
+      "section": "synths & engines"
+    },
+    {
+      "id": "smpl",
+      "name": "SMPL",
+      "version": 41,
+      "beta": true,
+      "line": "A sampler engine for the synth and drum tracks: plays SFZ instruments and SoundFonts you copy onto the unit, and edits them on the unit.",
+      "shot": "img/smpl-playing.png",
+      "gestures": [
+        {
+          "title": "Put an instrument on the unit",
+          "does": "Copy SFZ instruments, SoundFonts or loose WAVs into the smpl folder over MTP; SMPL reads it again after every transfer.",
+          "steps": [
+            {
+              "say": "Hold shift, press COM",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "com"
+              ]
+            },
+            {
+              "say": "Choose MTP",
+              "press": [
+                "t4"
+              ]
+            },
+            {
+              "say": "On the computer, copy the .sf2, the .sfz with its WAVs, or loose WAVs into the smpl folder",
+              "why": "Names of 39 characters or fewer, straight into smpl: folders inside it are not read. An SFZ with folders goes in as one uncompressed .tar. ZIP files are not read."
+            },
+            {
+              "say": "Leave MTP mode"
+            }
+          ]
+        },
+        {
+          "title": "Pick SMPL",
+          "does": "Puts SMPL on the synth slot as its engine. With nothing loaded it shows an empty piece of linen and is silent.",
+          "steps": [
+            {
+              "say": "Press the synth key",
+              "press": [
+                "synth"
+              ]
+            },
+            {
+              "say": "Hold shift, press T1: the engine list",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "t1"
+              ]
+            },
+            {
+              "say": "Choose SMPL, then press T1 for its page",
+              "press": [
+                "t1"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Load an instrument",
+          "does": "Browse the families and patches and load one. The instrument that was playing comes back the next time the unit starts.",
+          "steps": [
+            {
+              "say": "Turn or press the 1st knob: the list",
+              "why": "1st knob steps through the families: SFZ instruments first, then each SoundFont as its own family. 4th knob press goes back to the instrument that is playing.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/smpl-browse.png"
+            },
+            {
+              "say": "Turn the 2nd knob through the patches of that family",
+              "turn": [
+                "k2+"
+              ]
+            },
+            {
+              "say": "Hold shift, turn the 2nd knob: 16 patches at a time",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k2+"
+              ]
+            },
+            {
+              "say": "Press the 2nd knob to load; on the playing page the 2nd knob sets the level",
+              "press": [
+                "k2"
+              ],
+              "shot": "img/smpl-playing.png"
+            }
+          ]
+        },
+        {
+          "title": "Edit a key",
+          "does": "Trim, pitch or tempo-lock one key of the instrument.",
+          "steps": [
+            {
+              "say": "Play the key (here C4), then press the 3rd knob: its waveform opens",
+              "why": "The line under each knob, in the knob's colour, says what a press does on that page.",
+              "press": [
+                "c4",
+                "k3"
+              ],
+              "shot": "img/smpl-edit.png"
+            },
+            {
+              "say": "1st START, 2nd END of the kept range, 3rd PITCH in semitones, 4th TEMPO lock",
+              "why": "The first turn of the 4th knob finds the sample's own tempo, after that it nudges it. While the page says FITTING the key plays as recorded.",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ]
+            },
+            {
+              "say": "Hold shift for fine steps: frames, cents, 0.1 BPM",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k1+"
+              ]
+            },
+            {
+              "say": "Tap the key to hear the cut; tap another key to edit that one",
+              "press": [
+                "c4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Record a key",
+          "does": "Records the unit's input onto the key in the editor: mono, up to about 12 seconds.",
+          "steps": [
+            {
+              "say": "In the editor, press the 2nd knob (Record)",
+              "press": [
+                "k2"
+              ]
+            },
+            {
+              "say": "Press stop or the 2nd knob again to finish; the take opens in the editor",
+              "why": "The 3rd knob cancels.",
+              "press": [
+                "stop"
+              ]
+            },
+            {
+              "say": "Or hold shift, press REC: records from a MIDI device instead",
+              "why": "SMPL plays the key's note on the MIDI device, records what comes back and keeps it from its first sound.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "rec"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sample a whole synth",
+          "does": "Auto-sample: SMPL plays a synth over MIDI note by note, records each note and builds a bank that loads by itself.",
+          "steps": [
+            {
+              "say": "Hold shift, press the 2nd knob: Auto-sample",
+              "why": "Connect the synth to the unit's MIDI out (USB or Bluetooth) and its sound to the unit's input. The page says how long the run takes and whether it fits in memory.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k2"
+              ],
+              "shot": "img/smpl-autosample.png"
+            },
+            {
+              "say": "1st how long each note is held, 2nd how long the tail rings, 3rd a sample every 1-4 keys",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+"
+              ]
+            },
+            {
+              "say": "Press the 4th knob to start",
+              "why": "If no sound arrives within a second it stops and says NO INPUT HEARD.",
+              "press": [
+                "k4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Save",
+          "does": "Writes an SFZ map into smpl. Your original files are never changed.",
+          "steps": [
+            {
+              "say": "In the editor, press the 4th knob",
+              "why": "An edit of a SoundFont preset or of an instrument inside a .tar is saved as a new map that takes its place in the list; the original has to stay on the unit.",
+              "press": [
+                "k4"
+              ]
+            },
+            {
+              "say": "Hold shift, press the 4th knob on an edit in the list: back to the original",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ]
+            },
+            {
+              "say": "Leaving with unsaved changes asks: press the 2nd knob to discard, the 3rd to go back to editing, the 4th to save"
+            }
+          ]
+        }
+      ],
+      "doc": "beta/packs/smpl/MANUAL.md",
+      "section": "synths & engines"
+    },
+    {
+      "id": "spool",
+      "name": "SPOOL",
+      "version": 12,
+      "beta": true,
+      "line": "The same player as SMPL with no editor and 31 MiB of sample memory, for big SoundFonts.",
+      "shot": "img/spool-playing.png",
+      "gestures": [
+        {
+          "title": "Put a SoundFont on the unit",
+          "does": "Copy .sf2 files (or SFZ instruments) into the spool folder over MTP; SPOOL never writes to your files.",
+          "steps": [
+            {
+              "say": "Hold shift, press COM",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "com"
+              ]
+            },
+            {
+              "say": "Choose MTP",
+              "press": [
+                "t4"
+              ]
+            },
+            {
+              "say": "On the computer, copy the .sf2 into the spool folder as it is",
+              "why": "Names of 39 characters or fewer, straight into spool: folders inside it and ZIP files are not read. An SFZ with folders goes in as one uncompressed .tar. With SMPL installed, SPOOL lists SMPL's folder too."
+            },
+            {
+              "say": "Leave MTP mode"
+            }
+          ]
+        },
+        {
+          "title": "Pick SPOOL",
+          "does": "Puts SPOOL on the synth slot as its engine. With nothing loaded it is silent.",
+          "steps": [
+            {
+              "say": "Press the synth key",
+              "press": [
+                "synth"
+              ]
+            },
+            {
+              "say": "Hold shift, press T1: the engine list",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "t1"
+              ]
+            },
+            {
+              "say": "Choose SPOOL, then press T1 for its page",
+              "press": [
+                "t1"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Load a preset",
+          "does": "Pick a SoundFont and a preset. Only that preset's samples are read, so a large SoundFont is fine if the preset fits.",
+          "steps": [
+            {
+              "say": "Turn or press the 1st knob: the list",
+              "why": "1st knob steps through the families: SFZ instruments first, then each SoundFont named after its file. 4th knob press goes back to the instrument that is playing.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/spool-list.png"
+            },
+            {
+              "say": "Turn the 2nd knob through the presets, in bank then program order",
+              "turn": [
+                "k2+"
+              ]
+            },
+            {
+              "say": "Hold shift, turn the 2nd knob: 16 presets at a time",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k2+"
+              ]
+            },
+            {
+              "say": "Press the 2nd knob to load the preset shown",
+              "why": "A preset larger than the memory loads the samples that fit; the page says how many loaded and how much it needs.",
+              "press": [
+                "k2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Play",
+          "does": "Play the keys; the 2nd knob is the level. The instrument comes back the next time the unit starts.",
+          "steps": [
+            {
+              "say": "2nd knob sets the level, drawn as an ochre bar",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/spool-playing.png"
+            },
+            {
+              "say": "Turn the 1st knob to go back to the list",
+              "turn": [
+                "k1+"
+              ]
+            }
+          ]
+        }
+      ],
+      "doc": "beta/packs/spool/MANUAL.md",
       "section": "synths & engines"
     },
     {
