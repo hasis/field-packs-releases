@@ -18,6 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: cp catalog.json guide/
+      - run: sed -i "s/\(style.css\|guide.js\)\"/\1?v=${GITHUB_SHA::7}\"/" guide/index.html  # a new deploy is never served the old files from a cache
       - uses: actions/upload-pages-artifact@v3
         with:
           path: guide
