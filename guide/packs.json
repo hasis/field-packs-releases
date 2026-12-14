@@ -279,7 +279,8 @@
               ],
               "press": [
                 "g3"
-              ]
+              ],
+              "shot": "img/markers-clear-a-marker-0.png"
             }
           ]
         },
@@ -295,7 +296,8 @@
               "press": [
                 "g3"
               ],
-              "why": "A cue waits: the tape goes to that marker when the current section ends, not at once."
+              "why": "A cue waits: the tape goes to that marker when the current section ends, not at once.",
+              "shot": "img/markers-cue-and-jump-0.png"
             },
             {
               "say": "The same twice quickly: jump now",
@@ -305,7 +307,8 @@
               "press": [
                 "g3"
               ],
-              "why": "A jump goes there now, mid-section."
+              "why": "A jump goes there now, mid-section.",
+              "shot": "img/markers-cue-and-jump-1.png"
             },
             {
               "say": "Any screen: hold TAPE, press a marked key: the same cue",
@@ -354,7 +357,8 @@
               ],
               "press": [
                 "right"
-              ]
+              ],
+              "shot": "img/markers-previous-next-marker-1.png"
             }
           ]
         },
@@ -381,7 +385,8 @@
               "press": [
                 "k2"
               ],
-              "why": "Lets go of your zoom: AUTO again."
+              "why": "Lets go of your zoom: AUTO again.",
+              "shot": "img/markers-time-zoom-1.png"
             }
           ]
         },
@@ -407,7 +412,8 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/markers-arrange-move-a-section-1.png"
             },
             {
               "say": "Click the 3rd knob: commit",
