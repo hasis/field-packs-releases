@@ -1372,7 +1372,8 @@
           "does": "Opens seqbank's patterns for the sequencer you are on (synth or drum); TE's help does not show there.",
           "steps": [
             {
-              "say": "Go to TE's PATTERN, ENDLESS or FINGER screen."
+              "say": "Go to TE's PATTERN, ENDLESS or FINGER screen.",
+              "shot": "img/seqbank-open-the-bank-0.png"
             },
             {
               "say": "Press HELP: the list of 8 genres (FINGER: 9 groups, the 8th JAZZ, the 9th YOURS).",
@@ -1391,13 +1392,15 @@
               "say": "Turn the 1st knob to pick a genre.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/seqbank-pick-a-genre-0.png"
             },
             {
               "say": "Click the 1st knob to enter it.",
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/seqbank-pick-a-genre-1.png"
             }
           ]
         },
@@ -1423,7 +1426,8 @@
               "say": "Click the 1st knob.",
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/seqbank-keep-a-pattern-0.png"
             }
           ]
         },
@@ -1435,14 +1439,16 @@
               "say": "Press HELP in the slots: back to the genres, your pattern restored.",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/seqbank-back-out-without-keeping-0.png"
             },
             {
               "say": "Press HELP again on the genre list to close the bank.",
               "why": "A mode key, or anything else that closes the page, also brings your old pattern back.",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/seqbank-back-out-without-keeping-1.png"
             }
           ]
         },
@@ -1466,7 +1472,8 @@
               ],
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/seqbank-save-your-own-pattern-1.png"
             }
           ]
         }
