@@ -570,7 +570,8 @@
               "say": "On the face, hold HELP to peek at EDIT.",
               "hold": [
                 "help"
-              ]
+              ],
+              "shot": "img/perform-open-edit-0.png"
             },
             {
               "say": "Or hold HELP and click the 4th knob to keep it open; click the 4th knob or tap HELP to close.",
@@ -596,7 +597,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-0.png"
             },
             {
               "say": "Turn the 2nd knob to MOVE the row; click it to COPY it under itself.",
@@ -605,7 +607,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-1.png"
             },
             {
               "say": "Hold shift and click the 2nd knob: OUT, the row is removed.",
@@ -614,7 +617,8 @@
               ],
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-2.png"
             }
           ]
         },
@@ -629,13 +633,15 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/perform-set-how-often-and-how-long-0.png"
             },
             {
               "say": "Turn the 4th knob: BARS, shorter or longer than the section.",
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/perform-set-how-often-and-how-long-1.png"
             }
           ]
         },
@@ -648,7 +654,8 @@
               "why": "Each edit is one step of TE's undo.",
               "press": [
                 "c4"
-              ]
+              ],
+              "shot": "img/perform-add-a-section-0.png"
             }
           ]
         }
