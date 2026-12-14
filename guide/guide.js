@@ -36,8 +36,11 @@ function drawDevice() {
   key(svg, "help", 2, 1, "?");
   key(svg, "metro", 3, 1, "△");
   // screen
-  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, svg);
-  parts.shot = el("image", { x: PAD + 4 * U + 6, y: PAD + 6, width: 4 * U - 12, height: 2 * U - 12, preserveAspectRatio: "xMidYMid meet" }, svg);
+  const scr = el("g", { id: "screen" }, svg);   // a button while it shows a shot: enlarges it
+  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, scr);
+  parts.shot = el("image", { x: PAD + 4 * U + 6, y: PAD + 6, width: 4 * U - 12, height: 2 * U - 12, preserveAspectRatio: "xMidYMid meet" }, scr);
+  scr.addEventListener("click", () => scr.classList.contains("zoom") && enlarge());
+  scr.addEventListener("keydown", (e) => { if (scr.classList.contains("zoom") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); enlarge(); } });
   // the four knobs: blue, green, white, orange
   for (let k = 1; k <= 4; k++) {
     const cx = PAD + (8 + 2 * (k - 1) + 1) * U, cy = PAD + U;
@@ -94,6 +97,15 @@ function show() {
   for (const n of s.press || []) parts[n]?.classList.add("press");
   for (const t of s.turn || []) parts[t.slice(0, 2)]?.classList.add(t.endsWith("-") ? "turn-down" : "turn-up");
   parts.shot.setAttribute("href", s.shot || "");
+  const scr = $("screen");
+  scr.classList.toggle("zoom", !!s.shot);
+  for (const [k, v] of Object.entries({ tabindex: "0", role: "button", "aria-label": "Enlarge the screen" }))
+    s.shot ? scr.setAttribute(k, v) : scr.removeAttribute(k);
+  if ($("big").open) {
+    $("bigshot").hidden = !s.shot;
+    if (s.shot) $("bigshot").src = s.shot;
+    $("bigsay").innerHTML = `${step + 1} / ${gesture.steps.length} &middot; ${ink(s.say)}`;
+  }
   $("count").textContent = `Step ${step + 1} of ${gesture.steps.length}`;
   $("say").innerHTML = ink(s.say);
   $("why").innerHTML = s.why ? ink(s.why) : "";
@@ -115,6 +127,18 @@ function start(g, b, p) {
 $("prev").onclick = () => { step = (step + gesture.steps.length - 1) % gesture.steps.length; playing = false; show(); };
 $("next").onclick = () => { step = (step + 1) % gesture.steps.length; playing = false; show(); };
 $("pause").onclick = () => { playing = !playing; show(); };
+// ---- the screen, large
+function enlarge() {
+  playing = false;
+  $("big").showModal();
+  show();
+}
+$("big").addEventListener("click", (e) => { if (!e.target.closest("button")) $("big").close(); });   // the shot, the text, outside: close
+$("big").addEventListener("close", () => ($("screen").hasAttribute("tabindex") ? $("screen") : $("pause")).focus());
+$("bigprev").onclick = () => $("prev").click();
+$("bignext").onclick = () => $("next").click();
+$("bigclose").onclick = () => $("big").close();
+
 document.addEventListener("keydown", (e) => {
   if (!gesture || e.altKey || e.metaKey || e.ctrlKey) return;
   if (e.key === "ArrowLeft") $("prev").click();
