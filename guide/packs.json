@@ -1498,7 +1498,8 @@
               "say": "Press the synth key",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/btls-open-it-0.png"
             },
             {
               "say": "Hold shift, press the sequencer key: the sequencer list",
@@ -1507,13 +1508,15 @@
               ],
               "press": [
                 "seq"
-              ]
+              ],
+              "shot": "img/btls-open-it-1.png"
             },
             {
               "say": "Choose BTLS, then press the sequencer key for its page",
               "press": [
                 "seq"
-              ]
+              ],
+              "shot": "img/btls-open-it-2.png"
             }
           ]
         },
@@ -1533,7 +1536,8 @@
               "say": "Another key moves the root (here E4); let go of the last key and it stops",
               "press": [
                 "e4"
-              ]
+              ],
+              "shot": "img/btls-play-1.png"
             }
           ]
         },
@@ -1546,27 +1550,31 @@
               "why": "The slice in hand has the blue band round the wheel.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/btls-set-the-odds-0.png"
             },
             {
               "say": "2nd CHANCE: how wide that slice is, 0 to 16",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/btls-set-the-odds-1.png"
             },
             {
               "say": "3rd RATCHET: how often that note repeats 2-4 times in its step",
               "why": "Drawn as pegs on its slice.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/btls-set-the-odds-2.png"
             },
             {
               "say": "4th MUTATE: how much the odds drift by themselves every pass",
               "why": "A slice that has drifted gets an orange edge; the slice in hand shows a dashed line where you left it.",
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/btls-set-the-odds-3.png"
             }
           ]
         },
@@ -1578,13 +1586,15 @@
               "say": "Press the 3rd knob: LOCK, the loop repeats exactly and MUTATE rests",
               "press": [
                 "k3"
-              ]
+              ],
+              "shot": "img/btls-lock-and-hold-0.png"
             },
             {
               "say": "Press the 4th knob: HOLD, it keeps playing with no key held",
               "press": [
                 "k4"
-              ]
+              ],
+              "shot": "img/btls-lock-and-hold-1.png"
             }
           ]
         },
@@ -1605,13 +1615,15 @@
               "turn": [
                 "k1+",
                 "k2+"
-              ]
+              ],
+              "shot": "img/btls-scale-and-key-1.png"
             },
             {
               "say": "Press the 2nd knob again to go back",
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/btls-scale-and-key-2.png"
             }
           ]
         },
@@ -1630,7 +1642,8 @@
                 "k2+",
                 "k3+",
                 "k4+"
-              ]
+              ],
+              "shot": "img/btls-shift-layer-0.png"
             },
             {
               "say": "Hold shift, press the 4th knob: a new seed",
@@ -1639,7 +1652,8 @@
               ],
               "press": [
                 "k4"
-              ]
+              ],
+              "shot": "img/btls-shift-layer-1.png"
             }
           ]
         },
@@ -1661,7 +1675,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/btls-saved-patterns-1.png"
             },
             {
               "say": "Hold shift, press the 1st knob to save",
@@ -1671,13 +1686,15 @@
               ],
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/btls-saved-patterns-2.png"
             },
             {
               "say": "HELP goes back",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/btls-saved-patterns-3.png"
             }
           ]
         }
