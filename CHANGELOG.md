@@ -1,5 +1,26 @@
 # Changelog
 
+## tape views 7, 2026-12-14
+
+`tape-views-7.zip`: **themes 36**, **lanes 117**, **markers 114** and **miditracks 58**; perform 11, punch 8, theme_89mph 14
+and theme_console 11 are tape views 6's files. Built with open-field's stock tools (base 65).
+
+- **89MPH cheaper while the tape plays** (themes 35, [#53](https://github.com/hasis/field-packs/issues/53)): the
+  header's time and bar.beat are drawn field by field, not as whole strips. On my unit 89MPH playing went from ~2.93 M
+  cycles a frame to ~2.08 M (themes' frame 6.0 ms to 5.2 ms). This works on any base.
+- **The busy rule** (lanes 117, markers 114, miditracks 58, themes 36, #53): the packs say when a flash is up (the
+  zoom's word, a marker's flash, miditracks' words, the record level), so a held screen never freezes it. Stopped, with
+  the hold, 89MPH costs 0.73 ms a frame on my unit. **The stopped hold and the busy call need a base with
+  `op1f_screen_hold` / `op1f_screen_busy`, which are not in Faust's base yet** (they will be offered upstream). On
+  today's bases the packs draw as before. A pack that never makes the call can leave its flash on the held screen for
+  up to ~2 s.
+
+Seen on my unit: all tape tests pass with these four packs. themes 36 and markers 114 are the unit's files byte for
+byte; lanes 117 and miditracks 58 are the same code as the unit's (built with my base's tools, which add one ask the
+stock base does not know).
+
+Upgrade: copy `lanes.pack`, `markers.pack`, `miditracks.pack` and `themes.pack` over the old ones.
+
 ## tape views 6, 2026-12-14
 
 `tape-views-6.zip`: **lanes 116** and **themes 34**; markers 113, perform 11, punch 8, theme_89mph 14, theme_console 11
