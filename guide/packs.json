@@ -27,7 +27,7 @@
                 "k4"
               ],
               "shot": "img/mt-t3-midi.png",
-              "why": "A MIDI track keeps notes against the tape instead of audio and plays them to the synth, the drum or MIDI out. Any track 1-4 can be one; 8 tracks adds 5-8."
+              "why": "MIDI is the notes (which key, how hard, when), not the sound, so you can still change the instrument after recording. A MIDI track keeps such notes against the tape instead of audio and plays them to the synth, the drum or MIDI out. Any track 1-4 can be one; 8 tracks adds 5-8."
             }
           ]
         },
@@ -634,7 +634,8 @@
               "turn": [
                 "k3+"
               ],
-              "shot": "img/perform-set-how-often-and-how-long-0.png"
+              "shot": "img/perform-set-how-often-and-how-long-0.png",
+              "why": "A pass is one time through the section: x4 plays a chorus four times, HOLD repeats it until you let it go, SKIP leaves it out."
             },
             {
               "say": "Turn the 4th knob: BARS, shorter or longer than the section.",
@@ -685,11 +686,11 @@
         },
         {
           "title": "Hold an effect",
-          "does": "Each of the 14 white keys from the lowest F holds one effect, on while you hold it, on everything the unit plays.",
+          "does": "A punch-in effect is on only while you hold its key, like a sustain pedal. Each of the 14 white keys from the lowest F is one, on everything the unit plays.",
           "steps": [
             {
               "say": "Hold a white key (here the second F: VERB).",
-              "why": "From the lowest F: LP HP JET CRUSH GATE RISE DUB, then VERB STUTR GLITCH DIVE PUMP ISO SCRATCH. The black keys still play the synth.",
+              "why": "From the lowest F: LP muffles, HP thins out the bass, JET swooshes, CRUSH turns lo-fi, GATE chops, RISE is a climbing noise (let go for the drop), DUB is an echo, VERB a big reverb, STUTR repeats a slice, GLITCH repeats, reverses or leaves gaps at random, DIVE bends the pitch, PUMP dips the volume in rhythm, ISO turns down bass, mids or highs, SCRATCH is a record scratch. Black keys still play the synth.",
               "hold": [
                 "f4"
               ],
@@ -888,7 +889,7 @@
             },
             {
               "say": "On TE's input screen, turn THRESHOLD.",
-              "why": "Its knob reads -24 to 0, -12 by default; the number x 2 is dBFS, so -48 to 0 dBFS."
+              "why": "The threshold is how loud the input must be to count: too low and hum starts the take, too high and a soft first note is missed. The knob reads -24 to 0, -12 by default; the number x 2 is dBFS (decibels below the loudest the unit takes), so -48 to 0 dBFS."
             }
           ]
         },
@@ -981,7 +982,7 @@
       "id": "cherd",
       "name": "CHERD",
       "version": 57,
-      "line": "A chord sequencer in the synth's sequencer list. Keys play chords, with flavors, strum, comp, arp and a FEEL page.",
+      "line": "Press one key, hear a whole chord that fits your key. A chord sequencer for the synth that can strum the chord, repeat it in a rhythm or break it into single notes.",
       "gestures": [
         {
           "title": "Turn it on",
@@ -1002,7 +1003,8 @@
               "press": [
                 "seq"
               ],
-              "shot": "img/cherd-turn-it-on-1.png"
+              "shot": "img/cherd-turn-it-on-1.png",
+              "why": "A sequencer is what sits between your keys and the synth and decides what gets played. CHERD works with any synth sound."
             },
             {
               "say": "Pick CHERD, the eighth entry",
@@ -1012,7 +1014,7 @@
         },
         {
           "title": "Play chords",
-          "does": "Right octave keys are roots: each plays its chord. The left octave picks its flavor.",
+          "does": "Right octave keys are roots (the note a chord is built on): each plays its chord. The left octave picks its flavor, the kind of chord (minor, 7th ...); those keys make no sound.",
           "steps": [
             {
               "say": "Press a right octave key",
@@ -1079,7 +1081,7 @@
                 "k3+"
               ],
               "shot": "img/cherd-page.png",
-              "why": "The shape of the chord: close (tight), open (airy), wide, bass (a bass note under it). Lead turns the keys into single melody notes in your key and scale."
+              "why": "Spread is the voicing: the same notes laid out differently, as your hands would. close: all within about an octave. open: spread out and airy. wide: the upper notes an octave higher. bass: wide, with the root also an octave below, like a left-hand bass note. lead: no chords, single melody notes that stay in your key and scale."
             },
             {
               "say": "4th: Flow (off, color, jazz, pop, soul, gospel, bossa, ambient, blues, rock, monk, django)",
@@ -1093,7 +1095,7 @@
         },
         {
           "title": "FEEL, strum, comp, arp",
-          "does": "The FEEL page, strum, comp and the arpeggiator.",
+          "does": "How the chords are played, rather than which: the FEEL page, strum, comp (a repeating rhythm) and arp (one note at a time).",
           "steps": [
             {
               "say": "1st click: FEEL page (Smooth, Swing, Human, comp pattern)",
@@ -1101,14 +1103,46 @@
                 "k1"
               ],
               "shot": "img/cherd-feel.png",
-              "why": "Smooth: each chord takes the inversion nearest the last, so changes move by steps. Swing: comp off-beats late. Human: small loudness and timing differences, like a real hand. Comp pattern: the rhythm the 3rd click turns on."
+              "why": "Feel is the difference between a chord chart and someone playing it. On this page the four knobs set it; click the 1st again (or HELP) to go back."
+            },
+            {
+              "say": "On FEEL, turn the 1st knob: Smooth",
+              "turn": [
+                "k1+"
+              ],
+              "why": "Smooth is voice leading. Going from C to Am you would not jump your whole hand: you keep C and E and move one finger. smooth does that, each chord in the inversion nearest the last; jump builds every chord up from its root.",
+              "shot": "img/cherd-feel.png"
+            },
+            {
+              "say": "Turn the 2nd knob: Swing",
+              "turn": [
+                "k2+"
+              ],
+              "why": "Where the off-beats fall: even is straight; swing drags them a little late, a lazy lilt; trip puts them on the last third of the beat, the jazz shuffle. You hear it with comp or arp on.",
+              "shot": "img/cherd-feel.png"
+            },
+            {
+              "say": "Turn the 3rd knob: Human",
+              "turn": [
+                "k3+"
+              ],
+              "why": "A real hand is never exact. tight, loose or drunk add small differences in loudness and timing: loose is subtle, drunk is obvious.",
+              "shot": "img/cherd-feel.png"
+            },
+            {
+              "say": "Turn the 4th knob: the comp pattern",
+              "turn": [
+                "k4+"
+              ],
+              "why": "The rhythm comp plays. stab: the 'and' of every beat, like reggae. chrl: charleston, beat 1 and the 'and' of 2. pump: every beat. sync: a syncopated push. pompe: the gypsy jazz rhythm guitar.",
+              "shot": "img/cherd-feel.png"
             },
             {
               "say": "2nd click: strum off, up, down, alt (on FEEL: the SNAP grid)",
               "press": [
                 "k2"
               ],
-              "why": "Plays the chord's notes one after another, like a strum, instead of all at once.",
+              "why": "Strum rolls the chord like a guitar or a harp: up starts at the lowest note, down at the highest, alt takes turns. Hit the key harder for a quicker roll. On the FEEL page this click is SNAP instead, a timing grid (1/16, 1/8, 1/4 ...): while the tape records, your chord waits for the next grid line, so it lands in time.",
               "shot": "img/cherd-feel-strum-comp-arp-1.png"
             },
             {
@@ -1116,7 +1150,7 @@
               "press": [
                 "k3"
               ],
-              "why": "Comp plays the held chord in a rhythm (picked on the FEEL page).",
+              "why": "Comping is what a pianist does behind a soloist: hold the chord and it is struck again and again in a one-bar rhythm (picked on the FEEL page).",
               "shot": "img/cherd-feel-strum-comp-arp-2.png"
             },
             {
@@ -1124,7 +1158,7 @@
               "press": [
                 "k4"
               ],
-              "why": "Hold a chord and the arp plays its tones one after another on the sequencer clock; the ARP page sets it up.",
+              "why": "An arpeggio: the chord's notes one at a time, like broken chords, in tempo, for as long as you hold the keys. The ARP page sets it up.",
               "shot": "img/cherd-feel-strum-comp-arp-3.png"
             }
           ]
@@ -1492,7 +1526,7 @@
       "gestures": [
         {
           "title": "Open it",
-          "does": "Puts BTLS on the synth track as its sequencer.",
+          "does": "Puts BTLS on the synth track as its sequencer, the part that decides which notes get played.",
           "steps": [
             {
               "say": "Press the synth key",
@@ -1562,7 +1596,7 @@
             },
             {
               "say": "3rd RATCHET: how often that note repeats 2-4 times in its step",
-              "why": "Drawn as pegs on its slice.",
+              "why": "A ratchet is a quick repeat inside one step, like a little drum roll. Drawn as pegs on its slice.",
               "turn": [
                 "k3+"
               ],
@@ -1570,7 +1604,7 @@
             },
             {
               "say": "4th MUTATE: how much the odds drift by themselves every pass",
-              "why": "A slice that has drifted gets an orange edge; the slice in hand shows a dashed line where you left it.",
+              "why": "At 0 the odds stay as you set them. Higher, they wander a bit at every pass, so the riff slowly changes by itself. A slice that has drifted gets an orange edge; the slice in hand shows a dashed line where you left it.",
               "turn": [
                 "k4+"
               ],
@@ -1633,7 +1667,7 @@
           "steps": [
             {
               "say": "Hold shift: 1st LENGTH 1-16 steps, 2nd SWING 50-75, 3rd RATE whole to 1/32, 4th SEED 00-99",
-              "why": "RATE has straight and triplet values. The same seed gives the same run of throws.",
+              "why": "LENGTH: steps in the loop. SWING: how late every other step falls (50 is straight). RATE: how long one step is, straight or triplet. SEED: a number for one run of luck: the same seed throws the same notes again.",
               "hold": [
                 "shift"
               ],
@@ -1733,7 +1767,7 @@
             },
             {
               "say": "Choose chiefofstaff in the list and switch it on; press the sequencer key for its page",
-              "why": "A five-line staff: what you play goes in at the left, each knob has one car, and what leaves the last car is what sounds.",
+              "why": "A five-line staff. Your notes go in at the left and pass through up to four cars, one per knob; each car changes them, and what leaves the last one is what sounds. The row of cars is called a train.",
               "press": [
                 "seq"
               ],
@@ -1747,7 +1781,7 @@
           "steps": [
             {
               "say": "Turn a car's knob: CHERD, ARP, SPLIT, TE ARP or an empty place",
-              "why": "CHERD: every note becomes CHERD's chord (needs cherd.pack). ARP: held notes one after another. SPLIT: two lanes. TE ARP: the unit's own arpeggio, synth only. On a base that runs one sequencer inside another, a car can be another sequencer pack.",
+              "why": "A car is one thing done to your notes. CHERD: each note becomes a chord (needs cherd.pack). ARP: held notes are played one after another. SPLIT: two paths, say for the two hands. TE ARP: the unit's own arpeggio, synth only. On a base that runs one sequencer inside another, a car can be another sequencer pack.",
               "turn": [
                 "k1+",
                 "k2+"
@@ -1794,7 +1828,8 @@
                 "k3+",
                 "k4+"
               ],
-              "shot": "img/chief-of-staff-arp-car-values-1.png"
+              "shot": "img/chief-of-staff-arp-car-values-1.png",
+              "why": "DIRECTION: up, down, both, random or the order you pressed. STEP: how fast the notes follow. NOTE LENGTH: short and detached to long. OCTAVES: how far up the pattern repeats."
             },
             {
               "say": "Press the knob again to go back",
@@ -1843,7 +1878,7 @@
             },
             {
               "say": "1st SPLIT BY, 2nd SPLIT POINT (B OCTAVE when SPLIT BY is BOTH), 3rd BRANCH B, 4th LOW KEYS GO TO",
-              "why": "SPLIT POINT is the note or velocity where B begins (with BOTH, how many octaves B moves). BRANCH B is the car lane B starts at; the cars before it are lane A. A lane without a car plays as you played.",
+              "why": "SPLIT BY key: low keys go one way, high keys the other. By velocity (how hard you play): soft one way, loud the other. BOTH: every note goes both ways. SPLIT POINT is where B begins (with BOTH, how many octaves B moves). BRANCH B is the car lane B starts at; the cars before it are lane A. A lane without a car plays as you played.",
               "turn": [
                 "k1+",
                 "k2+",
@@ -1970,7 +2005,7 @@
           "steps": [
             {
               "say": "Turn the 1st knob: cutoff (CUT).",
-              "why": "Cutoff is the filter's opening. The lowest setting is about 110 Hz; the filter follows the keyboard partly, so high notes stay bright.",
+              "why": "A low-pass filter takes the highs away: low is muffled, high is bright. The lowest setting is about 110 Hz; the filter follows the keyboard partly, so high notes stay bright.",
               "turn": [
                 "k1-"
               ],
@@ -2064,7 +2099,8 @@
               "turn": [
                 "k3+"
               ],
-              "shot": "img/lilith-oscillators-shift-3.png"
+              "shot": "img/lilith-oscillators-shift-3.png",
+              "why": "An oscillator is the raw tone before the filter: saw is bright and brassy, square hollow, a bit like a clarinet."
             }
           ]
         },
@@ -2207,7 +2243,7 @@
             },
             {
               "say": "Turn the 4th knob: REED.",
-              "why": "The embouchure: down a loose reed, softer and rounder; up a firm reed, edgier.",
+              "why": "The embouchure, how tightly the lips hold the reed: down a loose reed, softer and rounder; up a firm one, edgier.",
               "turn": [
                 "k4+"
               ],
@@ -2294,7 +2330,8 @@
               "say": "Play keys detached (here C): each note is tongued, with a small scoop up into it.",
               "press": [
                 "c4"
-              ]
+              ],
+              "why": "A tongued note starts fresh, like a new bow stroke; a slurred one continues the same breath."
             },
             {
               "say": "Hold a long note: it swells, then the vibrato grows into it. Velocity sets how hard it is blown.",
@@ -2310,7 +2347,7 @@
           "steps": [
             {
               "say": "Pick one from TE's sound list for the engine.",
-              "why": "Change any knob and save as usual; a sound saved on the engine keeps it.",
+              "why": "ballad is soft; chalumeau is the clarinet's dark, woody low register; creole is New Orleans, round with a late wide vibrato; klezmer loud and bright with a fast vibrato; swing is the all-round one. Change any knob and save as usual.",
               "shot": "img/clarinet-five-sounds-1.png"
             }
           ]
@@ -2354,7 +2391,7 @@
         },
         {
           "title": "Drawbars",
-          "does": "Sets the registration: which of the nine footages sound, in three groups.",
+          "does": "Drawbars are an organ's tone controls: nine of them, each adding one pure tone at its own pitch. The numbers (16', 8' ...) are organ pipe lengths: the longer, the lower.",
           "steps": [
             {
               "say": "Turn the 1st knob: LOW, the 16' then the 5 1/3' (00 to 80 to 88).",
@@ -2386,7 +2423,7 @@
           "steps": [
             {
               "say": "Turn the 4th knob: PERC, OFF, 3RD FAST, 2ND FAST, 3RD SLOW, 2ND SLOW, then the same four soft.",
-              "why": "Percussion is single-trigger: it sounds when you press a key with no other key down. Play legato and the next note has none.",
+              "why": "A short, higher ping on the attack, the jazz organ sound: 2ND or 3RD is which overtone pings, FAST or SLOW how quickly it fades. Only a key pressed with no other down gets it, so play detached to hear it on every note.",
               "turn": [
                 "k4+"
               ],
@@ -2411,7 +2448,7 @@
             },
             {
               "say": "Hold shift and turn the 2nd knob: VIB, OFF, V1 to V3, C1 to C3.",
-              "why": "The scanner: V is vibrato, C is chorus (it mixes the straight sound in).",
+              "why": "The scanner is the organ's built-in shimmer. V is vibrato, a wavering pitch; C is chorus, which mixes the straight sound back in for a thicker one. 3 is the deepest.",
               "hold": [
                 "shift"
               ],
@@ -2444,7 +2481,8 @@
               "turn": [
                 "k4+"
               ],
-              "shot": "img/boarder-leakage-1.png"
+              "shot": "img/boarder-leakage-1.png",
+              "why": "Old organs bleed a little of other wheels into each note. A touch makes it sound worn and alive."
             }
           ]
         },
@@ -2454,7 +2492,7 @@
           "steps": [
             {
               "say": "Hold shift and turn the 4th knob past LEAK: MODE C1 (COMBO 1), then C2 (COMBO 2).",
-              "why": "Equal-tempered, no leakage, no percussion, no contact chatter.",
+              "why": "The bright, buzzy portable organ of sixties garage bands. Equal-tempered, no leakage, no percussion, no contact chatter.",
               "hold": [
                 "shift"
               ],
@@ -2491,7 +2529,7 @@
       "name": "SMPL",
       "version": 41,
       "beta": true,
-      "line": "A sampler engine for the synth and drum tracks: plays SFZ instruments and SoundFonts you copy onto the unit, and edits them on the unit.",
+      "line": "Auto-samples your synth: it plays it note by note over MIDI, records every note and builds a playable instrument by itself. Also plays and edits SFZ instruments and SoundFonts.",
       "shot": "img/smpl-playing.png",
       "gestures": [
         {
@@ -2513,11 +2551,12 @@
               "press": [
                 "t4"
               ],
-              "shot": "img/smpl-put-an-instrument-on-the-unit-2.png"
+              "shot": "img/smpl-put-an-instrument-on-the-unit-2.png",
+              "why": "MTP is the unit's file transfer mode: its folders show up in an MTP app on the computer."
             },
             {
               "say": "On the computer, copy the .sf2, the .sfz with its WAVs, or loose WAVs into the smpl folder",
-              "why": "Names of 39 characters or fewer, straight into smpl: folders inside it are not read. An SFZ with folders goes in as one uncompressed .tar. ZIP files are not read."
+              "why": "A WAV is one recording. An SFZ is a small text file saying which WAV plays on which keys; a SoundFont (.sf2) is many instruments in one file. Names of 39 characters or fewer, straight into smpl: folders inside it and ZIP files are not read. An SFZ with folders goes in as one uncompressed .tar."
             },
             {
               "say": "Leave MTP mode"
@@ -2551,6 +2590,46 @@
                 "t1"
               ],
               "shot": "img/smpl-pick-smpl-3.png"
+            }
+          ]
+        },
+        {
+          "title": "Auto-sample a whole synth",
+          "does": "SMPL plays your synth note by note, records every note and builds the instrument by itself: its sound then lives on the Field, and the synth can stay at home.",
+          "steps": [
+            {
+              "say": "In the list (turn the 1st knob), hold shift, press the 2nd knob: Auto-sample",
+              "why": "Say a friend's synth has a brass patch you love. Connect the Field's MIDI out (USB or Bluetooth) to the synth, so SMPL can play it, and the synth's sound to the Field's input, so SMPL can hear it. Set the synth to the Field's MIDI channel. Also set the Field's keyboard octave now: those 24 keys are the ones sampled.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k2"
+              ],
+              "shot": "img/smpl-autosample.png"
+            },
+            {
+              "say": "1st how long each note is held, 2nd how long the tail rings, 3rd a sample every 1-4 keys",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+"
+              ],
+              "shot": "img/smpl-sample-a-whole-synth-2.png",
+              "why": "1st, hold: how long each note is held down, 0.25 to 4 s (starts at 2). The sample does not loop, so hold longer for pads. 2nd, tail: how long it records after the key is let go, 0.25 to 3 s (starts at 1), for the ring-out. 3rd, keys: sample every 1, 2, 3 or 4 keys (starts at 3). Every key is the closest to the synth; every third key records 8 notes and stretches each over its neighbours, quicker and smaller."
+            },
+            {
+              "say": "Press the 4th knob to start",
+              "why": "The page first says how long the run takes (about half a minute as it starts) and how much of the 5 MiB of sample memory it needs; too big and it will not start, so shorten hold or tail. Every note is played at the same strength and recorded in mono. NO INPUT HEARD means check the cables and the MIDI channel.",
+              "press": [
+                "k4"
+              ],
+              "shot": "img/smpl-sample-a-whole-synth-3.png"
+            },
+            {
+              "say": "Wait: the new instrument loads by itself. Play it",
+              "shot": "img/smpl-sample-a-whole-synth-3.png",
+              "why": "It is saved in the smpl folder as Bank 1, Bank 2 and so on, so it is there next time. The lowest and highest samples stretch to cover the rest of the range. Now the synth can go home."
             }
           ]
         },
@@ -2594,7 +2673,7 @@
         },
         {
           "title": "Edit a key",
-          "does": "Trim, pitch or tempo-lock one key of the instrument.",
+          "does": "Change one key's sample: cut off its start or end (trim), retune it, or make a loop follow the song's tempo (tempo lock).",
           "steps": [
             {
               "say": "Play the key (here C4), then press the 3rd knob: its waveform opens",
@@ -2607,7 +2686,7 @@
             },
             {
               "say": "1st START, 2nd END of the kept range, 3rd PITCH in semitones, 4th TEMPO lock",
-              "why": "The first turn of the 4th knob finds the sample's own tempo, after that it nudges it. While the page says FITTING the key plays as recorded.",
+              "why": "START and END cut away what you don't want, such as silence before the note. PITCH retunes this key alone. TEMPO lock stretches a loop to the unit's tempo without changing its pitch: a 90 BPM drum loop then plays in a 120 BPM song. The first turn of the 4th knob finds the sample's own tempo, after that it nudges it. While the page says FITTING the key plays as recorded.",
               "turn": [
                 "k1+",
                 "k2+",
@@ -2663,40 +2742,6 @@
               "press": [
                 "rec"
               ]
-            }
-          ]
-        },
-        {
-          "title": "Sample a whole synth",
-          "does": "Auto-sample: SMPL plays a synth over MIDI note by note, records each note and builds a bank that loads by itself.",
-          "steps": [
-            {
-              "say": "In the list (turn the 1st knob), hold shift, press the 2nd knob: Auto-sample",
-              "why": "Connect the synth to the unit's MIDI out (USB or Bluetooth) and its sound to the unit's input. The page says how long the run takes and whether it fits in memory.",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k2"
-              ],
-              "shot": "img/smpl-autosample.png"
-            },
-            {
-              "say": "1st how long each note is held, 2nd how long the tail rings, 3rd a sample every 1-4 keys",
-              "turn": [
-                "k1+",
-                "k2+",
-                "k3+"
-              ],
-              "shot": "img/smpl-sample-a-whole-synth-2.png"
-            },
-            {
-              "say": "Press the 4th knob to start",
-              "why": "If no sound arrives within a second it stops and says NO INPUT HEARD.",
-              "press": [
-                "k4"
-              ],
-              "shot": "img/smpl-sample-a-whole-synth-3.png"
             }
           ]
         },
@@ -2885,7 +2930,7 @@
             },
             {
               "say": "Pick one of the seven as you pick a TE effect (here JUNEAUX).",
-              "why": "Each one rides a TE effect (JUNEAUX rides cwo): on a unit without the pack the sound plays that effect, dry.",
+              "why": "BOOST: a booster pedal. GATE: rhythmic chopping. FREEZE: holds a moment. TAPE: a worn tape machine. JUNEAUX: chorus, a thicker, gently swimming sound. ROTARY: the spinning speaker of an organ. BEIGNET: polish for the whole mix. Each rides a TE effect: without the pack the sound plays that effect, dry.",
               "shot": "img/wagons-put-a-wagons-effect-on-a-sound-2.png"
             }
           ]
@@ -2912,7 +2957,7 @@
         },
         {
           "title": "Gate in time with the bar",
-          "does": "GATE chops the sound in a pattern locked to the unit's own tempo, starting on the bar.",
+          "does": "GATE switches the sound off and on in a rhythm locked to the unit's tempo, starting on the bar: a held pad becomes a pulsing one.",
           "steps": [
             {
               "say": "On GATE's page, turn the 2nd knob to pick a PATTERN.",
@@ -2934,7 +2979,7 @@
         },
         {
           "title": "Freeze a moment as a pad",
-          "does": "FREEZE catches what is playing and holds it as a pad of grains.",
+          "does": "FREEZE catches what is playing and holds it as a pad, looping tiny slices (grains) of it: play a chord, catch it, and it hangs there.",
           "steps": [
             {
               "say": "On FREEZE's page, turn the 1st knob (HOLD) up from 0 to catch the sound.",
@@ -2997,7 +3042,8 @@
                 "k1+",
                 "k4+"
               ],
-              "shot": "img/wagons-finish-the-mix-with-beignet-3.png"
+              "shot": "img/wagons-finish-the-mix-with-beignet-3.png",
+              "why": "GLUE: a compressor that evens out loud and soft so the mix holds together. TONE: darker or brighter. WIDTH: mono to extra wide. LOUD: louder, with some warm saturation."
             }
           ]
         },
@@ -3106,7 +3152,8 @@
               "turn": [
                 "k2+"
               ],
-              "shot": "img/tune-set-how-hard-it-corrects-1.png"
+              "shot": "img/tune-set-how-hard-it-corrects-1.png",
+              "why": "RETUNE is how fast a note is pulled to pitch: smooth eases into the note and sounds natural, hard jumps there at once, the robotic effect."
             }
           ]
         },
@@ -3166,7 +3213,7 @@
           "steps": [
             {
               "say": "Click the 4th knob: MONITOR on or off.",
-              "why": "It works in synth mode and turns TE's input on.",
+              "why": "MONITOR sends your corrected voice through the synth's path, so the synth's effect (T3) and fx train work on it, e.g. reverb on your vocal. Synth mode; it turns TE's input on.",
               "press": [
                 "k4"
               ]
@@ -3267,7 +3314,7 @@
           "id": "vu_scope",
           "name": "SCOPE",
           "version": 3,
-          "line": "The mix's wave, a stereo goniometer and a phase bar on phosphor screens.",
+          "line": "The mix's wave, a round picture of how wide the stereo is (a goniometer) and a bar showing whether left and right agree (phase), on phosphor screens.",
           "shot": "img/vu_scope-look.png"
         }
       ],
@@ -3366,7 +3413,7 @@
               "turn": [
                 "k4-"
               ],
-              "why": "ALL moves the three bands together. A line at the bottom shows the values for 1.5 s; TE's EQ page (T2) shows the same. Set EQ knobs off in settings to keep TE's volumes.",
+              "why": "EQ is bass, middle and treble for the whole mix. ALL moves the three bands together. A line at the bottom shows the values for 1.5 s; TE's EQ page (T2) shows the same. Set EQ knobs off in settings to keep TE's volumes.",
               "shot": "img/vu-master-eq-on-a-look-3.png"
             }
           ]
