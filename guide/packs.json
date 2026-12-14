@@ -909,7 +909,8 @@
               "why": "recstart presses PLAY for you, once per wait. Let go of REC before any sound and nothing happens.",
               "hold": [
                 "rec"
-              ]
+              ],
+              "shot": "img/recstart-let-the-sound-start-the-take-1.png"
             }
           ]
         },
@@ -925,14 +926,16 @@
               ],
               "press": [
                 "rec"
-              ]
+              ],
+              "shot": "img/recstart-arm-and-let-go-0.png"
             },
             {
               "say": "Play your source, or press a key (here C) to start the take.",
               "why": "A take started by a key begins where the head stood at the key.",
               "press": [
                 "c4"
-              ]
+              ],
+              "shot": "img/recstart-arm-and-let-go-1.png"
             }
           ]
         },
@@ -944,7 +947,8 @@
               "say": "Press STOP: it cancels with REC held, disarms when armed.",
               "press": [
                 "stop"
-              ]
+              ],
+              "shot": "img/recstart-cancel-the-wait-0.png"
             }
           ]
         },
