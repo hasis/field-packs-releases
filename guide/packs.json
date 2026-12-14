@@ -497,7 +497,8 @@
           "steps": [
             {
               "say": "Settings > PACKS > lanes > tall lanes",
-              "why": "Tall lanes: TE's header stays, its ruler moves up and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform and MIDI notes."
+              "why": "Tall lanes: TE's header stays, its ruler moves up and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform and MIDI notes.",
+              "shot": "img/lanes-tall-lanes-and-deck-0.png"
             },
             {
               "say": "HELP + the 4th turn zooms it: tall 8 / 4 / 2 / 1, TAPE, TAPE 1-4 / TAPE 5-8",
@@ -507,7 +508,8 @@
               "turn": [
                 "k4+"
               ],
-              "why": "TAPE is TE's own screen with its 8 rows. DECK, by @atticusmas, is a second look for tall lanes: a header with the tape, timecode, bar and beat, tempo and the section, and numbered lanes."
+              "why": "TAPE is TE's own screen with its 8 rows. DECK, by @atticusmas, is a second look for tall lanes: a header with the tape, timecode, bar and beat, tempo and the section, and numbered lanes.",
+              "shot": "img/lanes-tall-lanes-and-deck-1.png"
             }
           ]
         }
