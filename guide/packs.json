@@ -1793,13 +1793,15 @@
                 "k2+",
                 "k3+",
                 "k4+"
-              ]
+              ],
+              "shot": "img/chief-of-staff-arp-car-values-1.png"
             },
             {
               "say": "Press the knob again to go back",
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/chief-of-staff-arp-car-values-2.png"
             }
           ]
         },
@@ -1823,7 +1825,8 @@
               "turn": [
                 "k1+",
                 "k2+"
-              ]
+              ],
+              "shot": "img/chief-of-staff-cherd-car-values-1.png"
             }
           ]
         },
@@ -1870,7 +1873,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/chief-of-staff-presets-2.png"
             },
             {
               "say": "Hold shift, press the 1st knob to save",
@@ -1880,13 +1884,15 @@
               ],
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/chief-of-staff-presets-3.png"
             },
             {
               "say": "HELP goes back",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/chief-of-staff-presets-4.png"
             }
           ]
         },
