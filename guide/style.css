@@ -17,7 +17,7 @@
   --k1: #86aaf0; --k2: #62d091; --k3: #c9c9c5; --k4: #ff9a52;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 "Field Sans", system-ui, sans-serif; }
 h1, h2, h3, h4, #say { font-family: "Field Sans", system-ui, sans-serif; font-weight: normal; }
 header { padding: 28px 32px 4px; }
 h1 { margin: 0; font-size: 44px; line-height: 1.1; }
@@ -49,12 +49,12 @@ summary p { margin: 0; color: var(--dim); grid-column: 1 / -1; }
 .gestures li { padding: 10px 8px; border-top: 1px solid var(--line); }
 .gestures h4 { margin: 0; font-size: 19px; }
 .gestures p { margin: 0 0 8px; color: var(--dim); font-size: 14px; }
-button { font: inherit; font-size: 14px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; min-height: 44px; padding: 4px 16px; cursor: pointer; }
+button { font: inherit; font-size: 15px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; min-height: 44px; padding: 4px 16px; cursor: pointer; }
 button:hover { border-color: var(--text); }
 button[aria-pressed="true"] { background: var(--press); border-color: var(--press); color: var(--press-text); }
 :focus-visible { outline: 2px solid var(--k1); outline-offset: 2px; }
 .readme { color: var(--dim); font-size: 13px; margin: 0 18px 12px; display: inline-block; }
-b { font-weight: 700; }
+b { font-weight: normal; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 
 @media (min-width: 901px) { #stage { position: sticky; top: 16px; } }
 #device svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 2px 6px rgba(0,0,0,.08)); }
