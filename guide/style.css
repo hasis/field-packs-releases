@@ -110,3 +110,8 @@ header p { flex: 1; }
 #big::backdrop { background: rgba(0, 0, 0, .72); }
 #bigshot { display: block; width: min(1440px, 90vw, calc((90vh - 120px) * 480 / 216)); height: auto; image-rendering: pixelated; background: #000; border-radius: 6px; cursor: zoom-out; }
 #bigsay { margin: 12px auto 10px; max-width: 50em; font: 20px/1.3 "Field Sans", system-ui, sans-serif; }
+/* a pack's own heading stands apart from its gestures: a solid band when open, the gestures set in under it */
+summary h3 { font-size: 34px; }
+details.pack[open] > summary { background: var(--press); color: var(--press-text); border-radius: 13px 13px 0 0; margin-bottom: 6px; }
+details.pack[open] > summary p, details.pack[open] > summary .v { color: inherit; }
+details.pack[open] > .gestures { padding-left: 34px; }
