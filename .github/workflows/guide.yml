@@ -2,7 +2,7 @@ name: guide
 on:
   push:
     branches: [main]
-    paths: [guide/**]
+    paths: [guide/**, catalog.json]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,7 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: cp catalog.json guide/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: guide

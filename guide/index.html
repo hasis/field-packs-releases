@@ -17,28 +17,21 @@
   <section id="packs" aria-label="Packs"></section>
   <aside id="stage" aria-label="The gesture on the device">
     <div id="device"></div>
-    <div id="player" hidden>
+    <div id="player">
       <p id="who"></p>
       <p id="count"></p>
-      <p id="say" aria-live="polite"></p>
+      <p id="say" aria-live="polite">Open a pack, then press <b>Show the gesture</b>: the keys light up here, step by step, with what the screen shows.</p>
       <p id="why" aria-live="polite"></p>
-      <div class="ctl">
+      <div class="ctl" hidden>
         <button id="prev" type="button" aria-label="Previous step">&#8249;</button>
         <button id="pause" type="button" aria-label="Pause">&#10074;&#10074;</button>
         <button id="next" type="button" aria-label="Next step">&#8250;</button>
       </div>
+      <img id="shot" alt="" hidden>
+      <p id="noshot" hidden>No picture of the screen for this step.</p>
     </div>
   </aside>
 </main>
-<dialog id="big" aria-label="The screen, large">
-  <img id="bigshot" alt="The screen at this step">
-  <p id="bigsay"></p>
-  <div class="ctl">
-    <button id="bigprev" type="button" aria-label="Previous step">&#8249;</button>
-    <button id="bigclose" type="button" aria-label="Close">&#10005;</button>
-    <button id="bignext" type="button" aria-label="Next step">&#8250;</button>
-  </div>
-</dialog>
 <script src="guide.js"></script>
 </body>
 </html>

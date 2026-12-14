@@ -520,7 +520,7 @@
       "id": "perform",
       "name": "perform",
       "version": 11,
-      "line": "perform: the 4th knob's click flips the tape screen to PERFORM, the markers as a set list, and a song arranger. Needs markers.",
+      "line": "The 4th knob's click flips the tape screen to PERFORM, the markers as a set list, and a song arranger. Needs markers.",
       "shot": "img/perform-face.png",
       "gestures": [
         {
@@ -666,7 +666,7 @@
       "id": "punch",
       "name": "punch",
       "version": 8,
-      "line": "punch: 14 punch-in effects (LP, HP, JET, DUB, VERB ...) held on the white keys. Played on perform's face or a vu look: needs one.",
+      "line": "14 punch-in effects (LP, HP, JET, DUB, VERB ...) held on the white keys. Played on perform's face or a vu look: needs one.",
       "shot": "img/punch-held.png",
       "gestures": [
         {
@@ -876,7 +876,7 @@
       "id": "recstart",
       "name": "recstart",
       "version": 15,
-      "line": "recstart: with REC held or armed on a stopped tape, the first sound over TE's THRESHOLD starts the take; armed starts on a key too.",
+      "line": "With REC held or armed on a stopped tape, the first sound over TE's THRESHOLD starts the take; armed starts on a key too.",
       "gestures": [
         {
           "title": "Set the level that starts a take",

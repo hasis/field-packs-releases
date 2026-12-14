@@ -36,11 +36,7 @@ function drawDevice() {
   key(svg, "help", 2, 1, "?");
   key(svg, "metro", 3, 1, "△");
   // screen
-  const scr = el("g", { id: "screen" }, svg);   // a button while it shows a shot: enlarges it
-  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, scr);
-  parts.shot = el("image", { x: PAD + 4 * U + 6, y: PAD + 6, width: 4 * U - 12, height: 2 * U - 12, preserveAspectRatio: "xMidYMid meet" }, scr);
-  scr.addEventListener("click", () => scr.classList.contains("zoom") && enlarge());
-  scr.addEventListener("keydown", (e) => { if (scr.classList.contains("zoom") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); enlarge(); } });
+  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, svg);
   // the four knobs: blue, green, white, orange
   for (let k = 1; k <= 4; k++) {
     const cx = PAD + (8 + 2 * (k - 1) + 1) * U, cy = PAD + U;
@@ -96,23 +92,18 @@ function show() {
   for (const n of s.hold || []) parts[n]?.classList.add("held");
   for (const n of s.press || []) parts[n]?.classList.add("press");
   for (const t of s.turn || []) parts[t.slice(0, 2)]?.classList.add(t.endsWith("-") ? "turn-down" : "turn-up");
-  parts.shot.setAttribute("href", s.shot || "");
-  const scr = $("screen");
-  scr.classList.toggle("zoom", !!s.shot);
-  for (const [k, v] of Object.entries({ tabindex: "0", role: "button", "aria-label": "Enlarge the screen" }))
-    s.shot ? scr.setAttribute(k, v) : scr.removeAttribute(k);
-  if ($("big").open) {
-    $("bigshot").hidden = !s.shot;
-    if (s.shot) $("bigshot").src = s.shot;
-    $("bigsay").innerHTML = `${step + 1} / ${gesture.steps.length} &middot; ${ink(s.say)}`;
-  }
+  $("shot").hidden = !s.shot;
+  if (s.shot) { $("shot").src = s.shot; $("shot").alt = `The screen: ${s.say}`; }
+  $("noshot").hidden = !!s.shot;
   $("count").textContent = `Step ${step + 1} of ${gesture.steps.length}`;
   $("say").innerHTML = ink(s.say);
   $("why").innerHTML = s.why ? ink(s.why) : "";
   $("pause").innerHTML = playing ? "&#10074;&#10074;" : "&#9654;";
   $("pause").setAttribute("aria-label", playing ? "Pause" : "Play");
   clearTimeout(timer);
-  if (playing) timer = setTimeout(() => { step = (step + 1) % gesture.steps.length; show(); }, step === gesture.steps.length - 1 ? STEP_MS * 1.6 : STEP_MS);
+  const last = step === gesture.steps.length - 1;
+  if (playing && last) { playing = false; $("pause").innerHTML = "&#9654;"; $("pause").setAttribute("aria-label", "Play"); }
+  if (playing) timer = setTimeout(() => { step++; show(); }, STEP_MS + 35 * ((s.say || "").length + (s.why || "").length));
 }
 
 function start(g, b, p) {
@@ -120,25 +111,13 @@ function start(g, b, p) {
   if (button) button.setAttribute("aria-pressed", "false");
   gesture = g; step = 0; playing = !still; button = b;
   b.setAttribute("aria-pressed", "true");
-  $("player").hidden = false;
+  document.querySelector(".ctl").hidden = false;
   show();
   if (innerWidth <= 900) $("stage").scrollIntoView({ behavior: still ? "auto" : "smooth" });
 }
 $("prev").onclick = () => { step = (step + gesture.steps.length - 1) % gesture.steps.length; playing = false; show(); };
 $("next").onclick = () => { step = (step + 1) % gesture.steps.length; playing = false; show(); };
-$("pause").onclick = () => { playing = !playing; show(); };
-// ---- the screen, large
-function enlarge() {
-  playing = false;
-  $("big").showModal();
-  show();
-}
-$("big").addEventListener("click", (e) => { if (!e.target.closest("button")) $("big").close(); });   // the shot, the text, outside: close
-$("big").addEventListener("close", () => ($("screen").hasAttribute("tabindex") ? $("screen") : $("pause")).focus());
-$("bigprev").onclick = () => $("prev").click();
-$("bignext").onclick = () => $("next").click();
-$("bigclose").onclick = () => $("big").close();
-
+$("pause").onclick = () => { if (!playing && step === gesture.steps.length - 1) step = 0; playing = !playing; show(); };
 document.addEventListener("keydown", (e) => {
   if (!gesture || e.altKey || e.metaKey || e.ctrlKey) return;
   if (e.key === "ArrowLeft") $("prev").click();
@@ -148,7 +127,9 @@ document.addEventListener("keydown", (e) => {
 // ---- cards, under their section's heading
 const readme = (p) => `https://github.com/hasis/field-packs-releases/blob/${p.doc || `main/packs/${encodeURIComponent(p.id)}/README.md`}`;
 const pic = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.remove()">`;
-fetch("packs.json").then((r) => r.json()).then(({ packs }) => {
+Promise.all([fetch("packs.json").then((r) => r.json()), fetch("catalog.json").then((r) => r.json()).catch(() => [])]).then(([{ packs }, cat]) => {
+  const released = Object.fromEntries(cat.map((c) => [c.id, c.version]));
+  for (const p of [...packs, ...packs.flatMap((p) => p.looks || [])]) if (released[p.id] != null && !p.beta) p.version = released[p.id];
   const host = $("packs");
   let section = null;
   for (const p of packs) {
