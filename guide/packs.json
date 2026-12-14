@@ -836,7 +836,8 @@
               "press": [
                 "k4"
               ],
-              "why": "The face says 4TH: LANES."
+              "why": "The face says 4TH: LANES.",
+              "shot": "img/themes-tape-screen-and-perform-face-1.png"
             }
           ]
         },
@@ -849,7 +850,8 @@
               "turn": [
                 "k4+"
               ],
-              "why": "The 4th knob sets TE's record level. While you turn and for 1.5 s after, its number 0 to 100 stands where the meter's label is."
+              "why": "The 4th knob sets TE's record level. While you turn and for 1.5 s after, its number 0 to 100 stands where the meter's label is.",
+              "shot": "img/themes-record-level-0.png"
             }
           ]
         },
@@ -862,7 +864,8 @@
               "hold": [
                 "tape"
               ],
-              "why": "The look keeps its header and draws the selected track's levels and fades under it. The knobs stay tape automation's."
+              "why": "The look keeps its header and draws the selected track's levels and fades under it. The knobs stay tape automation's.",
+              "shot": "img/themes-tape-automation-s-level-page-0.png"
             }
           ]
         }
