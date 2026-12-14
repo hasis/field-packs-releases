@@ -696,7 +696,8 @@
               "shot": "img/punch-held.png"
             },
             {
-              "say": "Let go: it goes back to dry over its release time."
+              "say": "Let go: it goes back to dry over its release time.",
+              "shot": "img/punch-hold-an-effect-1.png"
             }
           ]
         },
@@ -712,7 +713,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/punch-shape-the-held-effect-0.png"
             }
           ]
         },
@@ -726,7 +728,8 @@
               "hold": [
                 "f3",
                 "f4"
-              ]
+              ],
+              "shot": "img/punch-stack-effects-0.png"
             }
           ]
         },
@@ -743,7 +746,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/punch-set-the-release-0.png"
             }
           ]
         },
@@ -769,7 +773,8 @@
           "steps": [
             {
               "say": "Go to settings > PACKS > vu and set punch keys on.",
-              "why": "Off at first."
+              "why": "Off at first.",
+              "shot": "img/punch-punch-on-vu-s-looks-0.png"
             }
           ]
         }
