@@ -26,21 +26,31 @@ function key(svg, name, col, row, glyph, w = 1, h = 1, fill) {
 function drawDevice() {
   const W = 17 * U + 2 * PAD, H = 6 * U + 2 * PAD;
   const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "OP-1 Field" });
-  el("rect", { class: "body", x: 1, y: 1, width: W - 2, height: H - 2, rx: 18 }, svg);
+  // the screen at this step, large, right above the unit's screen and joined to it: one place to look
+  const LW = 480, LH = 216, LX = PAD, GAP = 26, TOP = LH + GAP;
+  const lens = el("g", { id: "lens", display: "none" }, svg);
+  el("path", { class: "link", d: `M${LX} ${LH} L${PAD + 4 * U + 3} ${TOP + PAD + 3} M${LX + LW} ${LH} L${PAD + 8 * U - 3} ${TOP + PAD + 3}` }, lens);
+  el("rect", { class: "screen", x: LX, y: 0, width: LW, height: LH, rx: 8 }, lens);
+  parts.shot = el("image", { x: LX, y: 0, width: LW, height: LH, preserveAspectRatio: "xMidYMid meet" }, lens);
+  parts.noshot = el("text", { class: "noshot", x: LX + LW / 2, y: LH / 2 }, lens);
+  parts.noshot.textContent = "No picture of the screen for this step";
+  svg.lensOn = (on) => { lens.setAttribute("display", on ? "inline" : "none"); unit.setAttribute("transform", on ? `translate(0 ${TOP})` : ""); svg.setAttribute("viewBox", `0 0 ${W} ${on ? H + TOP : H}`); };
+  const unit = el("g", {}, svg);
+  el("rect", { class: "body", x: 1, y: 1, width: W - 2, height: H - 2, rx: 18 }, unit);
   // speaker
   for (let i = 0; i < 7; i++) for (let j = 0; j < 7; j++)
-    el("circle", { class: "grill", cx: PAD + 14 + i * 9, cy: PAD + 13 + j * 9, r: 2 }, svg);
+    el("circle", { class: "grill", cx: PAD + 14 + i * 9, cy: PAD + 13 + j * 9, r: 2 }, unit);
   // volume knob (not a key) and the flat square under it
-  el("circle", { class: "key", cx: PAD + 2.5 * U, cy: PAD + 0.5 * U, r: 12 }, svg);
-  el("rect", { class: "key", x: PAD + 3 * U + 7, y: PAD + 7, width: U - 14, height: U - 14, rx: 4 }, svg);
-  key(svg, "help", 2, 1, "?");
-  key(svg, "metro", 3, 1, "△");
+  el("circle", { class: "key", cx: PAD + 2.5 * U, cy: PAD + 0.5 * U, r: 12 }, unit);
+  el("rect", { class: "key", x: PAD + 3 * U + 7, y: PAD + 7, width: U - 14, height: U - 14, rx: 4 }, unit);
+  key(unit, "help", 2, 1, "?");
+  key(unit, "metro", 3, 1, "△");
   // screen
-  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, svg);
+  el("rect", { class: "screen", x: PAD + 4 * U + 3, y: PAD + 3, width: 4 * U - 6, height: 2 * U - 6, rx: 4 }, unit);
   // the four knobs: blue, green, white, orange
   for (let k = 1; k <= 4; k++) {
     const cx = PAD + (8 + 2 * (k - 1) + 1) * U, cy = PAD + U;
-    const g = el("g", { class: "knob" }, svg);
+    const g = el("g", { class: "knob" }, unit);
     el("rect", { class: "key", x: cx - U + 3, y: cy - U + 3, width: 2 * U - 6, height: 2 * U - 6, rx: 9 }, g);
     el("circle", { class: "ring", cx, cy, r: 24 }, g);
     el("circle", { class: "cap", cx, cy, r: 11, fill: `var(--cap${k})` }, g);
@@ -55,27 +65,28 @@ function drawDevice() {
     }
     parts["k" + k] = g;
   }
-  key(svg, "mic", 16, 0, "•", 1, 1, "#e5452e");
-  key(svg, "com", 16, 1, "COM");
+  key(unit, "mic", 16, 0, "•", 1, 1, "#e5452e");
+  key(unit, "com", 16, 1, "COM");
   // row 3: modes, T1-T4, the eight sound keys, the sequencer
-  ["synth", "drum", "tape", "mixer"].forEach((n, i) => key(svg, n, i, 2, ["∿", "◎", "∞", "≡"][i]));
-  for (let i = 1; i <= 4; i++) key(svg, "t" + i, 3 + i, 2, String(i));
-  for (let i = 1; i <= 8; i++) key(svg, "s" + i, 7 + i, 2, String(i));
-  key(svg, "seq", 16, 2, "⋮");
-  ["lift", "drop", "cut"].forEach((n, i) => key(svg, n, i, 3, ["↑", "↓", "✂"][i]));
-  ["rec", "play", "stop"].forEach((n, i) => key(svg, n, i, 4, ["●", "▶", "■"][i], 1, 1, i ? null : "#e5452e"));
-  ["left", "right", "shift"].forEach((n, i) => key(svg, n, i, 5, ["←", "→", "shift"][i]));
+  ["synth", "drum", "tape", "mixer"].forEach((n, i) => key(unit, n, i, 2, ["∿", "◎", "∞", "≡"][i]));
+  for (let i = 1; i <= 4; i++) key(unit, "t" + i, 3 + i, 2, String(i));
+  for (let i = 1; i <= 8; i++) key(unit, "s" + i, 7 + i, 2, String(i));
+  key(unit, "seq", 16, 2, "⋮");
+  ["lift", "drop", "cut"].forEach((n, i) => key(unit, n, i, 3, ["↑", "↓", "✂"][i]));
+  ["rec", "play", "stop"].forEach((n, i) => key(unit, n, i, 4, ["●", "▶", "■"][i], 1, 1, i ? null : "#e5452e"));
+  ["left", "right", "shift"].forEach((n, i) => key(unit, n, i, 5, ["←", "→", "shift"][i]));
   // the keyboard, F3..E5: 14 white keys over two rows, the black keys on the row above, between them
   const whites = ["f", "g", "a", "b", "c", "d", "e"];
   for (let i = 0; i < 14; i++) {
     const n = whites[i % 7], oct = 3 + Math.floor((i + 3) / 7);
-    key(svg, n + oct, 3 + i, 4, "", 1, 2);
+    key(unit, n + oct, 3 + i, 4, "", 1, 2);
     if (!"be".includes(n) && i < 13) {
-      const c = el("circle", { class: "key", cx: PAD + (4 + i) * U, cy: PAD + 3.5 * U, r: 12 }, svg);
+      const c = el("circle", { class: "key", cx: PAD + (4 + i) * U, cy: PAD + 3.5 * U, r: 12 }, unit);
       parts[n + "#" + oct] = c;
     }
   }
   document.getElementById("device").appendChild(svg);
+  parts.svg = svg;
 }
 
 // ---- text: knob ordinals take their knob's colour
@@ -92,9 +103,9 @@ function show() {
   for (const n of s.hold || []) parts[n]?.classList.add("held");
   for (const n of s.press || []) parts[n]?.classList.add("press");
   for (const t of s.turn || []) parts[t.slice(0, 2)]?.classList.add(t.endsWith("-") ? "turn-down" : "turn-up");
-  $("shot").hidden = !s.shot;
-  if (s.shot) { $("shot").src = s.shot; $("shot").alt = `The screen: ${s.say}`; }
-  $("noshot").hidden = !!s.shot;
+  parts.svg.lensOn(true);
+  parts.shot.setAttribute("href", s.shot || "");
+  parts.noshot.setAttribute("display", s.shot ? "none" : "inline");
   $("count").textContent = `Step ${step + 1} of ${gesture.steps.length}`;
   $("say").innerHTML = ink(s.say);
   $("why").innerHTML = s.why ? ink(s.why) : "";
