@@ -39,7 +39,8 @@
               "say": "Pick the MIDI track",
               "press": [
                 "t3"
-              ]
+              ],
+              "shot": "img/miditracks-record-notes-0.png"
             },
             {
               "say": "Hold REC, play keys",
@@ -50,7 +51,8 @@
                 "c4",
                 "e4",
                 "g4"
-              ]
+              ],
+              "shot": "img/miditracks-record-notes-1.png"
             }
           ]
         },
@@ -132,7 +134,8 @@
               ],
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/miditracks-insert-the-last-pick-again-0.png"
             }
           ]
         },
@@ -159,7 +162,8 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/miditracks-transpose-the-loop-1.png"
             }
           ]
         },
@@ -174,7 +178,8 @@
               ],
               "press": [
                 "k3"
-              ]
+              ],
+              "shot": "img/miditracks-clear-the-midi-track-0.png"
             },
             {
               "say": "Again within 1.5 s",
@@ -183,7 +188,8 @@
               ],
               "press": [
                 "k3"
-              ]
+              ],
+              "shot": "img/miditracks-clear-the-midi-track-1.png"
             }
           ]
         },
@@ -199,7 +205,8 @@
               "press": [
                 "k4"
               ],
-              "why": "EDIT puts the MIDI track's bar into TE's PATTERN grid, so you change its notes there; with seqx, note lengths too."
+              "why": "EDIT puts the MIDI track's bar into TE's PATTERN grid, so you change its notes there; with seqx, note lengths too.",
+              "shot": "img/miditracks-edit-in-the-pattern-grid-0.png"
             },
             {
               "say": "shift + 4th turn: next bar",
@@ -208,7 +215,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/miditracks-edit-in-the-pattern-grid-1.png"
             },
             {
               "say": "shift + 4th click again: write it back",
@@ -218,7 +226,8 @@
               "press": [
                 "k4"
               ],
-              "why": "Writes the edited bar back onto the tape's MIDI track."
+              "why": "Writes the edited bar back onto the tape's MIDI track.",
+              "shot": "img/miditracks-edit-in-the-pattern-grid-2.png"
             }
           ]
         }
