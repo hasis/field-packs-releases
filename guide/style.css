@@ -1,5 +1,7 @@
 /* Field Sans: CHERD's font, Petaluma Script (c) 2018 Steinberg Media Technologies GmbH, SIL OFL 1.1 (font/OFL.txt) */
 @font-face { font-family: "Field Sans"; src: url("font/PetalumaScript.otf") format("opentype"); font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("font/Atkinson-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; src: url("font/Atkinson-Bold.ttf") format("truetype"); font-display: swap; }
 :root {
   color-scheme: light;
   --bg: #f3f2ee; --card: #fff; --line: #d9d8d3; --text: #1c1c1c; --dim: #62615d; --note: #fdf1ec;
@@ -17,7 +19,7 @@
   --k1: #86aaf0; --k2: #62d091; --k3: #c9c9c5; --k4: #ff9a52;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 "Field Sans", system-ui, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 "Atkinson Hyperlegible", system-ui, sans-serif; }
 h1, h2, h3, h4, #say { font-family: "Field Sans", system-ui, sans-serif; font-weight: normal; }
 header { padding: 28px 32px 4px; }
 h1 { margin: 0; font-size: 44px; line-height: 1.1; }
@@ -32,7 +34,7 @@ details.pack > summary::-webkit-details-marker { display: none; }
 summary h3 { margin: 0; font-size: 26px; }
 h2.section { margin: 18px 4px 0; font-size: 30px; }
 h2.section:first-child { margin-top: 0; }
-.beta { font: 700 12px/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; background: var(--beta); color: #fff; border-radius: 4px; padding: 3px 7px; vertical-align: middle; }
+.beta { font: 700 12px/1 "Atkinson Hyperlegible", system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; background: var(--beta); color: #fff; border-radius: 4px; padding: 3px 7px; vertical-align: middle; }
 .betanote { margin: 0 18px 10px; padding: 6px 10px; border-left: 3px solid var(--beta); background: var(--note); font-size: 14px; }
 #who { margin: 0 0 2px; font-size: 14px; font-weight: 600; }
 .shot img, .looks img { width: 100%; height: auto; display: block; background: #000; border-radius: 6px; image-rendering: pixelated; }
@@ -54,7 +56,7 @@ button:hover { border-color: var(--text); }
 button[aria-pressed="true"] { background: var(--press); border-color: var(--press); color: var(--press-text); }
 :focus-visible { outline: 2px solid var(--k1); outline-offset: 2px; }
 .readme { color: var(--dim); font-size: 13px; margin: 0 18px 12px; display: inline-block; }
-b { font-weight: normal; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+b { font-weight: 700; }
 
 @media (min-width: 901px) { #stage { position: sticky; top: 16px; } }
 #device svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 2px 6px rgba(0,0,0,.08)); }
