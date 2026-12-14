@@ -463,7 +463,7 @@
               "why": "The height zoom shows fewer tracks, each taller: 8, 4, 2 or 1."
             },
             {
-              "say": "TE's track keys scroll it",
+              "say": "Zoomed in, the lanes shown follow the selected track: pick track 5 (T1-T4 with TAPE held for 5-8) and 4 lanes shows 5-8",
               "press": [
                 "t1",
                 "t2",
