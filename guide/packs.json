@@ -2132,7 +2132,8 @@
               "say": "Press synth.",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/clarinet-pick-the-clarinet-1.png"
             },
             {
               "say": "Hold shift and press T1: TE's engine list opens.",
@@ -2141,7 +2142,8 @@
               ],
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/clarinet-pick-the-clarinet-2.png"
             },
             {
               "say": "Pick clarinet, then the sound swing from TE's sound list: the middle of every knob, a good start.",
@@ -2158,14 +2160,16 @@
               "why": "Low is soft and woody, high loud, bright and buzzing.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/clarinet-breath-and-brightness-1.png"
             },
             {
               "say": "Turn the 2nd knob: BRIGHT.",
               "why": "Dark to bright: up, the tube loses less of its highs; down, the low notes go round and dark.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/clarinet-breath-and-brightness-2.png"
             }
           ]
         },
@@ -2178,14 +2182,16 @@
               "why": "It never starts at the attack: notes under about a third of a second stay straight, then it grows over the next second.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/clarinet-vibrato-and-reed-1.png"
             },
             {
               "say": "Turn the 4th knob: REED.",
               "why": "The embouchure: down a loose reed, softer and rounder; up a firm reed, edgier.",
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/clarinet-vibrato-and-reed-2.png"
             }
           ]
         },
@@ -2208,16 +2214,18 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-2.png"
             },
             {
-              "say": "Hold shift and turn the 2nd knob: RATE, about 4.6 to 6.4 vibrato cycles a second.",
+              "say": "Hold shift and turn the 2nd knob: VIB RATE, about 4.6 to 6.4 vibrato cycles a second.",
               "hold": [
                 "shift"
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-3.png"
             }
           ]
         },
@@ -2233,16 +2241,18 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/clarinet-scoop-and-slurs-shift-1.png"
             },
             {
-              "say": "Hold shift and turn the 4th knob: LEGATO (SLURS on the face), OFF or ON (upper half).",
+              "say": "Hold shift and turn the 4th knob: SLURS, OFF or ON (upper half).",
               "hold": [
                 "shift"
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/clarinet-scoop-and-slurs-shift-2.png"
             }
           ]
         },
@@ -2280,7 +2290,8 @@
           "steps": [
             {
               "say": "Pick one from TE's sound list for the engine.",
-              "why": "Change any knob and save as usual; a sound saved on the engine keeps it."
+              "why": "Change any knob and save as usual; a sound saved on the engine keeps it.",
+              "shot": "img/clarinet-five-sounds-1.png"
             }
           ]
         }
@@ -2302,7 +2313,8 @@
               "say": "Press synth.",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/boarder-pick-boarder-1.png"
             },
             {
               "say": "Hold shift and press T1: TE's engine list opens.",
@@ -2311,7 +2323,8 @@
               ],
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/boarder-pick-boarder-2.png"
             },
             {
               "say": "Pick boarder, then the sound jazz from TE's sound list, and play a chord.",
@@ -2328,19 +2341,22 @@
               "why": "Each key sounds nine pure tonewheels, one per drawbar, at nine footages. Each knob walks a fixed path, every step an exact registration.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/boarder-drawbars-1.png"
             },
             {
               "say": "Turn the 2nd knob: MID, the 8', then 2 2/3', then 4'.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/boarder-drawbars-2.png"
             },
             {
               "say": "Turn the 3rd knob: HIGH, the 1 3/5', 1 1/3', 1', then 2'. Up for a brighter, whistling top.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/boarder-drawbars-3.png"
             }
           ]
         },
@@ -2381,7 +2397,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/boarder-click-scanner-and-drive-shift-2.png"
             },
             {
               "say": "Hold shift and turn the 3rd knob: DRIVE, clean at 0, a growl in the middle, overdriven at the top.",
@@ -2390,7 +2407,8 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/boarder-click-scanner-and-drive-shift-3.png"
             }
           ]
         },
@@ -2405,7 +2423,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/boarder-leakage-1.png"
             }
           ]
         },
@@ -2421,7 +2440,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/boarder-combo-organ-modes-1.png"
             },
             {
               "say": "Let shift go and turn the 4th knob: TONE, soft round flute at the left to full reed at the right.",
@@ -2438,7 +2458,8 @@
           "steps": [
             {
               "say": "Pick one from TE's sound list for the engine.",
-              "why": "Made to play into a rotary effect: put the ROTARY wagon after it for the spinning-speaker sound."
+              "why": "Made to play into a rotary effect: put the ROTARY wagon after it for the spinning-speaker sound.",
+              "shot": "img/boarder-twenty-sounds-1.png"
             }
           ]
         }
