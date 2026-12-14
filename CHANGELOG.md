@@ -1,5 +1,29 @@
 # Changelog
 
+## tape views 6, 2026-12-14
+
+`tape-views-6.zip`: **lanes 116** and **themes 34**; markers 113, perform 11, punch 8, theme_89mph 14, theme_console 11
+and miditracks 57 are tape views 5.2's files. Built with open-field's stock tools (base 65).
+
+- **Tall lanes cheaper to draw** (lanes 116, [#53](https://github.com/hasis/field-packs/issues/53)): a column is drawn
+  only where it changes, the header's input meter is redrawn only when it moves, the SNAP word is found once. Emulator,
+  tall lanes, 8 tracks, a full tape: 2.15 M cycles a frame to 1.84 M. The picture is the same.
+- **No blank waveforms after an undo** (lanes 115, [#63](https://github.com/hasis/field-packs/issues/63)): on TE's own
+  tape view the waveforms no longer vanish for a moment after TE's UNDO popup.
+- **89MPH: the stopped screen held** (themes 34, #53): with the tape stopped and no key or knob touched for 2 s, themes
+  asks the base to leave TE's tape screen as it stands. On my unit (base 76h with the hold) 89MPH stopped went from
+  1.38 M cycles a frame to ~0.17 M. **This needs a base with `op1f_screen_hold`, which is not in Faust's base yet** (it
+  will be offered upstream). On today's bases themes 34 draws as themes 32 did.
+- **Fewer columns redrawn while the tape scrolls** (themes 34): the play-head is a layer over the kept picture, so a
+  scrolled frame draws fewer columns again. Emulator, full tape playing: themes' draw 1.43 M to 1.24 M a frame. The
+  frames are the same as themes 32's.
+
+Seen on my unit: all tape tests pass with lanes 116 and themes 34, the undo leaves no blank waveform. themes 34 is the
+unit's file byte for byte; lanes 116 is the same code as the unit's (built with my base's tools, which add one ask the
+stock base does not know).
+
+Upgrade: copy `lanes.pack` and `themes.pack` over the old ones.
+
 ## tape views 5.2, 2026-12-13
 
 `tape-views-5.2.zip`: **miditracks 57**; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph 14 and

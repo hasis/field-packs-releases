@@ -1,8 +1,8 @@
 # themes
 
-Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 5**.
+Draws the tape screen, the PERFORM face and TE's mixer levels page in a look. Part of **tape views 6**.
 
-Version 32, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
+Version 34, OS 1.7.3 (the +0 and +1 releases both work), open-field. **Needs a look pack**: [theme_89mph](../theme_89mph/README.md) and / or
 [theme_console](../theme_console/README.md). themes alone has no look of its own: with no look on, every screen is TE's. Without lanes a look has no waveform and
 no height zoom; without markers no flags, sections or cue; without perform no PERFORM face.
 
@@ -39,5 +39,9 @@ The word at the right edge says what the 4th knob's click does: `4TH: PERFORM` o
 ## Known limits
 
 - A look costs more processor time than TE's screen; 89MPH the most. If the unit feels slow, try CONSOLE or off.
+- **The stopped screen held** (themes 34): with the tape stopped and no key or knob touched for 2 s, themes asks the base
+  to leave TE's tape screen as it stands (89MPH stopped: 1.38 M cycles a frame to ~0.17 M on my unit). This needs a
+  base with `op1f_screen_hold`, which is not in Faust's base yet (it will be offered upstream); on today's bases themes
+  34 draws as themes 32 did.
 - The 89MPH mixer shows tracks 5-8 (hold the mixer key) only with an 8 tracks that hands over their levels (our 8
   tracks 13, not public yet); otherwise tracks 1-4.

@@ -151,7 +151,7 @@ bank, copy the unit's old `.sqb` files to your computer first:** the new files r
 old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
 programming (no TE patterns); every slot is named by its style, never after a song or an artist.
 
-## tape views 5.2: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 6: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -171,11 +171,11 @@ Packs for the **tape screen**. Take the ones for what you want:
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 114 |
+| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 116 |
 | [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 113 |
 | [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 11 |
 | [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 8 |
-| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 32 |
+| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 34 |
 | [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 14 |
 | [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 11 |
 | [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 57 |
