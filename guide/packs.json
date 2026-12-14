@@ -3022,13 +3022,15 @@
               "why": "It starts bypassed at power-on; settings last for the session.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/tune-set-how-hard-it-corrects-0.png"
             },
             {
               "say": "Turn the 2nd knob: RETUNE, smooth or hard.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/tune-set-how-hard-it-corrects-1.png"
             }
           ]
         },
