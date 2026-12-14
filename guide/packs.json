@@ -964,11 +964,13 @@
               "press": [
                 "com",
                 "t1"
-              ]
+              ],
+              "shot": "img/recstart-change-recstart-s-settings-0.png"
             },
             {
               "say": "Go to PACKS > RECSTART.",
-              "why": "auto start: on / off (off: sound no longer starts a take, a key still starts an armed one). threshold: TE, or -60 to -24 dBFS of its own."
+              "why": "auto start: on / off (off: sound no longer starts a take, a key still starts an armed one). threshold: TE, or -60 to -24 dBFS of its own.",
+              "shot": "img/recstart-change-recstart-s-settings-1.png"
             }
           ]
         }
