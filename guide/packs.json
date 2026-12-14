@@ -3205,7 +3205,8 @@
               "press": [
                 "mixer"
               ],
-              "why": "The press that brings the mixer up from another screen is never counted as a tap."
+              "why": "The press that brings the mixer up from another screen is never counted as a tap.",
+              "shot": "img/vu-pick-a-look-0.png"
             },
             {
               "say": "Press HELP to open the picker.",
@@ -3219,7 +3220,8 @@
               "say": "Turn the 1st knob to move the box.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/vu-pick-a-look-2.png"
             },
             {
               "say": "Click the 1st knob to pick that look.",
@@ -3239,7 +3241,8 @@
               "press": [
                 "mixer"
               ],
-              "why": "OFF is TE's own mixer. The look's name shows small at the top left for 1 s. Nothing picked yet: the first look installed. On / OFF and the pick come back at the next start."
+              "why": "OFF is TE's own mixer. The look's name shows small at the top left for 1 s. Nothing picked yet: the first look installed. On / OFF and the pick come back at the next start.",
+              "shot": "img/vu-turn-the-look-on-and-off-0.png"
             }
           ]
         },
@@ -3264,26 +3267,30 @@
               "say": "Turn the 1st knob for LOW.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/vu-master-eq-on-a-look-0.png"
             },
             {
               "say": "Turn the 2nd knob for MID.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/vu-master-eq-on-a-look-1.png"
             },
             {
               "say": "Turn the 3rd knob for HIGH.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/vu-master-eq-on-a-look-2.png"
             },
             {
               "say": "Turn the 4th knob for ALL.",
               "turn": [
                 "k4-"
               ],
-              "why": "ALL moves the three bands together. A line at the bottom shows the values for 1.5 s; TE's EQ page (T2) shows the same. Set EQ knobs off in settings to keep TE's volumes."
+              "why": "ALL moves the three bands together. A line at the bottom shows the values for 1.5 s; TE's EQ page (T2) shows the same. Set EQ knobs off in settings to keep TE's volumes.",
+              "shot": "img/vu-master-eq-on-a-look-3.png"
             }
           ]
         },
@@ -3338,7 +3345,8 @@
               "press": [
                 "f3"
               ],
-              "why": "Once cues, twice quickly jumps, held 0.5 s loops. The marker's name flashes at the top left (NO MARKER for a key without one)."
+              "why": "Once cues, twice quickly jumps, held 0.5 s loops. The marker's name flashes at the top left (NO MARKER for a key without one).",
+              "shot": "img/vu-cue-a-marker-on-a-look-0.png"
             }
           ]
         },
