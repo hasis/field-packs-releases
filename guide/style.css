@@ -90,3 +90,9 @@ b { font-weight: 700; }
 header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
 header p { flex: 1; }
 #theme { font-size: 13px; padding: 3px 12px; }
+
+/* knob words: a white chip in both modes, the word in its knob's colour (AA on white); the white 3rd knob's
+   chip has a grey outline and grey text, white on white would not read */
+.kw { background: #fff; padding: 0 .3em; border-radius: 4px; box-shadow: 0 0 0 1px rgba(0,0,0,.1); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.kw.k1 { color: #3563b3; } .kw.k2 { color: #23774a; } .kw.k4 { color: #b84f08; }
+.kw.k3 { color: #6e6e6a; box-shadow: 0 0 0 1px #9a9a96; }

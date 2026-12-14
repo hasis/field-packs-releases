@@ -81,7 +81,7 @@ function drawDevice() {
 
 // ---- text: knob ordinals take their knob's colour
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const ink = (s) => esc(s).replace(/\b(1st|2nd|3rd|4th)\b/g, (m) => `<b style="color:var(--k${"1234"["1st2nd3rd4th".indexOf(m) / 3]})">${m}</b>`);
+const ink = (s) => esc(s).replace(/\b(1st|2nd|3rd|4th)\b/g, (m) => `<b class="kw k${"1234"["1st2nd3rd4th".indexOf(m) / 3]}">${m}</b>`);
 
 // ---- the player
 let gesture = null, step = 0, playing = false, timer = 0, button = null;
