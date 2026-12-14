@@ -1225,13 +1225,15 @@
           "does": "Moves TE's cursor to the step whose notes you want to change; seqx works on the step under the cursor.",
           "steps": [
             {
-              "say": "Open TE's PATTERN sequencer, on the synth or the drum."
+              "say": "Open TE's PATTERN sequencer, on the synth or the drum.",
+              "shot": "img/seqx-pick-a-step-0.png"
             },
             {
               "say": "Turn the 1st knob to put the cursor on a step.",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/seqx-pick-a-step-1.png"
             }
           ]
         },
@@ -1264,7 +1266,8 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/seqx-ratchet-0.png"
             }
           ]
         },
@@ -1279,7 +1282,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/seqx-note-length-0.png"
             }
           ]
         },
@@ -1297,7 +1301,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/seqx-change-a-chord-at-once-0.png"
             }
           ]
         },
@@ -1309,7 +1314,8 @@
               "say": "Hold the note's key (here C) and turn the 2nd, 3rd and 4th knobs back to 100 %, X1, 1.",
               "hold": [
                 "c4"
-              ]
+              ],
+              "shot": "img/seqx-take-extras-off-or-erase-the-note-0.png"
             },
             {
               "say": "Or hold shift and press the key (here C): TE's erase takes the note and its extras.",
@@ -1318,7 +1324,8 @@
               ],
               "press": [
                 "c4"
-              ]
+              ],
+              "shot": "img/seqx-take-extras-off-or-erase-the-note-1.png"
             }
           ]
         },
@@ -1333,10 +1340,12 @@
               ],
               "press": [
                 "com"
-              ]
+              ],
+              "shot": "img/seqx-cherd-chords-0.png"
             },
             {
-              "say": "Pick PACKS > seqx > CHERD CHORDS: on (on at first in seqx 6 when CHERD is there)."
+              "say": "Pick PACKS > seqx > CHERD CHORDS: on (on at first in seqx 6 when CHERD is there).",
+              "shot": "img/seqx-cherd-chords-1.png"
             },
             {
               "say": "On the synth PATTERN, enter a note with a key (here C): its chord's other notes are written into the step.",
