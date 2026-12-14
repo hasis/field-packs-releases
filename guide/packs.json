@@ -58,7 +58,7 @@
         },
         {
           "title": "ROUTING page",
-          "does": "The ROUTING page of the selected MIDI track: channel, output, to track, transpose.",
+          "does": "The ROUTING page of the selected MIDI track: channel, output, to track, section (a transpose).",
           "steps": [
             {
               "say": "Hold the 4th knob, click the 3rd",
@@ -72,7 +72,7 @@
               "why": "The page shows where the track goes (e.g. T6 > SYNTH > T7), with a knob for each setting."
             },
             {
-              "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th TRANSPOSE",
+              "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th SECTION",
               "turn": [
                 "k1+",
                 "k2+",
@@ -80,7 +80,7 @@
                 "k4+"
               ],
               "shot": "img/mt-routing-set.png",
-              "why": "CHANNEL: the MIDI channel. OUTPUT: where the notes play: MIDI out, the synth, the drum, BOTH, or PUNCH (the notes hold punch's effects). TO TRACK: the audio track GO selects, kept with the tape. TRANSPOSE: as the 3rd knob's hold."
+              "why": "CHANNEL: the MIDI channel. OUTPUT: where the notes play: MIDI out, the synth, the drum, BOTH, or PUNCH (the notes hold punch's effects). TO TRACK: the audio track GO selects, kept with the tape. SECTION: transposes the loop, as the 3rd knob's hold does (shift: semitones)."
             },
             {
               "say": "With a TO TRACK set, the 3rd click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there",
