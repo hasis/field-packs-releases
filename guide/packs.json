@@ -2874,12 +2874,13 @@
               ],
               "press": [
                 "t3"
-              ]
+              ],
+              "shot": "img/wagons-put-a-wagons-effect-on-a-sound-1.png"
             },
             {
               "say": "Pick one of the seven as you pick a TE effect (here JUNEAUX).",
               "why": "Each one rides a TE effect (JUNEAUX rides cwo): on a unit without the pack the sound plays that effect, dry.",
-              "shot": "img/wagons-juneaux.png"
+              "shot": "img/wagons-put-a-wagons-effect-on-a-sound-2.png"
             }
           ]
         },
@@ -2893,10 +2894,10 @@
               "turn": [
                 "k2+"
               ],
-              "shot": "img/wagons-juneaux.png"
+              "shot": "img/wagons-turn-an-effect-s-four-knobs-1.png"
             },
             {
-              "say": "Press T3 to leave the page.",
+              "say": "Press the synth key to leave the page: on the page T3 switches the effect off and on (FX OFF).",
               "press": [
                 "t3"
               ]
@@ -2913,14 +2914,15 @@
               "turn": [
                 "k2+"
               ],
-              "shot": "img/wagons-gate.png"
+              "shot": "img/wagons-gate-in-time-with-the-bar-1.png"
             },
             {
               "say": "Turn the 1st knob for DEPTH, how far it shuts; the 3rd for LENGTH of each opening.",
               "turn": [
                 "k1+",
                 "k3+"
-              ]
+              ],
+              "shot": "img/wagons-gate-in-time-with-the-bar-2.png"
             }
           ]
         },
@@ -2934,19 +2936,21 @@
               "turn": [
                 "k1+"
               ],
-              "shot": "img/wagons-freeze.png"
+              "shot": "img/wagons-freeze-a-moment-as-a-pad-1.png"
             },
             {
               "say": "Turn HOLD back down to 0 (off) to let go.",
               "turn": [
                 "k1-"
-              ]
+              ],
+              "shot": "img/wagons-freeze-a-moment-as-a-pad-2.png"
             },
             {
               "say": "Turn the 2nd knob for PITCH, -12 to +12 semitones, a semitone a detent.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/wagons-freeze-a-moment-as-a-pad-3.png"
             }
           ]
         },
@@ -2960,7 +2964,7 @@
               "turn": [
                 "k1+"
               ],
-              "shot": "img/wagons-rotary.png"
+              "shot": "img/wagons-rotary-slow-to-fast-1.png"
             }
           ]
         },
@@ -2969,23 +2973,25 @@
           "does": "BEIGNET on the master makes the whole tape mix sound finished: glue, tone, width and loudness, with a -1 dBFS limiter always on.",
           "steps": [
             {
-              "say": "Press mixer, then T3: the master's effect slot.",
+              "say": "Press mixer, then T3: the master's effect page.",
               "press": [
                 "mixer",
                 "t3"
-              ]
+              ],
+              "shot": "img/wagons-beignet.png"
             },
             {
-              "say": "Pick BEIGNET in the list.",
+              "say": "Hold shift and press T3: the master's effect list; pick BEIGNET (first row), then T3 opens it.",
               "why": "It is sorted by name, before cwo.",
-              "shot": "img/wagons-beignet.png"
+              "shot": "img/wagons-finish-the-mix-with-beignet-2.png"
             },
             {
               "say": "Turn the four knobs: GLUE, TONE, WIDTH, LOUD.",
               "turn": [
                 "k1+",
                 "k4+"
-              ]
+              ],
+              "shot": "img/wagons-finish-the-mix-with-beignet-3.png"
             }
           ]
         },
@@ -2998,7 +3004,7 @@
               "press": [
                 "help"
               ],
-              "shot": "img/wagons-beignet-presets.png"
+              "shot": "img/wagons-load-or-save-a-beignet-preset-1.png"
             },
             {
               "say": "Turn the 1st knob to move the cursor, click it to load the slot.",
@@ -3007,7 +3013,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/wagons-load-or-save-a-beignet-preset-2.png"
             },
             {
               "say": "Hold shift and click the 1st knob to save the four knobs into the slot.",
@@ -3017,13 +3024,15 @@
               ],
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/wagons-load-or-save-a-beignet-preset-3.png"
             },
             {
               "say": "Press HELP or T3 to go back to the face.",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/wagons-load-or-save-a-beignet-preset-4.png"
             }
           ]
         },
@@ -3036,7 +3045,8 @@
               "why": "FX OFF or FX ON shows for a moment, and OFF stays beside the title while it is off.",
               "press": [
                 "t3"
-              ]
+              ],
+              "shot": "img/wagons-switch-beignet-off-and-on-1.png"
             }
           ]
         }
