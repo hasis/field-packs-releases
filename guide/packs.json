@@ -883,7 +883,8 @@
           "does": "recstart listens for the input going over TE's THRESHOLD (or its own level).",
           "steps": [
             {
-              "say": "Stop the tape, pick an audio track, and have a source on the input (line in, USB or the mic)."
+              "say": "Stop the tape, pick an audio track, and have a source on the input (line in, USB or the mic).",
+              "shot": "img/recstart-set-the-level-that-starts-a-take-0.png"
             },
             {
               "say": "On TE's input screen, turn THRESHOLD.",
