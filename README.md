@@ -3,6 +3,8 @@
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
 hasis. This repository holds the released pack files only (no sources). Seven releases:
 
+**[The interactive guide](https://hasis.github.io/field-packs-releases/)**: every pack's gestures, step by step on a drawing of the Field, with the unit's own screen at each step.
+
 ## fx 1.6: effect packs
 
 | Pack | What it does | Version |
