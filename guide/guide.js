@@ -44,7 +44,7 @@ function drawDevice() {
     const g = el("g", { class: "knob" }, svg);
     el("rect", { class: "key", x: cx - U + 3, y: cy - U + 3, width: 2 * U - 6, height: 2 * U - 6, rx: 9 }, g);
     el("circle", { class: "ring", cx, cy, r: 24 }, g);
-    el("circle", { class: "cap", cx, cy, r: 11, fill: k === 3 ? "#fff" : `var(--k${k})` }, g);
+    el("circle", { class: "cap", cx, cy, r: 11, fill: `var(--cap${k})` }, g);
     const t = el("g", { transform: `translate(${cx} ${cy})` }, g);
     for (const dir of ["up", "down"]) {
       const m = el("g", { class: "turn-" + dir, transform: dir === "down" ? "scale(-1 1)" : "" }, t);
@@ -154,3 +154,14 @@ fetch("packs.json").then((r) => r.json()).then(({ packs }) => {
   if (card) { card.open = true; first.scrollIntoView(); }
 });
 drawDevice();
+
+// ---- light / dark: the system's, or the toggle's (kept); index.html's head sets it before the first paint
+const dark = matchMedia("(prefers-color-scheme: dark)");
+function theme(t) {
+  document.documentElement.dataset.theme = t;
+  $("theme").textContent = t === "dark" ? "light" : "dark";
+  $("theme").setAttribute("aria-label", `Switch to ${$("theme").textContent} mode`);
+}
+theme(document.documentElement.dataset.theme);
+$("theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; localStorage.setItem("theme", t); theme(t); };
+dark.addEventListener("change", (e) => { if (!localStorage.getItem("theme")) theme(e.matches ? "dark" : "light"); });

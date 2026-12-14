@@ -1,9 +1,20 @@
 /* Field Sans: CHERD's font, Petaluma Script (c) 2018 Steinberg Media Technologies GmbH, SIL OFL 1.1 (font/OFL.txt) */
 @font-face { font-family: "Field Sans"; src: url("font/PetalumaScript.otf") format("opentype"); font-display: swap; }
 :root {
-  --bg: #f3f2ee; --card: #fff; --line: #d9d8d3; --text: #1c1c1c; --dim: #6b6a66;
-  --k1: #3d6fc4; --k2: #2f9a5a; --k3: #9a9a96; --k4: #f06a10;
+  color-scheme: light;
+  --bg: #f3f2ee; --card: #fff; --line: #d9d8d3; --text: #1c1c1c; --dim: #62615d; --note: #fdf1ec;
+  --press: #1c1c1c; --press-text: #fff; --beta: #c43a17;
+  /* knob words (text, AA on the page); the knobs' own colours are --cap1..4 */
+  --k1: #3563b3; --k2: #23774a; --k3: #6e6e6a; --k4: #b84f08;
+  /* the device is a white unit in both modes */
+  --cap1: #3d6fc4; --cap2: #2f9a5a; --cap3: #fff; --cap4: #f06a10;
   --body: #fbfbfa; --ink: #1c1c1c;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121212; --card: #1d1d1e; --line: #38383b; --text: #ecebe8; --dim: #a9a8a3; --note: #36201a;
+  --press: #ecebe8; --press-text: #121212;
+  --k1: #86aaf0; --k2: #62d091; --k3: #c9c9c5; --k4: #ff9a52;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, sans-serif; }
@@ -21,8 +32,8 @@ details.pack > summary::-webkit-details-marker { display: none; }
 summary h3 { margin: 0; font-size: 26px; }
 h2.section { margin: 18px 4px 0; font-size: 30px; }
 h2.section:first-child { margin-top: 0; }
-.beta { font: 700 12px/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; background: #e0451f; color: #fff; border-radius: 4px; padding: 3px 7px; vertical-align: middle; }
-.betanote { margin: 0 18px 10px; padding: 6px 10px; border-left: 3px solid #e0451f; background: #fdf1ec; font-size: 14px; }
+.beta { font: 700 12px/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; background: var(--beta); color: #fff; border-radius: 4px; padding: 3px 7px; vertical-align: middle; }
+.betanote { margin: 0 18px 10px; padding: 6px 10px; border-left: 3px solid var(--beta); background: var(--note); font-size: 14px; }
 #who { margin: 0 0 2px; font-size: 14px; font-weight: 600; }
 .shot img, .looks img { width: 100%; height: auto; display: block; background: #000; border-radius: 6px; image-rendering: pixelated; }
 .shot { padding: 0 18px 10px; }
@@ -39,8 +50,8 @@ summary p { margin: 0; color: var(--dim); grid-column: 1 / -1; }
 .gestures h4 { margin: 0; font-size: 19px; }
 .gestures p { margin: 0 0 8px; color: var(--dim); font-size: 14px; }
 button { font: inherit; font-size: 14px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
-button:hover { border-color: var(--ink); }
-button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+button:hover { border-color: var(--text); }
+button[aria-pressed="true"] { background: var(--press); border-color: var(--press); color: var(--press-text); }
 :focus-visible { outline: 2px solid var(--k1); outline-offset: 2px; }
 .readme { color: var(--dim); font-size: 13px; margin: 0 18px 12px; display: inline-block; }
 b { font-weight: 700; }
@@ -49,7 +60,7 @@ b { font-weight: 700; }
 #device svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 2px 6px rgba(0,0,0,.08)); }
 #player { margin-top: 12px; text-align: center; }
 #count { margin: 0; color: var(--dim); font-size: 13px; }
-#why { margin: -4px auto 10px; max-width: 34em; min-height: 2.6em; font-size: 15px; line-height: 1.4; color: #555; }
+#why { margin: -4px auto 10px; max-width: 34em; min-height: 2.6em; font-size: 15px; line-height: 1.4; color: var(--dim); }
 #why:empty { min-height: 0; }
 #say { margin: 4px auto 10px; min-height: 2.6em; max-width: 40em; font-size: 22px; line-height: 1.3; }
 .ctl { display: flex; gap: 8px; justify-content: center; }
@@ -75,3 +86,7 @@ b { font-weight: 700; }
   .key.press, .knob.press .ring { fill: #b9b9b5; }
 }
 .looks li > span:last-child { display: block; }
+
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+header p { flex: 1; }
+#theme { font-size: 13px; padding: 3px 12px; }
