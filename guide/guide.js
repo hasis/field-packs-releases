@@ -171,7 +171,7 @@ Promise.all([fetch("packs.json").then((r) => r.json()), fetch("catalog.json").th
     const ul = d.querySelector(".gestures");
     for (const g of p.gestures || []) {
       const li = document.createElement("li");
-      li.innerHTML = `<h4>${esc(g.title)}</h4><p>${ink(g.does)}</p><button type="button" aria-pressed="false">Show the gesture</button>`;
+      li.innerHTML = `<button type="button" class="step" aria-pressed="false"><span class="t">${esc(g.title)}</span><span class="d">${ink(g.does)}</span></button>`;
       li.querySelector("button").onclick = (e) => start(g, e.currentTarget, p);
       ul.appendChild(li);
     }

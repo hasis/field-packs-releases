@@ -48,9 +48,11 @@ summary .v::after { content: " \25BE"; }
 details[open] summary .v::after { content: " \25B4"; }
 summary p { margin: 0; color: var(--dim); grid-column: 1 / -1; }
 .gestures { list-style: none; margin: 0; padding: 0 10px 10px; }
-.gestures li { padding: 10px 8px; border-top: 1px solid var(--line); }
-.gestures h4 { margin: 0; font-size: 19px; }
-.gestures p { margin: 0 0 8px; color: var(--dim); font-size: 14px; }
+.gestures li { border-top: 1px solid var(--line); }
+.gestures .step { display: block; width: 100%; text-align: left; background: none; border: 0; border-left: 4px solid transparent; border-radius: 0; padding: 10px 8px; }
+.gestures .step[aria-pressed="true"] { border-left-color: var(--text); background: var(--bg); color: var(--text); }
+.step .t { display: block; font: 19px "Field Sans", system-ui, sans-serif; }
+.step .d { display: block; color: var(--dim); font-size: 15px; }
 button { font: inherit; font-size: 15px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; min-height: 44px; padding: 4px 16px; cursor: pointer; }
 button:hover { border-color: var(--text); }
 button[aria-pressed="true"] { background: var(--press); border-color: var(--press); color: var(--press-text); }
