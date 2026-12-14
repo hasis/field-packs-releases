@@ -3043,7 +3043,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/tune-pick-the-key-0.png"
             }
           ]
         },
@@ -3056,7 +3057,8 @@
               "why": "AUTO follows CHERD's sounding chord, else its scale; SCALE is CHERD's scale; KEY is the page's own key. The bottom line shows the result.",
               "press": [
                 "k3"
-              ]
+              ],
+              "shot": "img/tune-choose-where-the-notes-come-from-0.png"
             }
           ]
         },
@@ -3068,13 +3070,15 @@
               "say": "Turn the 3rd knob: HARMONY, off, 3rd up, 3rd down, double, thirds, triad, octaves, choir.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/tune-add-harmonies-0.png"
             },
             {
               "say": "Turn the 4th knob: BLEND, the harmony level, 0 % to 100 %.",
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/tune-add-harmonies-1.png"
             }
           ]
         },
@@ -3103,7 +3107,8 @@
               ],
               "press": [
                 "t3"
-              ]
+              ],
+              "shot": "img/tune-use-tune-as-an-effect-0.png"
             }
           ]
         }
