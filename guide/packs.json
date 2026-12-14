@@ -991,7 +991,8 @@
               "say": "Synth mode",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/cherd-turn-it-on-0.png"
             },
             {
               "say": "Hold shift, press the sequencer key: the sequencer list",
@@ -1000,7 +1001,8 @@
               ],
               "press": [
                 "seq"
-              ]
+              ],
+              "shot": "img/cherd-turn-it-on-1.png"
             },
             {
               "say": "Pick CHERD, the eighth entry",
@@ -1106,21 +1108,24 @@
               "press": [
                 "k2"
               ],
-              "why": "Plays the chord's notes one after another, like a strum, instead of all at once."
+              "why": "Plays the chord's notes one after another, like a strum, instead of all at once.",
+              "shot": "img/cherd-feel-strum-comp-arp-1.png"
             },
             {
               "say": "3rd click: comp on / off",
               "press": [
                 "k3"
               ],
-              "why": "Comp plays the held chord in a rhythm (picked on the FEEL page)."
+              "why": "Comp plays the held chord in a rhythm (picked on the FEEL page).",
+              "shot": "img/cherd-feel-strum-comp-arp-2.png"
             },
             {
               "say": "4th click: arp on / off",
               "press": [
                 "k4"
               ],
-              "why": "Hold a chord and the arp plays its tones one after another on the sequencer clock; the ARP page sets it up."
+              "why": "Hold a chord and the arp plays its tones one after another on the sequencer clock; the ARP page sets it up.",
+              "shot": "img/cherd-feel-strum-comp-arp-3.png"
             }
           ]
         },
@@ -1151,7 +1156,8 @@
               "say": "HELP (let go, no key under it): one step back",
               "press": [
                 "help"
-              ]
+              ],
+              "shot": "img/cherd-arp-page-2.png"
             }
           ]
         },
@@ -1182,7 +1188,8 @@
                 "rec",
                 "d4"
               ],
-              "why": "So you can set a flavor before the take starts."
+              "why": "So you can set a flavor before the take starts.",
+              "shot": "img/cherd-record-0.png"
             },
             {
               "say": "Press a root: the tape starts",
@@ -1192,13 +1199,15 @@
               ],
               "press": [
                 "g4"
-              ]
+              ],
+              "shot": "img/cherd-record-1.png"
             },
             {
               "say": "Tap the sequencer key to come back to CHERD's page: TE keeps recording",
               "press": [
                 "seq"
-              ]
+              ],
+              "shot": "img/cherd-record-2.png"
             }
           ]
         }
