@@ -2499,13 +2499,15 @@
               ],
               "press": [
                 "com"
-              ]
+              ],
+              "shot": "img/smpl-put-an-instrument-on-the-unit-1.png"
             },
             {
               "say": "Choose MTP",
               "press": [
                 "t4"
-              ]
+              ],
+              "shot": "img/smpl-put-an-instrument-on-the-unit-2.png"
             },
             {
               "say": "On the computer, copy the .sf2, the .sfz with its WAVs, or loose WAVs into the smpl folder",
@@ -2524,7 +2526,8 @@
               "say": "Press the synth key",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/smpl-pick-smpl-1.png"
             },
             {
               "say": "Hold shift, press T1: the engine list",
@@ -2533,13 +2536,15 @@
               ],
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/smpl-pick-smpl-2.png"
             },
             {
               "say": "Choose SMPL, then press T1 for its page",
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/smpl-pick-smpl-3.png"
             }
           ]
         },
@@ -2559,7 +2564,8 @@
               "say": "Turn the 2nd knob through the patches of that family",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/smpl-load-an-instrument-2.png"
             },
             {
               "say": "Hold shift, turn the 2nd knob: 16 patches at a time",
@@ -2568,7 +2574,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/smpl-load-an-instrument-3.png"
             },
             {
               "say": "Press the 2nd knob to load; on the playing page the 2nd knob sets the level",
@@ -2600,7 +2607,8 @@
                 "k2+",
                 "k3+",
                 "k4+"
-              ]
+              ],
+              "shot": "img/smpl-edit-a-key-2.png"
             },
             {
               "say": "Hold shift for fine steps: frames, cents, 0.1 BPM",
@@ -2609,13 +2617,15 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/smpl-edit-a-key-3.png"
             },
             {
               "say": "Tap the key to hear the cut; tap another key to edit that one",
               "press": [
                 "c4"
-              ]
+              ],
+              "shot": "img/smpl-edit-a-key-4.png"
             }
           ]
         },
@@ -2627,14 +2637,16 @@
               "say": "In the editor, press the 2nd knob (Record)",
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/smpl-record-a-key-1.png"
             },
             {
               "say": "Press stop or the 2nd knob again to finish; the take opens in the editor",
               "why": "The 3rd knob cancels.",
               "press": [
                 "stop"
-              ]
+              ],
+              "shot": "img/smpl-record-a-key-2.png"
             },
             {
               "say": "Or hold shift, press REC: records from a MIDI device instead",
@@ -2653,7 +2665,7 @@
           "does": "Auto-sample: SMPL plays a synth over MIDI note by note, records each note and builds a bank that loads by itself.",
           "steps": [
             {
-              "say": "Hold shift, press the 2nd knob: Auto-sample",
+              "say": "In the list (turn the 1st knob), hold shift, press the 2nd knob: Auto-sample",
               "why": "Connect the synth to the unit's MIDI out (USB or Bluetooth) and its sound to the unit's input. The page says how long the run takes and whether it fits in memory.",
               "hold": [
                 "shift"
@@ -2669,14 +2681,16 @@
                 "k1+",
                 "k2+",
                 "k3+"
-              ]
+              ],
+              "shot": "img/smpl-sample-a-whole-synth-2.png"
             },
             {
               "say": "Press the 4th knob to start",
               "why": "If no sound arrives within a second it stops and says NO INPUT HEARD.",
               "press": [
                 "k4"
-              ]
+              ],
+              "shot": "img/smpl-sample-a-whole-synth-3.png"
             }
           ]
         },
@@ -2689,7 +2703,8 @@
               "why": "An edit of a SoundFont preset or of an instrument inside a .tar is saved as a new map that takes its place in the list; the original has to stay on the unit.",
               "press": [
                 "k4"
-              ]
+              ],
+              "shot": "img/smpl-save-1.png"
             },
             {
               "say": "Hold shift, press the 4th knob on an edit in the list: back to the original",
@@ -2701,7 +2716,8 @@
               ]
             },
             {
-              "say": "Leaving with unsaved changes asks: press the 2nd knob to discard, the 3rd to go back to editing, the 4th to save"
+              "say": "Leaving with unsaved changes asks: press the 2nd knob to discard, the 3rd to go back to editing, the 4th to save",
+              "shot": "img/smpl-save-3.png"
             }
           ]
         }
@@ -2728,13 +2744,15 @@
               ],
               "press": [
                 "com"
-              ]
+              ],
+              "shot": "img/spool-put-a-soundfont-on-the-unit-1.png"
             },
             {
               "say": "Choose MTP",
               "press": [
                 "t4"
-              ]
+              ],
+              "shot": "img/spool-put-a-soundfont-on-the-unit-2.png"
             },
             {
               "say": "On the computer, copy the .sf2 into the spool folder as it is",
@@ -2753,7 +2771,8 @@
               "say": "Press the synth key",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/spool-pick-spool-1.png"
             },
             {
               "say": "Hold shift, press T1: the engine list",
@@ -2762,13 +2781,15 @@
               ],
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/spool-pick-spool-2.png"
             },
             {
               "say": "Choose SPOOL, then press T1 for its page",
               "press": [
                 "t1"
-              ]
+              ],
+              "shot": "img/spool-pick-spool-3.png"
             }
           ]
         },
@@ -2788,7 +2809,8 @@
               "say": "Turn the 2nd knob through the presets, in bank then program order",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/spool-load-a-preset-2.png"
             },
             {
               "say": "Hold shift, turn the 2nd knob: 16 presets at a time",
@@ -2797,14 +2819,16 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/spool-load-a-preset-3.png"
             },
             {
               "say": "Press the 2nd knob to load the preset shown",
               "why": "A preset larger than the memory loads the samples that fit; the page says how many loaded and how much it needs.",
               "press": [
                 "k2"
-              ]
+              ],
+              "shot": "img/spool-load-a-preset-4.png"
             }
           ]
         },
@@ -2823,7 +2847,8 @@
               "say": "Turn the 1st knob to go back to the list",
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/spool-play-2.png"
             }
           ]
         }
