@@ -1718,7 +1718,8 @@
               "say": "Press the synth key (or drum)",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/chief-of-staff-open-it-0.png"
             },
             {
               "say": "Hold shift, press the sequencer key: the sequencer list",
@@ -1727,7 +1728,8 @@
               ],
               "press": [
                 "seq"
-              ]
+              ],
+              "shot": "img/chief-of-staff-open-it-1.png"
             },
             {
               "say": "Choose chiefofstaff in the list and switch it on; press the sequencer key for its page",
@@ -1757,7 +1759,8 @@
               "why": "A dark car passes its notes on unchanged; the word under it says why: OFF, NOT HERE, IN USE, NEEDS CHERD, NO NOTES, SYNTH ONLY.",
               "hold": [
                 "k2"
-              ]
+              ],
+              "shot": "img/chief-of-staff-build-a-train-1.png"
             },
             {
               "say": "Hold shift, turn a car's knob: moves the car one place",
@@ -1766,7 +1769,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/chief-of-staff-build-a-train-2.png"
             }
           ]
         },
@@ -1842,7 +1846,8 @@
                 "k2+",
                 "k3+",
                 "k4+"
-              ]
+              ],
+              "shot": "img/chief-of-staff-split-car-1.png"
             }
           ]
         },
@@ -1893,7 +1898,8 @@
               "say": "Press the mixer key",
               "press": [
                 "mixer"
-              ]
+              ],
+              "shot": "img/chief-of-staff-train-on-a-midi-tape-track-0.png"
             },
             {
               "say": "Hold shift, press the knob of a MIDI track (here the 1st)",
@@ -1903,7 +1909,8 @@
               ],
               "press": [
                 "k1"
-              ]
+              ],
+              "shot": "img/chief-of-staff-train-on-a-midi-tape-track-1.png"
             },
             {
               "say": "The mixer key goes back",
