@@ -142,7 +142,7 @@ $("bignext").onclick = () => $("next").click();
 $("bigclose").onclick = () => $("big").close();
 
 document.addEventListener("keydown", (e) => {
-  if (!gesture || e.altKey || e.metaKey || e.ctrlKey) return;
+  if (!gesture || e.altKey || e.metaKey || e.ctrlKey || e.target.id === "find") return;
   if (e.key === "ArrowLeft") $("prev").click();
   else if (e.key === "ArrowRight") $("next").click();
 });
@@ -177,6 +177,22 @@ Promise.all([fetch("packs.json").then((r) => r.json()), fetch("catalog.json").th
     }
     host.appendChild(d);
   }
+  // find: cards narrow by name (and a look's name) as you type; Enter opens the first, Escape clears
+  const find = $("find");
+  find.oninput = () => {
+    const q = find.value.trim().toLowerCase();
+    for (const d of host.querySelectorAll("details.pack"))
+      d.hidden = !!q && ![...d.querySelectorAll("summary h3, .looks b")].some((e) => e.textContent.toLowerCase().includes(q));
+    for (const h of host.querySelectorAll("h2.section")) {
+      let n = h.nextElementSibling;
+      while (n && n.matches(".pack") && n.hidden) n = n.nextElementSibling;
+      h.hidden = !n || !n.matches(".pack");
+    }
+  };
+  find.onkeydown = (e) => {
+    const d = e.key === "Enter" && find.value.trim() && host.querySelector("details.pack:not([hidden])");
+    if (d) { d.open = true; d.scrollIntoView(); find.blur(); }
+  };
   const first = location.hash && document.getElementById(location.hash.slice(1));
   const card = first?.closest("details");
   if (card) { card.open = true; first.scrollIntoView(); }

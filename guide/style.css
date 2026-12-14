@@ -115,3 +115,5 @@ summary h3 { font-size: 34px; }
 details.pack[open] > summary { background: var(--press); color: var(--press-text); border-radius: 13px 13px 0 0; margin-bottom: 6px; }
 details.pack[open] > summary p, details.pack[open] > summary .v { color: inherit; }
 details.pack[open] > .gestures { padding-left: 34px; }
+/* find a pack */
+#find { font: inherit; width: min(100%, 22em); min-height: 44px; margin-top: 12px; padding: 4px 16px; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
