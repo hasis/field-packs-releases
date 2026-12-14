@@ -3255,7 +3255,8 @@
               "hold": [
                 "mixer"
               ],
-              "why": "A hold, or a press with a knob turned or a key pressed meanwhile, is never a tap."
+              "why": "A hold, or a press with a knob turned or a key pressed meanwhile, is never a tap.",
+              "shot": "img/vu-te-s-tracks-5-8-0.png"
             }
           ]
         },
@@ -3356,7 +3357,8 @@
           "steps": [
             {
               "say": "Open settings > packs > vu.",
-              "why": "EQ knobs on / off, punch keys on / off, classic bars / dots / lines, and look (the same as HELP's picker). classic and look show only on bases with option words."
+              "why": "EQ knobs on / off, punch keys on / off, classic bars / dots / lines, and look (the same as HELP's picker). classic and look show only on bases with option words.",
+              "shot": "img/vu-vu-s-settings-0.png"
             }
           ]
         }
