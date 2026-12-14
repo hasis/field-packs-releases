@@ -1839,7 +1839,7 @@
               "shot": "img/chief-of-staff-split.png"
             },
             {
-              "say": "1st SPLIT BY, 2nd SPLIT POINT, 3rd BRANCH B, 4th LOW KEYS GO TO",
+              "say": "1st SPLIT BY, 2nd SPLIT POINT (B OCTAVE when SPLIT BY is BOTH), 3rd BRANCH B, 4th LOW KEYS GO TO",
               "why": "SPLIT POINT is the note or velocity where B begins (with BOTH, how many octaves B moves). BRANCH B is the car lane B starts at; the cars before it are lane A. A lane without a car plays as you played.",
               "turn": [
                 "k1+",
