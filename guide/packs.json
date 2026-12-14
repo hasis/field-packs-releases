@@ -1939,7 +1939,8 @@
               "say": "Press synth.",
               "press": [
                 "synth"
-              ]
+              ],
+              "shot": "img/lilith-pick-lilith-1.png"
             },
             {
               "say": "Hold shift and press T1: TE's engine list opens.",
@@ -1949,11 +1950,11 @@
               "press": [
                 "t1"
               ],
-              "shot": "img/lilith-engine-list.png"
+              "shot": "img/lilith-pick-lilith-2.png"
             },
             {
               "say": "Pick lilith in the list.",
-              "shot": "img/lilith-face.png"
+              "shot": "img/lilith-pick-lilith-3.png"
             }
           ]
         },
@@ -1966,14 +1967,16 @@
               "why": "Cutoff is the filter's opening. The lowest setting is about 110 Hz; the filter follows the keyboard partly, so high notes stay bright.",
               "turn": [
                 "k1-"
-              ]
+              ],
+              "shot": "img/lilith-filter-cutoff-and-resonance-1.png"
             },
             {
               "say": "Turn the 2nd knob: resonance (RES).",
               "why": "Resonance is a peak at the cutoff; high settings ring and squeal.",
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/lilith-filter-cutoff-and-resonance-2.png"
             }
           ]
         },
@@ -1986,14 +1989,16 @@
               "why": "How far each note's envelope opens the filter above the cutoff, up to six octaves.",
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/lilith-filter-envelope-1.png"
             },
             {
               "say": "Turn the 4th knob: decay (DEC).",
               "why": "How fast that envelope closes again, from a few milliseconds to about two seconds.",
               "turn": [
                 "k4-"
-              ]
+              ],
+              "shot": "img/lilith-filter-envelope-2.png"
             }
           ]
         },
@@ -2006,14 +2011,16 @@
               "turn": [
                 "k1-",
                 "k2+"
-              ]
+              ],
+              "shot": "img/lilith-acid-line-1.png"
             },
             {
               "say": "Envelope amount high (3rd), decay short (4th). Play short notes and ride the 1st knob.",
               "turn": [
                 "k3+",
                 "k4-"
-              ]
+              ],
+              "shot": "img/lilith-acid-line-2.png"
             }
           ]
         },
@@ -2029,7 +2036,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/lilith-oscillators-shift-1.png"
             },
             {
               "say": "Hold shift and turn the 2nd knob: mix (MIX).",
@@ -2039,7 +2047,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/lilith-oscillators-shift-2.png"
             },
             {
               "say": "Hold shift and turn the 3rd knob: wave (WAVE), saw at the left to square at the right, both oscillators.",
@@ -2048,7 +2057,8 @@
               ],
               "turn": [
                 "k3+"
-              ]
+              ],
+              "shot": "img/lilith-oscillators-shift-3.png"
             }
           ]
         },
@@ -2064,7 +2074,8 @@
               ],
               "turn": [
                 "k4+"
-              ]
+              ],
+              "shot": "img/lilith-hard-sync-1.png"
             },
             {
               "say": "Hold shift and turn the 2nd knob right (mix to the second oscillator).",
@@ -2073,7 +2084,8 @@
               ],
               "turn": [
                 "k2+"
-              ]
+              ],
+              "shot": "img/lilith-hard-sync-2.png"
             },
             {
               "say": "Hold shift and sweep the 1st knob (tune) for the sync sweep.",
@@ -2082,7 +2094,8 @@
               ],
               "turn": [
                 "k1+"
-              ]
+              ],
+              "shot": "img/lilith-hard-sync-3.png"
             }
           ]
         },
@@ -2110,7 +2123,8 @@
           "steps": [
             {
               "say": "Load one the way you load any sound on the unit; they sit under lilith.",
-              "why": "A sound you save on lilith keeps her."
+              "why": "A sound you save on lilith keeps her.",
+              "shot": "img/lilith-her-ten-sounds-1.png"
             }
           ]
         }
@@ -2261,7 +2275,7 @@
           "does": "Phrase like a player: overlapping keys slur, detached keys are tongued.",
           "steps": [
             {
-              "say": "With LEGATO on, hold a key (here C) and press the next (here D): a hole opens and D speaks at once, no glide.",
+              "say": "With SLURS on, hold a key (here C) and press the next (here D): a hole opens and D speaks at once, no glide.",
               "why": "One voice: the last key wins; let it go and the clarinet goes back to the key still held.",
               "hold": [
                 "c4"
