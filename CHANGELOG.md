@@ -1,5 +1,14 @@
 # Changelog
 
+## usage 12, 2026-12-16
+
+The first usage release, `usage-12.zip`: **usage 12** (`usage.pack`), built with open-field's stock tools (the file my
+unit runs). A page in settings (PACKS > USAGE) lists the packs on the unit by the minutes you used them; HELP on the
+page shows what each column means. The counts are kept in the folder `usage` (`usage.txt`); nothing about the music is
+kept. On a base that exports `op1f_usage_of` (base 81 or later of my own base) the page also shows each pack's sound,
+screen and memory cost and sorts by it; on Faust's stock base it shows minutes and starts, and the foot says NEEDS BASE
+81+. Packs played only by hotkeys or tape hooks cannot be counted: their minutes show a dash, which means "not counted".
+
 ## tape views 7, 2026-12-14
 
 `tape-views-7.zip`: **themes 36**, **lanes 117**, **markers 114** and **miditracks 58**; perform 11, punch 8, theme_89mph 14

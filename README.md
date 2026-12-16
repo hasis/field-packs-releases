@@ -1,7 +1,7 @@
 # field-packs releases
 
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
-hasis. This repository holds the released pack files only (no sources). Seven releases:
+hasis. This repository holds the released pack files only (no sources). Eight releases:
 
 **[The interactive guide](https://hasis.github.io/field-packs-releases/)**: every pack's gestures, step by step on a drawing of the Field, with the unit's own screen at each step.
 
@@ -64,6 +64,16 @@ on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quic
 **New in recstart 15** (`recstart-15.zip`; thanks @atticusmas): armed (shift + REC, let go) works as REC held does: the
 first key or the first sound starts the take; and a take the sound starts waits until shift is let go, so it never
 records backward. Upgrading from recstart 13: copy the new `recstart.pack` over the old one.
+
+## usage 12: which packs you use
+
+[usage](packs/usage/README.md) (`usage.pack`, version 12) counts the minutes each pack is used and ranks them on a page in
+settings (shift + COM, T1, 1st knob to PACKS, 2nd knob to USAGE, click the 2nd knob), so the packs you never touch can come
+off the unit. It shows numbers only. Nothing about the music is kept: no notes, no tapes, no sound names. Minutes and
+starts work on any base; the cost columns (sound, screen, memory) need a base that exports `op1f_usage_of` (base 81 or
+later of my own base), on Faust's stock base the page says so. A one-page [quick start](docs/quickstart/usage.pdf).
+
+![usage's page](docs/screenshots/usage-page.png)
 
 ## engines 3: lilith, the clarinet and boarder, synth engines
 

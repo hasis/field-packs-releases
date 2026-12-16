@@ -534,7 +534,25 @@ Little time on a unit so far: the song's EDIT (partly passed), PUNCH lanes (part
 
 ---
 
-## 11. Notes
+## 11. usage: which packs you use (usage.pack)
+
+usage counts the minutes each pack is used and lists them on a page in settings, so the packs you never touch can come off
+the unit. It shows numbers only: nothing about the music is kept, no notes, no tapes, no sound names.
+
+**Open it:** shift + COM, T1 (settings), turn the 1st knob to the list PACKS, turn the 2nd knob to USAGE, click the 2nd knob.
+On the page the 1st knob scrolls, a click of the 1st knob switches the order (MINUTES or COST), and T1 goes back to the pack
+list. HELP shows a card that says what each column means. Any mode key (synth, drum, tape, the sequencer) also leaves the page.
+
+**What it shows:** the hours the unit has been on and the starts, then one row per pack: its MINUTES in use, and, on a base that exports
+`op1f_usage_of` (base 81 or later of my own base), its SOUND % and SCREEN % (its share of the sound's and the display's time) and
+MEM K (memory held). On Faust's stock base the page shows minutes and starts only, and the foot says NEEDS BASE 81+.
+
+**A dash in MINUTES means "not counted", not "unused".** A pack played only by hotkeys or tape hooks (markers, lanes, punch and
+similar) cannot be counted. 0 means counted and none. The counts live in `user/pf/usage/usage.txt`.
+
+---
+
+## 12. Notes
 
 - **Where files live:** everything of ours is under `user/pf/<pack>/`, visible in disk mode.
 - Not yet tried on the unit: wagon pictures in fx train 18+.
