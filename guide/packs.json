@@ -3487,6 +3487,81 @@
         }
       ],
       "section": "looks"
+    },
+    {
+      "id": "usage",
+      "name": "usage",
+      "version": 12,
+      "line": "A page in settings that ranks the packs on your unit by the minutes you used them, so you know which to take off.",
+      "gestures": [
+        {
+          "title": "Open the usage page",
+          "does": "Lists every pack on the unit by minutes in use. Numbers only: nothing about your music is kept.",
+          "steps": [
+            {
+              "say": "Hold shift and press COM, then press T1 for settings.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "com",
+                "t1"
+              ]
+            },
+            {
+              "say": "Turn the 1st knob to PACKS, turn the 2nd knob to USAGE, then click the 2nd knob.",
+              "turn": [
+                "k1+",
+                "k2+"
+              ],
+              "press": [
+                "k2"
+              ],
+              "shot": "img/usage-page.png",
+              "why": "On a base that exports op1f_usage_of the page also shows each pack's sound, screen and memory cost. On Faust's stock base it shows minutes and starts, and the foot says NEEDS BASE 81+."
+            }
+          ]
+        },
+        {
+          "title": "Change the order",
+          "does": "Switch between most minutes first and biggest cost first.",
+          "steps": [
+            {
+              "say": "Click the 1st knob.",
+              "press": [
+                "k1"
+              ],
+              "why": "Turning the 1st knob scrolls the list. The sorted column is underlined."
+            }
+          ]
+        },
+        {
+          "title": "What do the columns mean?",
+          "does": "HELP shows a short card.",
+          "steps": [
+            {
+              "say": "Press HELP.",
+              "press": [
+                "help"
+              ],
+              "shot": "img/usage-help.png",
+              "why": "A dash in MINUTES means not counted, not unused: packs played only by hotkeys or tape hooks cannot be counted."
+            }
+          ]
+        },
+        {
+          "title": "Leave the page",
+          "does": "T1 goes back to the pack list; any mode key (synth, drum, tape, the sequencer) leaves too.",
+          "steps": [
+            {
+              "say": "Press T1, or a mode key.",
+              "press": [
+                "t1"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
