@@ -10,7 +10,9 @@ A score your notes run through, on the synth and the drum. What you play goes in
 
 Choose **chiefofstaff** in the sequencer list and switch it on. Press the sequencer key for its page. With no cars it plays the keys as they are.
 
+If you had seqtrain 22 or older chosen, choose it once again after the update: the unit remembered the choice by the old name.
 
+The pack's file is `chief of staff.pack`. If your unit still has `seqtrain.pack` (version 25 or older), remove it when you install this one: your trains and presets stay.
 
 ## The staff page
 
@@ -42,6 +44,7 @@ While you play, each note is a bright head on the staff, on the line or space of
 | ARP | the notes held are played one after another on the clock |
 | SPLIT | sends the notes two ways, lane A and lane B. One in a train |
 | TE ARP | hands the notes to the unit's own arpeggio. Synth only, and the last car of its lane |
+| TRANSPOSE | moves every note up or down, by semitones and octaves |
 
 On a base that can run one sequencer inside another, a car can also be any other sequencer pack on the unit (BTLS, PENDULUM, MAQAM and so on), by its name. Faust's stock base does not do this yet.
 
@@ -65,7 +68,7 @@ Press `shift` and the CHERD car's knob. (A plain press opens CHERD's own page wh
 - `blue`: CHORD COLOUR, none or one of CHERD's flavors, as if its key were held
 - `ochre`: OCTAVE, the chord two octaves down to two up
 
-The key, the scale and the way chords are spread are set on CHERD's own page. When the CHERD car is the first car that plays on the synth's train, the left octave of keys picks flavors and the right octave plays roots, as on CHERD (cherd.pack 61 or newer; with an older one every key plays a chord).
+The key, the scale and the way chords are spread are set on CHERD's own page, and so are **arp, strum, comp, swing and human**: the car is played by CHERD itself (cherd.pack 77 or newer), and the cars after it get its notes one by one as they are timed. CHERD plays one car at a time: a second CHERD car that holds notes while the first does, on either train or a MIDI track, plays plain block chords, as does every car with an older cherd.pack or while CHERD itself is the synth's sequencer. When the CHERD car is the first car that plays on the synth's train, the left octave of keys picks flavors and the right octave plays roots, as on CHERD (cherd.pack 61 or newer; with an older one every key plays a chord).
 
 ## A SPLIT car
 
@@ -83,6 +86,30 @@ Press the SPLIT car's knob for its values.
 ![A SPLIT's values](pictures/car-split.png)
 
 A lane without a car plays its notes as you played them.
+
+## Where SPLIT's lanes go
+
+Each lane of a SPLIT can play here, go out over MIDI on a channel of its own, or both. On the SPLIT's values page hold `shift`:
+
+- `blue` (1st knob): where lane A goes
+- `ochre` (2nd knob): where lane B goes
+
+Each turns through HERE, MIDI 1 to MIDI 16, and HERE + MIDI 1 to HERE + MIDI 16. HERE is this synth. A lane on MIDI plays through the unit's MIDI out (USB and Bluetooth), so a second instrument can take, say, the arpeggio while the chord stays here.
+
+While a lane goes out over MIDI, the notes played here are not sent out over MIDI as well. When the sequencer stops or the train changes shape, the MIDI notes end too.
+
+## A TRANSPOSE car
+
+Press the TRANSPOSE car's knob.
+
+- `blue`: SEMITONES, -12 to +12
+- `ochre`: OCTAVES, -3 to +3
+
+A new TRANSPOSE car starts at +1 octave. A note held while you turn it ends where it began.
+
+**A chord held low, its arpeggio higher:** CHERD, then a SPLIT by BOTH with B the same (B 0), then on lane B a
+TRANSPOSE and an arpeggio (ARP, or a sequencer such as anchorarp). Lane A plays CHERD's chord as it is; lane B moves the
+same chord up and arpeggiates it.
 
 ## A TE ARP car
 

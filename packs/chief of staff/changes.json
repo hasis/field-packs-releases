@@ -1,6 +1,15 @@
 {
  "changes": [
   {
+   "version": 31,
+   "date": "2026-12-19",
+   "items": [
+    "A TRANSPOSE car: semitones (1st knob, -12 to +12) and octaves (2nd knob, -3 to +3).",
+    "SPLIT's lanes each go HERE, to a MIDI channel (1 to 16) or both (shift + the 1st or 2nd knob on SPLIT's values page).",
+    "The CHERD car plays CHERD's own arp, strum and comp, with a CHERD newer than the current beta; with CHERD 67 it plays block chords as before."
+   ]
+  },
+  {
    "version": 28,
    "date": "2026-12-11",
    "items": [
