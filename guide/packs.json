@@ -1739,7 +1739,7 @@
     {
       "id": "chief-of-staff",
       "name": "Chief of Staff",
-      "version": 28,
+      "version": 31,
       "beta": true,
       "line": "Up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an arpeggio, or a split that sends each hand a different way.",
       "shot": "img/chief-of-staff-staff.png",
