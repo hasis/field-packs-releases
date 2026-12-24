@@ -37,14 +37,16 @@ With CHERD installed, a synth pattern lands in CHERD's key.
 
 hold `shift`, press `blue`
 
-saves the pattern you had before you opened the bank into the slot under the cursor, named "mine" and a number. A full slot asks you to press again to replace it. FINGER's 9th genre, YOURS, is 16 empty slots kept for your saves.
+saves the pattern you had before you opened the bank into the slot under the cursor, named "mine" and a number. A full slot asks you to press again to replace it. FINGER's 9th genre, YOURS, is empty, for your saves. ENDLESS's 9th genre is ACID: 13 acid slots. FINGER's acid drums: HOUSE 9 acid house, HOUSE 10 acid chicago, TECHNO 9 acid techno, 14 keys of grooves and fills each.
 
 The banks are shared by every project. A save is written into the bank file on the unit, so keep a copy if you want the factory slots back.
 
 ## What is in the banks
 
 - PATTERN and ENDLESS: genre grooves, step-grid takes on well-known drum breaks, and synth lines in each genre's idiom
-- FINGER: my own programming, 7 genres of 4 grooves in 4 flavours, then JAZZ and YOURS. Every key is 4, 8, 16 or 32 steps, and two keys held play together
+- FINGER: my own programming, 7 genres of 4 grooves in 4 flavours (HOUSE and TECHNO: plain and thin only), then JAZZ, then YOURS. Every key is 4, 8, 16 or 32 steps, and two keys held play together
+
+ENDLESS's ACID slots play two bars: a 303 line, then the line with a run down. Some notes are held into the next one (a slide): with veffglide's GLIDE on FINGERED and the synth's portamento up, those glide and the others start on their pitch; legato play mode keeps the envelope from restarting on them.
 
 In FINGER's JAZZ swing slots (ride, brushes, waltz, la pompe, bebop, 2-feel, ballad) a step is an 8th: set the tempo to half the jazz tempo. A pompe at 180 is the unit at 90.
 

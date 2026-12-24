@@ -1,6 +1,17 @@
 {
  "changes": [
   {
+   "version": 25,
+   "date": "2026-12-24",
+   "items": [
+    "VARY replaces MUTATE on the 4th knob: the phrase stays from pass to pass, and VARY is the chance each step throws again. 0 keeps the loop, 20 changes a little, 100 is as before.",
+    "LOCK has three states: off, RHYTHM (the rhythm stays, the notes change) and ALL.",
+    "GATE on shift + 4th knob: notes sound for 25, 50, 75 or 100 % of the step, or RANDOM. Shift + 4th click still throws a new seed.",
+    "RANGE and JUMP on the scale page: notes can go up one or two octaves.",
+    "Accents on the beat, softer ratchet repeats."
+   ]
+  },
+  {
    "version": 22,
    "date": "2026-12-09",
    "items": [

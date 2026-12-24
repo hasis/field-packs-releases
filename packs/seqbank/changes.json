@@ -1,6 +1,34 @@
 {
  "changes": [
   {
+   "version": 23,
+   "date": "2026-12-20",
+   "items": [
+    "FINGER's acid drums are back, three slots in the room HOUSE and TECHNO had free: HOUSE 9 acid house (4 grooves, plain and accent, on keys 1-8), HOUSE 10 acid chicago, TECHNO 9 acid techno (acid techno and electro grooves). Each slot's other keys: two bars with a pickup, snare roll, build, crash, fill, hats, toms.",
+    "The synth side of those slots is empty: the acid lines are in ENDLESS's ACID group, where they slide."
+   ]
+  },
+  {
+   "version": 22,
+   "date": "2026-12-20",
+   "items": [
+    "The acid patterns moved to ENDLESS: its 9th genre is ACID, 13 slots on the synth and drum side. Each synth slot plays two bars of a TB-303 style line, the second with a run down.",
+    "Slides: some notes are held into the next one, so with a fingered glide (veffglide's GLIDE on FINGERED) and the synth's portamento up, those notes glide and the others start on their pitch. FINGER keeps no note length, so it could not slide.",
+    "FINGER's 9th genre is YOURS again, empty for your saves.",
+    "Copy the new endless-*.sqb and finger-*.sqb into the folder seqbank; your saved slots are kept only if you carry them over (the files replace the old ones)."
+   ]
+  },
+  {
+   "version": 21,
+   "date": "2026-12-20",
+   "items": [
+    "FINGER's 9th genre is ACID / YOURS: 13 acid slots (909 acid house, acid techno, electro acid and Chicago acid grooves with TB-303 style lines), then empty slots for your saves.",
+    "FINGER has no slide or accent: the lines use rests, octave jumps, loud and soft notes; set the synth's portamento for glide.",
+    "Fewer repeats in FINGER: HOUSE and TECHNO keep their plain and thin slots (accent and busy were the same patterns), JAZZ drops bebop 66 (its bass and chords were brushes walk 66's); the freed slots are empty at each group's end.",
+    "Copy the new FINGER banks over to get them; a copy replaces the saves in your old bank files."
+   ]
+  },
+  {
    "version": 20,
    "date": "2026-12-13",
    "items": [
