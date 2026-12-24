@@ -1519,7 +1519,7 @@
     {
       "id": "btls",
       "name": "BTLS",
-      "version": 22,
+      "version": 25,
       "beta": true,
       "line": "A sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.",
       "shot": "img/btls-playing.png",
@@ -1603,8 +1603,8 @@
               "shot": "img/btls-set-the-odds-2.png"
             },
             {
-              "say": "4th MUTATE: how much the odds drift by themselves every pass",
-              "why": "At 0 the odds stay as you set them. Higher, they wander a bit at every pass, so the riff slowly changes by itself. A slice that has drifted gets an orange edge; the slice in hand shows a dashed line where you left it.",
+              "say": "4th VARY: how much of the phrase changes each pass",
+              "why": "The phrase stays from pass to pass, and VARY is the chance each step throws again. 0 keeps the loop exactly, 20 changes a little, 100 throws every step anew. It was called MUTATE before BTLS 25, as the picture still shows.",
               "turn": [
                 "k4+"
               ],
@@ -1617,7 +1617,7 @@
           "does": "Knob presses are the buttons beside the knobs; filled means on.",
           "steps": [
             {
-              "say": "Press the 3rd knob: LOCK, the loop repeats exactly and MUTATE rests",
+              "say": "Press the 3rd knob: LOCK steps through off, RHYTHM (the rhythm stays, the notes change) and ALL (the loop repeats exactly)",
               "press": [
                 "k3"
               ],
@@ -1663,11 +1663,11 @@
         },
         {
           "title": "Shift layer",
-          "does": "Length, swing, rate and seed of the run.",
+          "does": "Length, swing, rate and gate of the run.",
           "steps": [
             {
-              "say": "Hold shift: 1st LENGTH 1-16 steps, 2nd SWING 50-75, 3rd RATE whole to 1/32, 4th SEED 00-99",
-              "why": "LENGTH: steps in the loop. SWING: how late every other step falls (50 is straight). RATE: how long one step is, straight or triplet. SEED: a number for one run of luck: the same seed throws the same notes again.",
+              "say": "Hold shift: 1st LENGTH 1-16 steps, 2nd SWING 50-75, 3rd RATE whole to 1/32, 4th GATE",
+              "why": "LENGTH: steps in the loop. SWING: how late every other step falls (50 is straight). RATE: how long one step is, straight or triplet. GATE: how much of its step a note sounds, 25, 50, 75 or 100 %, or RANDOM.",
               "hold": [
                 "shift"
               ],
@@ -3491,7 +3491,7 @@
     {
       "id": "usage",
       "name": "usage",
-      "version": 12,
+      "version": 13,
       "line": "A page in settings that ranks the packs on your unit by the minutes you used them, so you know which to take off.",
       "gestures": [
         {

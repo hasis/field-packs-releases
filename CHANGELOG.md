@@ -1,5 +1,10 @@
 # Changelog
 
+## usage 13, 2026-12-24
+
+`usage-13.zip`: **usage 13**, built with open-field's stock tools. MINUTES now counts only the time sound or notes went
+through a pack. An open page no longer counts. The new minutes start from 0; the older counts stay in `usage.txt`.
+
 ## usage 12, 2026-12-16
 
 The first usage release, `usage-12.zip`: **usage 12** (`usage.pack`), built with open-field's stock tools (the file my

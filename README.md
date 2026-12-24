@@ -65,13 +65,16 @@ on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quic
 first key or the first sound starts the take; and a take the sound starts waits until shift is let go, so it never
 records backward. Upgrading from recstart 13: copy the new `recstart.pack` over the old one.
 
-## usage 12: which packs you use
+## usage 13: which packs you use
 
-[usage](packs/usage/README.md) (`usage.pack`, version 12) counts the minutes each pack is used and ranks them on a page in
+[usage](packs/usage/README.md) (`usage.pack`, version 13) counts the minutes each pack is used and ranks them on a page in
 settings (shift + COM, T1, 1st knob to PACKS, 2nd knob to USAGE, click the 2nd knob), so the packs you never touch can come
 off the unit. It shows numbers only. Nothing about the music is kept: no notes, no tapes, no sound names. Minutes and
 starts work on any base; the cost columns (sound, screen, memory) need a base that exports `op1f_usage_of` (base 81 or
 later of my own base), on Faust's stock base the page says so. A one-page [quick start](docs/quickstart/usage.pdf).
+
+**New in usage 13:** MINUTES now counts only the time sound or notes went through a pack. An open page no longer counts.
+Upgrading from usage 12: copy the new `usage.pack` over the old one.
 
 ![usage's page](docs/screenshots/usage-page.png)
 

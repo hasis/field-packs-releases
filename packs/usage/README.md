@@ -1,6 +1,6 @@
 # usage
 
-**Quick start (one page):** docs/quickstart/usage.pdf ([preview](../../docs/quickstart/usage.png)).
+**Quick start (one page):** [docs/quickstart/usage.pdf](../../docs/quickstart/usage.pdf) ([preview](../../docs/quickstart/usage.png)).
 
 A silent usage observer: which packs get played, so the ones that don't can come off the unit. Since usage 2 it has one page, in settings (below); with the page closed it draws nothing.
 
@@ -42,7 +42,7 @@ still sees them.
 SCREEN % (the screen does not say so), biggest first, then minutes, then name. The order is made when the page opens and when it is switched, and then
 it stays: the numbers move while you read, the rows do not.
 
-**A row:** the name, **MINUTES** (its page on screen, its sequencer's screen, its LFO or look showing, and the time its effects or engines really ran on any track, the master or in a wagon, not only on the screen or the selected track; "<1" under a
+**A row:** the name, **MINUTES** (the time your sound or notes went through it, see "What counts as use"; "<1" under a
 minute, 0 for counted but none), **SOUND %** (its share of the sound's time), **SCREEN %** (its share of the display
 thread's time) and **MEM K** (its loaded size plus its working memory, in KB). SOUND and SCREEN are the words of the base's
 PERFS pages, and the three figures come from the same measuring unit (`op1f_usage_of`). They are a running
@@ -51,7 +51,18 @@ started from the first reading 30 s after the start. So they do not read low ear
 spike in that first reading lingers for a few minutes. Until the first reading the SOUND column shows WAIT on the first row. The base
 does not hand out its costs before that (it leaves the start's own frames out). If the base has no `op1f_usage_of` the header says NO COST ON THIS BASE once and the columns stay empty. 
 
-**MINUTES is "-" for a pack the counts cannot see**: one played by hotkeys or tape hooks (the report's `HOTKEY` set:
+**What counts as use** (usage 13), once a second:
+
+- a synth engine: a note is held or began in the last 3 seconds, on the slot that has it, and the output is not silent (over -60 dBFS at the master's end)
+- a drum engine: the same with a drum note, while the engine really runs
+- an effect or LFO: the same on its slot; on the master or in a train's wagon, whenever the output is not silent
+- a sequencer: it is the chosen one (or a car in Chief of Staff) and a note began in the last 3 seconds; CHERD's car counts with the train once CHERD has a chord
+
+Limits: a note you play by hand through a chosen sequencer counts for it; with a synth and a drum sequencer both chosen, a note counts for both; an effect
+on a synth slot fed only by the live input (TUNE while you sing) has no notes, so it is not counted there; sequencers need base 82 or later.
+
+**MINUTES is "-" for a pack no sound or notes can be seen going through**: looks, tools, tape hooks, and packs that are only a stage (punch, insert).
+(Until usage 12 the rule was:) **MINUTES is "-" for a pack the counts cannot see**: one played by hotkeys or tape hooks (the report's `HOTKEY` set:
 markers, lanes, punch, snap, tapein, shot, themes, loopback, seqx, tape automation, meter, and this pack) or one that
 offers nothing the counts watch (a helper). "-" means not counted, not unused; 0 means counted and none. If such a pack
 did get counted time (its page was opened), the number shows.
@@ -128,6 +139,7 @@ cost the base a few cycles, which is why `sound_s` needs a pack with sound parts
 
 ## Version
 
+- **usage 13**: MINUTES counts only use: the seconds in which sound or notes went through the pack. An open page, a look and an idling stage add nothing. One more column in `usage.txt` (`use_s`, last), from 0 at the update; the older counts stay in the file, the page no longer shows them.
 - **usage 1**: first version; the report's lean set (`--lean`).
 - **usage 2**: the page in settings > PACKS > USAGE, with groups and a drop hint; `usage` joins the report's hotkey set and `--lean`'s keepers.
 - **usage 12** (card redone again: 5 lines at 28 px were too large, 12 small lines too much text): the middle, ONE size, 16 px in the unit's own font (the page's text is 10; the card never goes below 12), a title and 7 plain lines, 6 px margins, 26 px apart: `USAGE: WHAT YOU USE` (the brightest: white, underlined) then, in a dimmer grey, `MINUTES = TIME IN USE`, `SOUND % = AUDIO LOAD`, `SCREEN % = DRAWING LOAD`, `MEM K = MEMORY HELD`, `HIGH % = HEAVY PACK`, `0 = NEVER USED, - = NOT COUNTED`, `T1: BACK   HELP: CLOSE`. Each line is what the code does: MINUTES is `us_active` (page, sequencer screen, LFO, look, and the time its effects or engines really ran); SOUND % and SCREEN % are the base's measured shares of the processor and of the display thread (`sound_now`, `screen_now`); MEM K is `itself + working`; "0" is a counted pack with no time (MINUTES; every count is kept across starts, so 0 = never used), "-" a pack the counts cannot see (and the `-` row of a pack with no memory record). That the % columns are a running average of about a minute is on the page's header ("% AVG 1 MIN") and above, not on the card (no room). 1ST KNOB: SORT is the page's own foot. The widest line is 467 of 468 px. Host test: 7 to 8 lines, size 12 to 16, all inside the margins, one white element only (title and its rule) in the drawn pixels; it needs the unit's font (`tools/test_pack.sh usage` sets `NT_FONT` to open-field's `local/stock-content/op_font_34.svg` unless it is set). Host render: `usage12_help_card.png` (SOURCE: host render of the pack's own drawing code, fixture data).
