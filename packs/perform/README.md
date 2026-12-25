@@ -1,6 +1,6 @@
 # perform
 
-The PERFORM face and the song arranger on the tape screen. Part of **tape views 5**. Version 11. **Needs
+The PERFORM face and the song arranger on the tape screen. Part of **tape views 8**. Version 15. **Needs
 [markers](../markers/README.md).** Works with [themes](../themes/README.md) (the face in a look), [punch](../punch/README.md)
 (effects on the face), [miditracks](../miditracks/README.md). Without markers it does not load; without themes it
 draws its own plain face; without punch the face has no effects.
@@ -28,11 +28,9 @@ lies. The last row, END, says what the end does (STOP, LOOP, ON).
 | Gesture | Does |
 | --- | --- |
 | 1st knob turn / click | PICK a row / CUE it (it plays when this pass ends; twice quickly: now) |
-| 2nd knob turn / click | MOVE the row up or down / COPY it under itself |
-| shift + 2nd click | OUT: remove the row |
+| 2nd knob turn | MOVE the row up or down |
 | 3rd knob turn / click | TIMES: SKIP, x1..x8, HOLD / X2 |
 | 4th knob turn | BARS: shorter or longer than the section |
-| a marked key | ADD that section under the cursor |
 | TE's undo | takes the last edit back (each edit is one step of TE's undo) |
 
-The song is kept inside the tape. **EDIT has passed the computer tests only** so far.
+The song is the tape's markers, each once: to leave a part out, set it to SKIP. It is kept inside the tape.

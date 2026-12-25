@@ -1,8 +1,8 @@
 # lanes
 
-Waveforms and a height zoom on the OP-1 Field's own tape screen, in TE's look. Part of **tape views 7**.
+Waveforms and a height zoom on the OP-1 Field's own tape screen, in TE's look. Part of **tape views 8**.
 
-Version 117, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs nothing else; works alone.
+Version 126, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs nothing else; works alone.
 
 ![TE's tape screen with lanes' waveforms in the clips (markers' flags above)](lanes-tape.png)
 
@@ -38,8 +38,7 @@ Version 117, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs noth
 ## Files on the unit
 
 `user/pf/lanes/`: the kept waveforms, one file a tape. They stay when you delete a tape and are not copied with a
-tape copy (the copy's waveform fills in again as it plays): no base moves them (open-field PR #55, files per tape, was
-closed). A waveform that went stale (TE rewrote the audio under it) mends itself as lanes checks it again.
+tape copy (the copy's waveform fills in again as it plays). A waveform that went stale (TE rewrote the audio under it) mends itself as lanes checks it again.
 
 ## Known limits
 

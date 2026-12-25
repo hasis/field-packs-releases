@@ -50,7 +50,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | HELP held: 3rd click, 3rd turn, 3rd click | arrange: pick a section, move it, commit (tape stopped; one undo takes it back) | markers |
 | TAPE held + marked key (any screen) | cue that marker | markers |
 | 4th click | tape screen <-> the PERFORM face | perform |
-| PERFORM: hold HELP (HELP + 4th click keeps it) | EDIT the song: knobs PICK / MOVE / TIMES / BARS, clicks CUE / COPY / X2 / done, shift + 2nd click OUT, a marked key ADD | perform |
+| PERFORM: hold HELP (HELP + 4th click keeps it) | EDIT the song: knobs PICK / MOVE / TIMES / BARS, clicks CUE / X2 (3rd) / done (4th) | perform |
 | PERFORM: hold one of the 14 white keys from the lowest F (+ 1st..4th turn) | a punch-in effect while held (and its four values) | punch |
 | PERFORM: a white key held + shift + 4th turn | that effect's RELEASE: 1/64 of a beat to 2 bars | punch |
 | shift + 4th click | the selected track AUDIO <-> MIDI | miditracks |
@@ -469,11 +469,9 @@ Up to 16 markers a tape, one a keyboard key, kept in the tape.
 | Gesture | Does |
 | --- | --- |
 | 1st turn / click | PICK a row / CUE it (twice quickly: now) |
-| 2nd turn / click | MOVE the row / COPY it under itself |
-| shift + 2nd click | OUT: remove the row |
+| 2nd turn | MOVE the row |
 | 3rd turn / click | TIMES: SKIP, x1..x8, HOLD (END: STOP, LOOP, ON) / X2 |
 | 4th turn | BARS: a bar shorter / longer than the section |
-| a marked key | ADD its section under the cursor (`SONG FULL` at 8) |
 | TE's undo / redo | each edit is one step of TE's undo |
 
 ### 10.4 punch: punch-in effects (punch.pack)

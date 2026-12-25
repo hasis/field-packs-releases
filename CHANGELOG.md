@@ -1,5 +1,17 @@
 # Changelog
 
+## tape views 8, 2026-12-25
+
+`tape-views-8.zip`: **lanes 126**, **markers 131**, **miditracks 76**, **perform 15**, **punch 10**, **themes 41**,
+**theme_89mph 16** and theme_console 11 (not changed). Built with open-field's stock tools (base 88).
+
+- MIDI tracks take a count-in: shift + REC, then PLAY.
+- SPLIT cuts a MIDI clip, LIFT takes just that piece, and the cut shows.
+- A copied tape keeps its MIDI notes.
+- DECK shows the real tempo when the tape speed changes, by [@atticusmas](https://github.com/atticusmas).
+- PERFORM: the song is the tape's markers, each once. COPY, OUT and ADD are gone; SKIP leaves a part out.
+- Tape chords on the tape screen, with the CHERD 163 beta.
+
 ## usage 13, 2026-12-24
 
 `usage-13.zip`: **usage 13**, built with open-field's stock tools. MINUTES now counts only the time sound or notes went

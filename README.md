@@ -166,7 +166,7 @@ bank, copy the unit's old `.sqb` files to your computer first:** the new files r
 old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
 programming (no TE patterns); every slot is named by its style, never after a song or an artist.
 
-## tape views 7: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 8: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -186,14 +186,14 @@ Packs for the **tape screen**. Take the ones for what you want:
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 117 |
-| [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 114 |
-| [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 11 |
-| [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 8 |
-| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 36 |
-| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 14 |
+| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 126 |
+| [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 131 |
+| [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 15 |
+| [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 10 |
+| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 41 |
+| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 16 |
 | [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 11 |
-| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 58 |
+| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 76 |
 
 Every pack works alone except perform (needs markers) and a look (needs themes); each one that is there adds to the
 others (flags and notes drawn in a look, effects on the face, PUNCH lanes, ...).
@@ -216,14 +216,11 @@ base 54, with and without 8 tracks):
 older) there is no theme setting: the look is **on whenever it is installed**. Install **one** look there; to get TE's
 screen back, remove themes.pack.
 
-**Files kept per tape don't follow TE's tape copy and delete** on any base (open-field pull request #55, files per
-tape, was closed). The base doesn't copy or remove lanes' waveforms (`user/pf/lanes/`; a copy's waveform fills in again
-as it plays) or `user/pf/miditracks/tape<N>.mtk`. miditracks catches a copy itself once the original tape has been
-loaded with it installed (a tape copied before that starts empty); a deleted tape's file stays until a new tape takes
-its number. markers, perform and punch keep their data inside the tape: they follow copies on any base.
+**Copied tapes:** a copy of a tape has its MIDI notes, markers, song and punch settings. lanes' waveforms are not copied;
+they fill in again as the tape plays. A new tape starts empty.
 
-**Upgrading from tape views 1:** copy the new files over the old ones (perform 6 is the same file). punch's knob values
-kept with a tape carry over.
+**Upgrading from tape views 7:** copy the new files over the ones you have (`theme_console.pack` has not changed). Tape
+chords on the tape screen need the CHERD 163 beta. Tested on open-field 0.58 (base 88).
 
 ## Betas
 
@@ -245,9 +242,9 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
   arpeggio, or a split that sends each hand a different way.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-31-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
-- **CHERD 67**: chords from single keys. The left hand picks the kind of chord, the right hand the root, in your key
-  and scale. This beta works with Chief of Staff.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-67-beta) ·
+- **CHERD 163**: chords from single keys, in your key and scale. pianoman puts chords on the left keys and a lead that
+  follows them on the right, and the tape remembers the chords you record. It works with Chief of Staff.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-163-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/cherd/MANUAL.md)
 - **seqbank 20**: banks of patterns for TE's PATTERN, ENDLESS and FINGER. `help` on a sequencer opens 8 genres of 16;
   turning loads one while it plays. Released in seq 20; a beta on the install page.
@@ -269,10 +266,10 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
 | ![Chief of Staff's staff](docs/screens/betas/chief-of-staff-staff.png) | ![Chief of Staff's presets](docs/screens/betas/chief-of-staff-presets.png) |
 | a split: one hand into CHERD, the other into MAQAM | the presets |
 
-| CHERD | |
-| --- | --- |
-| ![CHERD playing G7](docs/screens/betas/cherd-chord.png) | ![CHERD's ARP page](docs/screens/betas/cherd-arp.png) |
-| G7, with the next chords to try | the ARP page (shift held) |
+| CHERD |
+| --- |
+| ![CHERD playing G7](docs/screens/betas/cherd-chord.png) |
+| G7, with the next chords to try |
 
 Screens captured on an OP-1 Field.
 

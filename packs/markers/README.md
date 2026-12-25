@@ -1,6 +1,6 @@
 # markers
 
-Markers on the tape: set, name, cue, jump, loop and move sections. Part of **tape views 7**. Version 114. Needs nothing
+Markers on the tape: set, name, cue, jump, loop and move sections. Part of **tape views 8**. Version 131. Needs nothing
 else; [perform](../perform/README.md) needs it. With lanes' tall lanes the flags hang above the moved ruler;
 without lanes or themes they sit in TE's own layout; without
 punch, program changes go on to TE; without 8 tracks a move carries tracks 1-4.

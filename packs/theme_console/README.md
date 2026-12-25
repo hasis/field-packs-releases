@@ -1,6 +1,6 @@
 # theme_console
 
-A look for [themes](../themes/README.md): **CONSOLE**, an elbow header and pill lanes. Part of **tape views 5**.
+A look for [themes](../themes/README.md): **CONSOLE**, an elbow header and pill lanes. Part of **tape views 8**.
 Version 11. Needs themes (alone it loads and does nothing).
 
 | | |

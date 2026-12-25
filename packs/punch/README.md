@@ -1,7 +1,7 @@
 # punch
 
 Punch-in effects on everything the unit plays, held on the keyboard while the PERFORM face is up. Part of **tape views
-5**. Version 8. **Needs perform or vu to play:** the keys hold the effects on perform's face (plain or in a look) or on
+8**. Version 10. **Needs perform or vu to play:** the keys hold the effects on perform's face (plain or in a look) or on
 a vu look with vu's **punch keys** on, not on TE's own mixer page. Without either, only a PUNCH lane (miditracks) plays
 the effects; program changes count only while a face is up. Works with [perform](../perform/README.md) (the face),
 [themes](../themes/README.md) (the strip drawn in a look), [miditracks](../miditracks/README.md) (PUNCH lanes).
