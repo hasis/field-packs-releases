@@ -235,12 +235,12 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
 - **SPOOL 12**: the same player as SMPL with no editor and 31 MiB of sample memory, for big SoundFonts.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/spool-12-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/spool/MANUAL.md)
-- **BTLS 22**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-22-beta) ·
+- **BTLS 26**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-26-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/btls/MANUAL.md)
-- **Chief of Staff 31**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
+- **Chief of Staff 32**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
   arpeggio, or a split that sends each hand a different way.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-31-beta) ·
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-32-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
 - **CHERD 163**: chords from single keys, in your key and scale. pianoman puts chords on the left keys and a lead that
   follows them on the right, and the tape remembers the chords you record. It works with Chief of Staff.
