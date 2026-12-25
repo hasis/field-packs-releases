@@ -246,6 +246,9 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
   follows them on the right, and the tape remembers the chords you record. It works with Chief of Staff.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-163-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/cherd/MANUAL.md)
+- **seqslots 2**: each synth slot remembers its own sequencer, and it comes back when you switch slots.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/seqslots-2-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/seqslots/MANUAL.md)
 - **seqbank 20**: banks of patterns for TE's PATTERN, ENDLESS and FINGER. `help` on a sequencer opens 8 genres of 16;
   turning loads one while it plays. Released in seq 20; a beta on the install page.
   [Release](https://github.com/hasis/field-packs-releases/releases/tag/seq-20) ·
