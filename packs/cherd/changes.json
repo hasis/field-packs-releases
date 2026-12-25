@@ -1,12 +1,43 @@
 {
  "changes": [
   {
+   "version": 163,
+   "date": "2026-12-25",
+   "items": [
+    "Spice on django's and blues' dominant chords stays in your Scale: in F minor the five is C7(b9), not C13.",
+    "Lead's key guess and chord naming work when CHERD is a car in Chief of Staff.",
+    "Switching tapes no longer puts the last tape's chords on the tape you open."
+   ]
+  },
+  {
+   "version": 162,
+   "date": "2026-12-25",
+   "items": [
+    "pianoman: hold help and click the 3rd knob. The left keys play chords and the right keys play a lead that follows them.",
+    "Tape chords: record chords with pianoman's left hand and the tape remembers them. A lead you play later, on any synth, follows them.",
+    "Lead stays in the Scale you set and bends to the chord, so it clashes less. Hold a few keys and it names the chord. It also guesses the key you're playing in.",
+    "Tap help for the song sheet: all the chords on the tape, under the names of your markers.",
+    "Hold help on its own to see what it does.",
+    "The strum's speed can be set: hold the 2nd knob and turn it.",
+    "New comp patterns for gypsy jazz: pompe is redone from a real recording, lilt is a softer one.",
+    "The 4th click now locks the Key and Scale. CHERD's own arp is gone: use the ARP car in chief of staff.",
+    "Only Spice can be locked now, with help and the E key."
+   ]
+  },
+  {
    "version": 67,
    "date": "2026-12-09",
    "items": [
     "With chief of staff: hold help and press a left key to lock a flavor from a train's page too.",
     "The NEXT row of chords shows on the page a train opened.",
     "In a train, Flow takes its colour from the chord before, as it does on CHERD's own page."
+   ]
+  },
+  {
+   "version": 57,
+   "date": "2026-11-26",
+   "items": [
+    "The LOCK word no longer covers the note view: it shows beside it while a flavor is locked."
    ]
   }
  ]
