@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "version": 32,
+   "date": "2026-12-25",
+   "items": [
+    "Each synth slot keeps its own train on Faust's stock base too. After the update every slot starts with the train you had."
+   ]
+  },
+  {
    "version": 31,
    "date": "2026-12-19",
    "items": [

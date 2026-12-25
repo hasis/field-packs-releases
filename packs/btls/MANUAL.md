@@ -10,6 +10,8 @@ A sequencer of chance for the synth track. You do not play notes in: you say how
 
 Choose **BTLS** in the sequencer list. Press the sequencer key for its page.
 
+Each synth slot keeps its own pattern: change the slot and the pattern changes with it.
+
 ## Play
 
 Hold a key. BTLS plays from step 1 and the notes are counted from that key. Another key moves the root. Let go of the last key and it stops.

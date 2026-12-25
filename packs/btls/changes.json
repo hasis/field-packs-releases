@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "version": 26,
+   "date": "2026-12-25",
+   "items": [
+    "Each synth slot keeps its own pattern on Faust's stock base too. After the update every slot starts with the pattern you had."
+   ]
+  },
+  {
    "version": 25,
    "date": "2026-12-24",
    "items": [

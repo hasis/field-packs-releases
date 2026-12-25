@@ -14,6 +14,8 @@ If you had seqtrain 22 or older chosen, choose it once again after the update: t
 
 The pack's file is `chief of staff.pack`. If your unit still has `seqtrain.pack` (version 25 or older), remove it when you install this one: your trains and presets stay.
 
+Each synth slot keeps its own train: change the slot and the train changes with it.
+
 ## The staff page
 
 A five-line staff runs across the page. Each knob has one car on it, a block in the knob's colour, from left to right.
