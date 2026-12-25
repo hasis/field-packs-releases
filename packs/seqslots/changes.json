@@ -1,0 +1,11 @@
+{
+ "changes": [
+  {
+   "version": 2,
+   "date": "2026-12-25",
+   "items": [
+    "First release: each synth slot remembers its own sequencer, one of the unit's own or a pack's."
+   ]
+  }
+ ]
+}
