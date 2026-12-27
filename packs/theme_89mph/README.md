@@ -1,6 +1,6 @@
 # theme_89mph
 
-A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **tape views 8**. Version 16. Needs themes (alone it loads and does nothing).
+A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **tape views 9**. Version 17. Needs themes (alone it loads and does nothing).
 
 | | |
 | --- | --- |
@@ -8,7 +8,7 @@ A look for [themes](../themes/README.md): **89MPH**, a car head unit. Part of **
 | ![A punch-in effect held on the PERFORM face](89mph-punch.png) | ![The mixer in 89MPH](89mph-mixer.png) |
 
 - **Tape screen:** a header of segment readouts (the section's name in big letters, bar.beat, the time M:SS:FF), lamps
-  (PLAY, LOOP, CUE), the tempo and the selected track; a status line with the tape's speed while it plays (`100%`) and where the tape goes next (`CUE CHORUS IN 2 BARS`,
+  (PLAY, LOOP, CUE), the tempo; a status line with the tape's speed while it plays (`100%`) and where the tape goes next (`CUE CHORUS IN 2 BARS`,
   `LOOP ...`, `STOP TO <section> <bar.beat>` where a second STOP takes it); TE's loop lights LOOP; dot-matrix lanes, the
   selected track as a framed plate, TE's selected clip lit and framed in white, muted tracks dashed.
 - **PERFORM face:** the parts as a list of the head unit's rows, the playing one framed with its bar cells filling, the

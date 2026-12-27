@@ -166,7 +166,7 @@ bank, copy the unit's old `.sqb` files to your computer first:** the new files r
 old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
 programming (no TE patterns); every slot is named by its style, never after a song or an artist.
 
-## tape views 8: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 9: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -219,8 +219,8 @@ screen back, remove themes.pack.
 **Copied tapes:** a copy of a tape has its MIDI notes, markers, song and punch settings. lanes' waveforms are not copied;
 they fill in again as the tape plays. A new tape starts empty.
 
-**Upgrading from tape views 7:** copy the new files over the ones you have (`theme_console.pack` has not changed). Tape
-chords on the tape screen need the CHERD 163 beta. Tested on open-field 0.58 (base 88).
+**Upgrading from tape views 8:** copy the new `themes.pack` and `theme_89mph.pack` over the ones you have; the other packs
+have not changed. Tape chords on the tape screen need the CHERD 163 beta. Tested on open-field 0.58 (base 88).
 
 ## Betas
 
@@ -238,9 +238,9 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
 - **BTLS 26**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-26-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/btls/MANUAL.md)
-- **Chief of Staff 32**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
+- **Chief of Staff 37**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
   arpeggio, or a split that sends each hand a different way.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-32-beta) ·
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-37-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
 - **CHERD 163**: chords from single keys, in your key and scale. pianoman puts chords on the left keys and a lead that
   follows them on the right, and the tape remembers the chords you record. It works with Chief of Staff.
@@ -249,6 +249,10 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
 - **seqslots 2**: each synth slot remembers its own sequencer, and it comes back when you switch slots.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/seqslots-2-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/seqslots/MANUAL.md)
+- **snap 9**: quantize while you record. Pick a grid with the 3rd knob's click on the tape screen, and the notes you play
+  wait for the next grid line. Works with CHERD and Chief of Staff 37.
+  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/snap-9-beta) ·
+  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/snap/MANUAL.md)
 - **seqbank 20**: banks of patterns for TE's PATTERN, ENDLESS and FINGER. `help` on a sequencer opens 8 genres of 16;
   turning loads one while it plays. Released in seq 20; a beta on the install page.
   [Release](https://github.com/hasis/field-packs-releases/releases/tag/seq-20) ·

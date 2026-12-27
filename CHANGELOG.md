@@ -1,5 +1,13 @@
 # Changelog
 
+## tape views 9, 2026-12-27
+
+`tape-views-9.zip`: **themes 42** and **theme_89mph 17**; the other packs are tape views 8's files. Built with open-field's
+stock tools (base 88).
+
+- 89MPH: the waveforms no longer flicker while the tape rolls ([#1](https://github.com/hasis/field-packs-releases/issues/1)).
+- 89MPH: the TRK box under the BPM is gone.
+
 ## tape views 8, 2026-12-25
 
 `tape-views-8.zip`: **lanes 126**, **markers 131**, **miditracks 76**, **perform 15**, **punch 10**, **themes 41**,
