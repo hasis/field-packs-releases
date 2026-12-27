@@ -146,3 +146,11 @@ The train shapes what the track plays back. The notes on tape stay as you record
 The trains and presets are text files in the pack's folder, `seqtrain`: `train.txt`, and `01.txt` to `16.txt` for the presets.
 
 > A train changes only the notes. Each car keeps its own settings, and CHERD's page stays CHERD's.
+
+## With snap
+
+With snap installed and its grid on (tape screen, press `grey`), what you play into the staff while the tape records waits for the next grid line, from the keys and over MIDI. What the cars play after that is their own timing. Not recording: you play as always.
+
+## With your tapes
+
+Each tape keeps its own trains. A new tape starts with none. A copy of a tape has the original's.
