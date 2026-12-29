@@ -152,19 +152,11 @@ The tap does not clash with Faust's sidechain (shift + mixer).
 
 ## seq 20: TE's sequencers, extended
 
-Two packs for TE's own sequencers, named after seqbank's version, and seqbank's six banks of patterns.
+A pack for TE's own sequencers.
 
 | Pack | What it does | Version |
 | --- | --- | --- |
 | [seqx](packs/seqx/README.md) | Probability, ratchet and note length for each note of TE's PATTERN sequencer, synth and drum: hold a note's key, turn the 2nd, 3rd or 4th knob. CHERD CHORDS (on at first): with CHERD a synth step becomes CHERD's chord. | 6 |
-| [seqbank](packs/seqbank/README.md) | Banks of patterns: HELP on PATTERN, ENDLESS or FINGER opens 8 genres of 16 patterns (FINGER: 9 groups, with JAZZ and an empty YOURS for your own); turning loads one as TE plays; save your own. | 20 |
-
-**The banks are files, not packs.** `seq-20.zip` holds them in its folder `seqbank/` (also in
-[packs/seqbank/banks](packs/seqbank/banks)). After seqbank has started once, the unit shows a folder `seqbank` in disk
-mode (drive mode: `user/pf/seqbank/`): copy the six `.sqb` files into it. **If you saved patterns of your own into a
-bank, copy the unit's old `.sqb` files to your computer first:** the new files replace them. seqbank 20 still reads the
-old banks; seqbank 19 cannot read the new FINGER banks, so update the pack too. The FINGER patterns are my own
-programming (no TE patterns); every slot is named by its style, never after a song or an artist.
 
 ## tape views 9: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
@@ -253,10 +245,6 @@ live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) br
   wait for the next grid line. Works with CHERD and Chief of Staff 37.
   [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/snap-9-beta) ·
   [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/snap/MANUAL.md)
-- **seqbank 20**: banks of patterns for TE's PATTERN, ENDLESS and FINGER. `help` on a sequencer opens 8 genres of 16;
-  turning loads one while it plays. Released in seq 20; a beta on the install page.
-  [Release](https://github.com/hasis/field-packs-releases/releases/tag/seq-20) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/seqbank/MANUAL.md)
 
 | SMPL | | |
 | --- | --- | --- |
