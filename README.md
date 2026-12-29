@@ -150,14 +150,6 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
-## seq 20: TE's sequencers, extended
-
-A pack for TE's own sequencers.
-
-| Pack | What it does | Version |
-| --- | --- | --- |
-| [seqx](packs/seqx/README.md) | Probability, ratchet and note length for each note of TE's PATTERN sequencer, synth and drum: hold a note's key, turn the 2nd, 3rd or 4th knob. CHERD CHORDS (on at first): with CHERD a synth step becomes CHERD's chord. | 6 |
-
 ## tape views 9: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
@@ -168,7 +160,7 @@ Packs for the **tape screen**. Take the ones for what you want:
 | Markers: set, name, cue, jump, loop the parts of a song | `markers.pack` |
 | + the PERFORM face (a set list, a song arranger) and punch-in effects | + `perform.pack`, `punch.pack` |
 | + a look for the tape screen, the PERFORM face and the mixer | + `themes.pack` and **one** look (`theme_89mph.pack` or `theme_console.pack`) |
-| MIDI tracks on the tape | `miditracks.pack` (its insert browser needs `seqbank.pack` 20, in the seq 20 release) |
+| MIDI tracks on the tape | `miditracks.pack` |
 
 | 89MPH | CONSOLE | No look (lanes and markers on TE's screen) |
 | --- | --- | --- |
@@ -278,7 +270,7 @@ Screens captured on an OP-1 Field.
    [`packs/`](packs) here.
 3. Put the unit into disk mode and copy the `.pack` files into the unit's folder **`packs`** (in the bootloader's drive
    mode: `user/pk`). Take only the ones you want.
-4. Leave disk mode and switch the unit off and on. (seq 20's banks: see its section above.)
+4. Leave disk mode and switch the unit off and on.
 
 Or, once the packs are listed there, tick them on Faust's install page ([catalog.json](catalog.json) holds the entries).
 **If something goes wrong:** hold **HELP** while you switch the unit on and no pack loads; then delete the file that

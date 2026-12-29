@@ -98,7 +98,7 @@ Seen on my unit (the same code, built with my base's tools): the page opens, its
 Upgrade: copy `miditracks.pack` over the old one. Going back to miditracks 56 or older resets the settings of a MIDI
 track that has a TO TRACK, its mute included.
 
-## seq 20, 2026-12-13
+## seq 20, 2026-12-13 (withdrawn 2026-12-29)
 
 The first seq release, `seq-20.zip`, named after seqbank's version: **seqx 6** and **seqbank 20**, with seqbank's six
 banks (`seqbank/*.sqb`, copied into the unit's folder `seqbank`, drive mode `user/pf/seqbank/`). Built with

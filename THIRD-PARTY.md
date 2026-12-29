@@ -31,7 +31,7 @@ open-field PRs #56 / #55, pending; on a base without them those asks are left as
 
 **Whose work this is.** Every pack here was written by hasis: the effects (the wagons BOOST, GATE, FREEZE,
 TAPE, JUNEAUX and ROTARY, BEIGNET, TUNE's page and harmonies), the engines (lilith, the clarinet, boarder), CHERD,
-recstart, seqx and seqbank (and the patterns in seqbank's banks, written for it; no copied melodies), the tape views (lanes, themes and its looks 89MPH and CONSOLE, perform, punch, markers, miditracks;
+recstart, seqbank (and the patterns in seqbank's banks, written for it; no copied melodies), the tape views (lanes, themes and its looks 89MPH and CONSOLE, perform, punch, markers, miditracks;
 the punch-in effects and the looks' art are our own, no code taken from any effect, DJ mixer or console), vu and its
 looks (the characters BELLA and ANDY, the looks' art and the old desktop players' looks are our own riffs: no names,
 logos, skins or assets of theirs). lilith, Oberon and

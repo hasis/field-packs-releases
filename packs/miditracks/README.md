@@ -1,8 +1,8 @@
 # miditracks
 
 Any tape track can be a MIDI track: record notes against the tape and play them to the synth, the drum or MIDI out.
-Part of **tape views 9**. Version 76. Needs nothing else. Works with seqbank 20 (the insert browser; from the seq 20 release), themes (notes
-drawn in the lanes), [punch](../punch/README.md) (PUNCH lanes), seqx (note lengths in EDIT), cherd. Any track 1-4 can
+Part of **tape views 9**. Version 76. Needs nothing else. Works with seqbank 20 (the insert browser), themes (notes
+drawn in the lanes), [punch](../punch/README.md) (PUNCH lanes), cherd. Any track 1-4 can
 be a MIDI track without 8 tracks; 8 tracks adds tracks 5-8 (with our 8 tracks 13 / 14 they follow the mixer's mutes).
 Without lanes it draws its notes itself; without punch a PUNCH track is silent.
 

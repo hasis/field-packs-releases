@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.6** (wagons 24 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **seq 20** (seqx 6, seqbank 20 and its banks; named after seqbank's version) is section 8; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.6** (wagons 24 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -34,7 +34,6 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | shift + T1 | engine list: boarder | boarder |
 | 1st..4th turn (+ shift) on boarder | LOW, MID, HIGH, PERC (CLICK, VIB, DRIVE, LEAK / MODE); in a combo mode the 4th is TONE | boarder |
 | HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
-| PATTERN: hold a note's key + 2nd / 3rd / 4th turn | probability / ratchet / length of that note | seqx |
 
 ### Tape screen (tape views 5)
 | Gesture | Does | Pack |
@@ -308,57 +307,6 @@ The base keeps them; no files of its own.
 
 ---
 
-## 8. seq: TE's sequencers, extended (seqx, seqbank)
-
-### 8.1 seqx: probability, ratchet and length on PATTERN (seqx.pack)
-
-On the **PATTERN** screen (synth or drum), put TE's cursor on a step (**1st turn**), hold the key of a note on that
-step, and turn:
-
-| Knob | Does |
-|---|---|
-| 2nd turn | **probability**: 100, 75, 50, 25 % (the note plays that often) |
-| 3rd turn | **ratchet**: 1 to 4 hits in the step |
-| 4th turn | **length**: 1 to 16 steps (TE's own notes are one step) |
-
-Hold several keys and one turn changes all their notes on the step (a chord). With no key held, or no note of the held
-key on the step, the knobs are TE's. Turn back to 100 %, X1, 1 to take the extras off; TE's erase (shift + key) takes
-the note and its extras.
-
-While a key is held a lane under TE's grid shows that key's 16 steps large (bars = hits, fill = chance, a line = how
-long it sounds), the grid's dots are cut to their chance with a tick per hit, and the top band names the knobs: STEP
-and key, PROB, RATCHET, LENGTH. The extras are saved in `user/pf/seqx/seqx.bin` and follow their pattern.
-
-**CHERD CHORDS (seqx 5+, with cherd 51 or later; in seq 20 with seqx 6).** settings > PACKS > seqx > **CHERD CHORDS**
-(seqx 5: off at first; seqx 6: on at first whenever CHERD is installed, and a choice you made stays). With it on, a synth note you enter on a PATTERN step becomes CHERD's chord on that root (CHERD's Key,
-Scale, Flow, Spread and LOCKs as set), its other notes written into the step's own cells, so TE shows, plays and saves
-them and seqbank keeps them. One chord a step; erase the root (shift + key) and the notes it brought go too. CHERD's
-HELP + 3rd click (chapter 2, Chains; internal CHERD builds only) also needs seqx 5: it writes a chain as the synth PATTERN.
-
-### 8.2 seqbank: banks of patterns (seqbank.pack)
-
-On the **PATTERN**, **ENDLESS** or **FINGER** screen, **HELP** opens the bank. TE's help does not show there.
-
-1. A list of 8 genres (FINGER: 9 groups, the 8th JAZZ, the 9th YOURS: 16 empty slots for your own). **1st turn** picks one; **1st click** enters it.
-2. 16 slots. **1st turn** loads the slot under the cursor at once, so you hear it if TE is playing. An empty slot brings
-   back your pattern from before.
-3. **1st click** keeps what is loaded and closes. **HELP** goes back to the genres and restores your pattern; **HELP**
-   again on the genre list closes the bank.
-4. **shift + 1st click** saves your pattern from before into the slot. An empty slot saves at once ("mine NN"). A full
-   slot says "again to replace" and needs a second shift + click ("saved").
-
-A mode key, or anything else that closes the page, brings your old pattern back. It reopens on the last genre and slot.
-With CHERD installed, a synth pattern lands in CHERD's key; with seqx, a slot's extras come back with it.
-
-**The banks:** six files (PATTERN, ENDLESS, FINGER, each synth and drum), 128 slots each (FINGER 144), shared by every
-project. They are files, not packs: the zip's folder `seqbank/` holds them; copy them into the unit's folder `seqbank`
-(it shows in disk mode once seqbank has started; drive mode: `user/pf/seqbank/`). The new files replace the old ones:
-if you saved patterns of your own into a bank, copy the unit's `.sqb` files to your computer first. Without them each
-bank starts empty and fills with what you save. The FINGER banks are my own patterns in TE's play mode JOIN (TE's
-factory value), every key 4, 8, 16 or 32 steps; seqbank 19 cannot read them (update the pack).
-
----
-
 ## 9. vu: visualizers on the mixer (vu.pack and its looks)
 
 vu paints the **master mix** (after the master effect, summed) on TE's mixer levels page. `vu.pack` is the host; each
@@ -503,7 +451,7 @@ effects go to the speaker and outputs, not to a tape recording. While EDIT is op
 
 - **shift + 4th click:** the selected track AUDIO <-> MIDI (`T2 CH1 SYNTH`).
 - **REC held** on a MIDI track, play keys or MIDI in: notes are recorded. Without REC you only audition.
-- **shift + 1st click:** the insert browser (needs seqbank 20, seq 20: section 8.2): genres, slots, NOW / MIDI FILES. **3rd knob** =
+- **shift + 1st click:** the insert browser (needs seqbank): genres, slots, NOW / MIDI FILES. **3rd knob** =
   MIDI channel, **4th knob** = output: **MIDI** (out only), **SYNTH**, **DRUM**, **BOTH** (synth and MIDI out), **PUNCH**.
   A click on a slot inserts it (tape stopped). **shift + 2nd click:** the last pick again. Without seqbank: on a MIDI
   track shift + 1st / 2nd turn set channel / output.

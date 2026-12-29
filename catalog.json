@@ -63,30 +63,6 @@
     }
   },
   {
-    "id": "seqx",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "sequencing"
-    ],
-    "description": "seqx: probability, ratchet and note length for each note of TE's PATTERN sequencer, synth and drum: hold a note's key, turn a knob.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/seqx.pack",
-    "follow": "main",
-    "version": 6,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "seqx",
-        "place": "seqx"
-      }
-    ],
-    "picture": {
-      "path": "packs/seqx/picture.png"
-    }
-  },
-  {
     "id": "cherd",
     "author": "hasis",
     "status": "listed",
