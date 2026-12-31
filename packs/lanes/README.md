@@ -1,8 +1,8 @@
 # lanes
 
-Waveforms and a height zoom on the OP-1 Field's own tape screen, in TE's look. Part of **tape views 9**.
+Waveforms and a height zoom on the OP-1 Field's own tape screen, in TE's look. Part of **tape views 10**.
 
-Version 126, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs nothing else; works alone.
+Version 129, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs nothing else; works alone.
 
 ![TE's tape screen with lanes' waveforms in the clips (markers' flags above)](lanes-tape.png)
 

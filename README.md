@@ -94,7 +94,7 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
-## tape views 9: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 10: lanes, markers, PERFORM, punch-in effects, looks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -103,8 +103,7 @@ Packs for the **tape screen**. Take the ones for what you want:
 | TE's tape screen with waveforms, a height zoom and tall lanes | `lanes.pack` |
 | Markers: set, name, cue, jump, loop the parts of a song | `markers.pack` |
 | + the PERFORM face (a set list, a song arranger) and punch-in effects | + `perform.pack`, `punch.pack` |
-| + a look for the tape screen, the PERFORM face and the mixer | + `themes.pack` and **one** look (`theme_89mph.pack` or `theme_console.pack`) |
-| MIDI tracks on the tape | `miditracks.pack` |
+| + a look for the tape screen, the PERFORM face and the mixer | + `themes.pack` and `theme_89mph.pack` |
 
 | 89MPH | CONSOLE | No look (lanes and markers on TE's screen) |
 | --- | --- | --- |
@@ -114,14 +113,12 @@ Packs for the **tape screen**. Take the ones for what you want:
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 126 |
+| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 129 |
 | [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 131 |
 | [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 15 |
 | [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 10 |
-| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 41 |
-| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 16 |
-| [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 11 |
-| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 76 |
+| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 43 |
+| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 17 |
 
 Every pack works alone except perform (needs markers) and a look (needs themes); each one that is there adds to the
 others (flags and notes drawn in a look, effects on the face, PUNCH lanes, ...).
@@ -147,8 +144,8 @@ screen back, remove themes.pack.
 **Copied tapes:** a copy of a tape has its MIDI notes, markers, song and punch settings. lanes' waveforms are not copied;
 they fill in again as the tape plays. A new tape starts empty.
 
-**Upgrading from tape views 8:** copy the new `themes.pack` and `theme_89mph.pack` over the ones you have; the other packs
-have not changed. Tested on open-field 0.58 (base 88).
+**Upgrading from tape views 9:** copy the new `lanes.pack` and `themes.pack` over the ones you have; the other packs
+have not changed. MIDITRACKS and the CONSOLE look are retired and no longer in the zip. Tested on open-field 0.58 (base 88).
 
 ## Install
 

@@ -3,6 +3,16 @@
 **Withdrawn 2026-12-31:** CHERD, lilith, wagons (with BEIGNET), usage, seqbank and every beta (BTLS, Chief of Staff, seqslots, SMPL,
 snap, SPOOL, ZOHAR). The entries below keep their history; the files are no longer here.
 
+## tape views 10, 2026-12-31
+
+`tape-views-10.zip`: **lanes 129** and **themes 43**; the other packs are tape views 9's files. Built with open-field's
+stock tools (base 88).
+
+- Full tapes scroll smoothly. With eight tracks full of clips, 89MPH and TALL used to drop to half the frames while playing.
+- The screen no longer freezes for up to a second while drum samples load.
+- 89MPH and DECK: the thin strip of clip colour under the last track is gone.
+- MIDITRACKS and the CONSOLE look are retired and no longer in the zip.
+
 ## tape views 9, 2026-12-27
 
 `tape-views-9.zip`: **themes 42** and **theme_89mph 17**; the other packs are tape views 8's files. Built with open-field's
