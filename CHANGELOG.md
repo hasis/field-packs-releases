@@ -1,5 +1,204 @@
 # Changelog
 
+**Withdrawn 2026-12-31:** CHERD, lilith, wagons (with BEIGNET), usage, seqbank and every beta (BTLS, Chief of Staff, seqslots, SMPL,
+snap, SPOOL, ZOHAR). The entries below keep their history; the files are no longer here.
+
+## tape views 9, 2026-12-27
+
+`tape-views-9.zip`: **themes 42** and **theme_89mph 17**; the other packs are tape views 8's files. Built with open-field's
+stock tools (base 88).
+
+- 89MPH: the waveforms no longer flicker while the tape rolls ([#1](https://github.com/hasis/field-packs-releases/issues/1)).
+- 89MPH: the TRK box under the BPM is gone.
+
+## tape views 8, 2026-12-25
+
+`tape-views-8.zip`: **lanes 126**, **markers 131**, **miditracks 76**, **perform 15**, **punch 10**, **themes 41**,
+**theme_89mph 16** and theme_console 11 (not changed). Built with open-field's stock tools (base 88).
+
+- MIDI tracks take a count-in: shift + REC, then PLAY.
+- SPLIT cuts a MIDI clip, LIFT takes just that piece, and the cut shows.
+- A copied tape keeps its MIDI notes.
+- DECK shows the real tempo when the tape speed changes, by [@atticusmas](https://github.com/atticusmas).
+- PERFORM: the song is the tape's markers, each once. COPY, OUT and ADD are gone; SKIP leaves a part out.
+- Tape chords on the tape screen, with the CHERD 163 beta.
+
+## usage 13, 2026-12-24
+
+`usage-13.zip`: **usage 13**, built with open-field's stock tools. MINUTES now counts only the time sound or notes went
+through a pack. An open page no longer counts. The new minutes start from 0; the older counts stay in `usage.txt`.
+
+## usage 12, 2026-12-16
+
+The first usage release, `usage-12.zip`: **usage 12** (`usage.pack`), built with open-field's stock tools (the file my
+unit runs). A page in settings (PACKS > USAGE) lists the packs on the unit by the minutes you used them; HELP on the
+page shows what each column means. The counts are kept in the folder `usage` (`usage.txt`); nothing about the music is
+kept. On a base that exports `op1f_usage_of` (base 81 or later of my own base) the page also shows each pack's sound,
+screen and memory cost and sorts by it; on Faust's stock base it shows minutes and starts, and the foot says NEEDS BASE
+81+. Packs played only by hotkeys or tape hooks cannot be counted: their minutes show a dash, which means "not counted".
+
+## tape views 7, 2026-12-14
+
+`tape-views-7.zip`: **themes 36**, **lanes 117**, **markers 114** and **miditracks 58**; perform 11, punch 8, theme_89mph 14
+and theme_console 11 are tape views 6's files. Built with open-field's stock tools (base 65).
+
+- **89MPH cheaper while the tape plays** (themes 35, [#53](https://github.com/hasis/field-packs/issues/53)): the
+  header's time and bar.beat are drawn field by field, not as whole strips. On my unit 89MPH playing went from ~2.93 M
+  cycles a frame to ~2.08 M (themes' frame 6.0 ms to 5.2 ms). This works on any base.
+- **The busy rule** (lanes 117, markers 114, miditracks 58, themes 36, #53): the packs say when a flash is up (the
+  zoom's word, a marker's flash, miditracks' words, the record level), so a held screen never freezes it. Stopped, with
+  the hold, 89MPH costs 0.73 ms a frame on my unit. **The stopped hold and the busy call need a base with
+  `op1f_screen_hold` / `op1f_screen_busy`, which are not in Faust's base yet** (they will be offered upstream). On
+  today's bases the packs draw as before. A pack that never makes the call can leave its flash on the held screen for
+  up to ~2 s.
+
+Seen on my unit: all tape tests pass with these four packs. themes 36 and markers 114 are the unit's files byte for
+byte; lanes 117 and miditracks 58 are the same code as the unit's (built with my base's tools, which add one ask the
+stock base does not know).
+
+Upgrade: copy `lanes.pack`, `markers.pack`, `miditracks.pack` and `themes.pack` over the old ones.
+
+## tape views 6, 2026-12-14
+
+`tape-views-6.zip`: **lanes 116** and **themes 34**; markers 113, perform 11, punch 8, theme_89mph 14, theme_console 11
+and miditracks 57 are tape views 5.2's files. Built with open-field's stock tools (base 65).
+
+- **Tall lanes cheaper to draw** (lanes 116, [#53](https://github.com/hasis/field-packs/issues/53)): a column is drawn
+  only where it changes, the header's input meter is redrawn only when it moves, the SNAP word is found once. Emulator,
+  tall lanes, 8 tracks, a full tape: 2.15 M cycles a frame to 1.84 M. The picture is the same.
+- **No blank waveforms after an undo** (lanes 115, [#63](https://github.com/hasis/field-packs/issues/63)): on TE's own
+  tape view the waveforms no longer vanish for a moment after TE's UNDO popup.
+- **89MPH: the stopped screen held** (themes 34, #53): with the tape stopped and no key or knob touched for 2 s, themes
+  asks the base to leave TE's tape screen as it stands. On my unit (base 76h with the hold) 89MPH stopped went from
+  1.38 M cycles a frame to ~0.17 M. **This needs a base with `op1f_screen_hold`, which is not in Faust's base yet** (it
+  will be offered upstream). On today's bases themes 34 draws as themes 32 did.
+- **Fewer columns redrawn while the tape scrolls** (themes 34): the play-head is a layer over the kept picture, so a
+  scrolled frame draws fewer columns again. Emulator, full tape playing: themes' draw 1.43 M to 1.24 M a frame. The
+  frames are the same as themes 32's.
+
+Seen on my unit: all tape tests pass with lanes 116 and themes 34, the undo leaves no blank waveform. themes 34 is the
+unit's file byte for byte; lanes 116 is the same code as the unit's (built with my base's tools, which add one ask the
+stock base does not know).
+
+Upgrade: copy `lanes.pack` and `themes.pack` over the old ones.
+
+## tape views 5.2, 2026-12-13
+
+`tape-views-5.2.zip`: **miditracks 57**; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph 14 and
+theme_console 11 are tape views 5's files. Built with open-field's stock tools (base 65).
+
+- **The ROUTING page** (miditracks 57, [#42](https://github.com/hasis/field-packs/issues/42)): on the tape screen, a
+  MIDI track selected, hold the 4th knob pressed and press the 3rd. The page shows where the track goes (`T6 > SYNTH >
+  T7`) and a knob for each setting: 1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH: PUNCH is no longer
+  behind the insert browser), 3rd TO TRACK (off or an audio track, kept with the tape), 4th TRANSPOSE (as the 3rd
+  knob's hold; one TE undo takes a visit back). The 3rd knob's click is GO: the page closes and that track is
+  selected; the MIDI track plays on to the synth, so you hear it there and REC + PLAY records it onto that track. HELP,
+  T1-T4, the tape key or the same gesture close it. GO only selects the track: hearing or recording on another track
+  while the MIDI track stays selected is not built. The insert browser still sets channel and output too.
+
+Seen on my unit (the same code, built with my base's tools): the page opens, its knobs and GO work.
+
+Upgrade: copy `miditracks.pack` over the old one. Going back to miditracks 56 or older resets the settings of a MIDI
+track that has a TO TRACK, its mute included.
+
+## seq 20, 2026-12-13 (withdrawn 2026-12-29)
+
+The first seq release, `seq-20.zip`, named after seqbank's version: **seqx 6** and **seqbank 20**, with seqbank's six
+banks (`seqbank/*.sqb`, copied into the unit's folder `seqbank`, drive mode `user/pf/seqbank/`). Built with
+open-field's stock tools; both packs are the files my unit runs.
+
+- **seqx 6** (`seqx.pack`): probability (100 / 75 / 50 / 25 %), ratchet (1 to 4 hits) and note length (1 to 16 steps)
+  for each note of TE's PATTERN sequencer, synth and drum. Hold a note's key on the cursor's step and turn the 2nd, 3rd
+  or 4th knob; a lane under TE's grid shows the key's steps. Saved in `user/pf/seqx/seqx.bin`. **CHERD CHORDS**
+  (settings > packs > seqx, **on** at first): with CHERD a synth step plays CHERD's chord, and CHERD's chain can become
+  the PATTERN.
+- **seqbank 20** (`seqbank.pack`): HELP on PATTERN, ENDLESS or FINGER opens a bank of 8 genres of 16 patterns; turning
+  loads a slot as TE plays, click keeps it, shift + click saves yours. FINGER has 9 groups: 7 genres, **JAZZ** (ride,
+  brushes, waltz, la pompe, bebop, bossa, samba ...) and **YOURS** (16 empty slots for your own). New FINGER banks:
+  my own patterns, TE's play mode JOIN (its factory value), every key 4 / 8 / 16 / 32 steps with the downbeat on step
+  1. The bank file's version 2 names its groups; seqbank 20 reads the old version 1 banks too, seqbank 19 refuses the
+  new FINGER banks (update the pack). Synth patterns land in CHERD's key; seqx's extras come back with a slot. No slot
+  names a song, an artist, a person or a label.
+
+If you saved patterns of your own into a bank, copy the unit's `.sqb` files to your computer before you copy the new
+banks over them.
+
+## tape views 5.1, 2026-12-12
+
+`tape-views-5.1.zip`: **miditracks 56**, a hotfix; lanes 114, markers 113, themes 32, perform 11, punch 8, theme_89mph
+14 and theme_console 11 are tape views 5's files. Built with open-field's stock tools (base 65).
+
+- **MIDI tracks on the stock base** (miditracks 56): miditracks 55 asked the base for its working memory as the 4th
+  of its asks, but the stock tools leave one ask out (files per tape), so there the memory is the 3rd and the pack never
+  had it: no MIDI tracks, and shift + the 4th click did nothing. It now finds the memory by its kind. Reported by
+  [@dzwerg](https://github.com/dzwerg) in [open-field#279](https://github.com/LaP0573/open-field/issues/279).
+
+Seen on a unit: miditracks 55 from tape views 5 makes no MIDI track; this file, the same unit, does.
+
+Upgrade: copy `miditracks.pack` over the old one.
+
+## tape views 5, 2026-12-11
+
+`tape-views-5.zip`: **lanes 114**, **markers 113**, **themes 32**; perform 11, punch 8, theme_89mph 14, theme_console 11
+and miditracks 55 are tape views 4's files. All built with open-field's stock tools (base 65); markers 113 and themes
+32 are byte for byte the files on my unit. Since tape views 4:
+
+- **Tape automation's level page in the looks** (themes 32): with Faust's tape automation 13, holding TAPE on the
+  tape screen shows its level page drawn in 89MPH or CONSOLE, under the look's own header.
+- **Nothing painted over tape automation's page** (lanes 114, markers 112): lanes' waveforms and markers' flags step
+  aside while the page is up.
+- **A hold inside a longer loop** (markers 113): when the loop playing spans several sections, holding one of them
+  loops that section. Before, it said UNLOOP and the tape ran on.
+
+Seen on a unit: themes 32's page (the tape automation play test), markers 113's hold inside a longer loop (it cues the
+section, lands and loops it), lanes 114 and markers 113 running in my set.
+
+Upgrade: copy `lanes.pack`, `markers.pack` and `themes.pack` over the old ones.
+
+## fx 1.6, 2026-12-11
+
+`fx-1.6.zip`: **wagons 24** and TUNE 30 (fx 1.5.1's file). Both built with open-field's stock tools (base 65); wagons 24
+is byte for byte the file on my unit. wagons 24's pages are by [@atticusmas](https://github.com/atticusmas):
+
+- **TE's effect-page layout:** each effect's picture in the middle, the four values in the corners in the knobs'
+  colours (blue, ochre, grey, orange), numbers 0 to 99 in TE's letters; BOOST's MIX is TE's ten-bar column.
+- **Switched off**, the page dims under TE's own FX OFF, as TE's effects do.
+- **BEIGNET's presets list** looks like TE's effect list; the second click on a preset asks `replace?`.
+- **Knobs that pick a setting move one setting a detent:** JUNEAUX's MODE, GATE's PATTERN, FREEZE's PITCH (a semitone)
+  and FOLLOW, ROTARY's SPEED. FREEZE's FOLLOW took 24 to 51 detents to flip before.
+- **The sound is wagons 23's**, and the pages take less time to draw.
+
+Upgrade: copy the new `wagons.pack` over the old one.
+
+## tape views 4, 2026-12-10
+
+`tape-views-4.zip`: lanes 113 (tape views 3's), **markers 111**, **perform 11**, punch 8 (tape views 2's),
+**themes 31** with **theme_89mph 14** and theme_console 11 (tape views 3's), **miditracks 55**. All built with
+open-field's stock tools (base 65). Beside the zip, **vu 39** as one file, `packs/vu.pack` (its looks are unchanged).
+Since tape views 3:
+
+- **Markers at the play-head in FREE tempo** (markers 111): with the tape's tempo mode FREE, HELP + a key puts the
+  marker exactly where the play-head is. In the synced modes it snaps to the beat as before. Tapes marked by either
+  version open in the other.
+- **The record level on the looks** (themes 29 and 30): the level set with the orange knob on the tape screen shows
+  as an orange cap on the input meter in 89MPH and CONSOLE, and as a number (0 to 100) while the knob turns and for a
+  moment after.
+- **89MPH reads better** (theme_89mph 14): clips outside the section that is playing were faint green dots; they are
+  about two thirds brighter. The orange section and the selected clip are as before.
+- **TAPE held belongs to tape automation** (themes 31, perform 11, miditracks 55): with Faust's tape automation
+  installed, holding TAPE leaves the screen to its level page and the 4th knob's click to it; these packs stop
+  painting and stop taking that click while TAPE is down.
+- **VU gets its audio beside fx train and punch** (themes 31, vu 39): the two packs' sound stages declare 10,000
+  cycles each (20,000 and 24,000 before; they use about 8,500 at most). On a stock base that is the difference between
+  VU showing NO AUDIO TAP and VU working when fx train and punch are installed too. vu 39 also holds vu 38's EQ turns
+  recorded and played with a PUNCH track.
+
+Seen on a unit: themes 30's cap and number, theme_89mph 14, themes 31 and vu 39 with the tape playing (no block over
+the new figures), TAPE held with tape automation. Not seen on a unit: markers 111 in FREE tempo (the emulator and
+computer tests).
+
+Upgrade: copy the new files over the old ones.
+
 ## tape views 3, 2026-12-09
 
 `tape-views-3.zip`: **lanes 113**, **markers 110**, **perform 10**, punch 8 (tape views 2's), **themes 28** with

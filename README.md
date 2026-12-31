@@ -1,48 +1,16 @@
 # field-packs releases
 
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
-hasis. This repository holds the released pack files only (no sources). Six releases:
+hasis. This repository holds the released pack files only (no sources).
 
-## fx 1.5.1: effect packs
+**[The interactive guide](https://hasis.github.io/field-packs-releases/)**: every pack's gestures, step by step on a drawing of the Field, with the unit's own screen at each step.
 
-| Pack | What it does | Version |
-| --- | --- | --- |
-| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 23 |
-| [TUNE](packs/tune/README.md) (`tune.pack`) | Pitch correction on the live input (shift + HELP) with harmonies, and a TUNE effect. | 30 |
+## TUNE 30: pitch correction
 
-**Upgrading from fx 1.5: copy the new `tune.pack` over the old one.** TUNE 30 fixes MONITOR, which switched the input the wrong way (a live input went off, an off input stayed off).
+[TUNE](packs/tune/README.md) (`tune.pack`, version 30): pitch correction on the live input (shift + HELP) with harmonies, and a
+TUNE effect in TE's effect lists. Take the file from [`packs/`](packs); it came out with fx 1.5.1.
 
-**Upgrading from fx 1.4: copy the new `wagons.pack` over the old one.** wagons 23: BEIGNET at under half the cycles and GATE at a quarter, the same sound bit for bit; BOOST's budget 36,000 cycles; the effect pages are made when first shown (a faster start, less memory); BEIGNET's blank page fixed. TUNE 29 is fx 1.3's file.
-
-**snowtrain is retired** (December 2026; the fx 1.4 zip still holds snowtrain 24, fx 1.5 has none): delete `snowtrain.pack` from the unit. The effects ride Faust's fx train (the wagons pack's effects on its wagons) and the T3 effect list of each sound and the master.
-
-Upgrading from fx 1.2: copy `wagons.pack` and delete `beignet.pack` (BEIGNET now lives in wagons; saved sounds and presets keep working).
-
-GATE, FREEZE and TUNE follow CHERD's chord when CHERD is installed.
-
-| BEIGNET (in wagons) | TUNE |
-| --- | --- |
-| ![BEIGNET on the master](docs/screens/beignet.png) | ![TUNE](docs/screens/tune.png) |
-| ![BEIGNET's presets](docs/screens/beignet-presets.png) | |
-
-| wagons | |
-| --- | --- |
-| ![GATE](docs/screens/gate.png) | ![TAPE](docs/screens/tape.png) |
-| ![JUNEAUX](docs/screens/juneaux.png) | |
-
-Screens captured on an OP-1 Field.
-
-## CHERD 57: the chord sequencer
-
-[CHERD](packs/cherd/README.md) (`cherd.pack`, version 57; CHERD 37 was the release before): chords from one key, a
-sequencer in the synth's sequencer list, with flavors, strum, comp, arp and a FEEL page. New since 37: **NEXT** (under
-the chord's name, the likeliest next chords, by name, ranked on the key picture), fakebook spelling, and **LOCK** (HELP
-held + a flavor key locks that flavor onto every chord). Chains are not in this release (coming in a later one). **[The CHERD manual](packs/cherd/MANUAL.md)**; a one-page
-[quick start](docs/CHERD-quickstart.pdf). The chord font (Field Sans) is inside the pack: nothing else to copy.
-
-| | |
-| --- | --- |
-| ![CHERD](docs/screens/cherd.png) | ![CHERD, another flavor](docs/screens/cherd2.png) |
+![TUNE](docs/screens/tune.png)
 
 ## recstart 15: sound starts the recording
 
@@ -55,21 +23,20 @@ on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quic
 first key or the first sound starts the take; and a take the sound starts waits until shift is let go, so it never
 records backward. Upgrading from recstart 13: copy the new `recstart.pack` over the old one.
 
-## engines 3: lilith, the clarinet and boarder, synth engines
+## engines 3: the clarinet and boarder, synth engines
 
-Three engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
+Two engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
 open-field's engine interface, so TE's T3 effect and fx train apply to them directly, as to TE's own engines.
-TE's velocity sets lilith's loudness; TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
+TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
 
 **New in engines 3** (`engines-3.zip`): the **clarinet** plays every note at one level and as loud as TE's own engines,
 with a new face and TE's knob row; **boarder**'s bend (shift + arrow) no longer clicks, it is 7.5 dB louder and costs
-about a third less, with a new face and the same knob row. lilith is engines 2's file.
+about a third less, with a new face and the same knob row.
 **Upgrading from engines 2: copy the new `clarinet.pack` and `boarder.pack` over the old ones.** They need base 37 or
 later (open-field 0.19): an older base leaves them out.
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lilith](packs/lilith/README.md) | A mono virtual-analog bass engine: two oscillators into a Moog-style ladder filter with its own decay envelope, an animated face, ten sounds. [Manual](packs/lilith/MANUAL.md), [quick start](docs/lilith-quickstart.pdf). | 16 |
 | [clarinet](packs/clarinet/README.md) | A clarinet: a physical model of the reed and the bore, not samples, an animated face, five sounds. One voice; long notes breathe, slurs change holes. [Manual](packs/clarinet/MANUAL.md), [quick start](docs/clarinet-quickstart.pdf). | 23 |
 | [boarder](packs/boarder/README.md) | An organ, six voices: tonewheels (nine drawbars, percussion, key click, scanner vibrato and chorus, a driven preamp) and two combo-organ modes; twenty sounds and a pianist on T1. Made for the ROTARY wagon. [Manual](packs/boarder/MANUAL.md), [quick start](docs/boarder-quickstart.pdf). | 33 |
 
@@ -77,13 +44,13 @@ The engines sit at TE's own engine level; the clarinet's and boarder's sounds ha
 version wrote into `user/synth_presets/<engine>/` stay as they were: delete that folder before you restart to get these.
 **synthbus is no longer needed:** if `synthbus.pack` is on your unit, delete it.
 
-| lilith | clarinet | boarder |
-| --- | --- | --- |
-| ![lilith's face](docs/screenshots/lilith-face.png) | ![the clarinet's face](docs/screenshots/clarinet-face.png) | ![boarder's face](docs/screenshots/boarder-face-chord.png) |
+| clarinet | boarder |
+| --- | --- |
+| ![the clarinet's face](docs/screenshots/clarinet-face.png) | ![boarder's face](docs/screenshots/boarder-face-chord.png) |
 
 ## vu 36: visualizers on the mixer
 
-[vu](packs/vu/README.md) (`vu.pack`, version 36) paints the master mix (after the master effect) on TE's mixer levels
+[vu](packs/vu/README.md) (`vu.pack`, version 39) paints the master mix (after the master effect) on TE's mixer levels
 page. **HELP** on the levels page opens a picker of the looks installed (1st knob moves, click picks, HELP closes); a tap
 of the mixer key (let go within 0.3 s) turns the picked look on / off (OFF = TE's own mixer). On a look the 1st to 4th knobs turn TE's master EQ
 (LOW, MID, HIGH, ALL). With punch 3+ and **punch keys** on, the white keys hold punch's effects on a look (the effect's
@@ -127,7 +94,7 @@ other bases those two rows don't show, HELP's picker picks the look and CLASSIC 
 The looks are vu 34's (the same files); upgrading from vu 34: copy the new `vu.pack` over the old one.
 The tap does not clash with Faust's sidechain (shift + mixer).
 
-## tape views 3: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
+## tape views 9: lanes, markers, PERFORM, punch-in effects, looks, MIDI tracks
 
 Packs for the **tape screen**. Take the ones for what you want:
 
@@ -137,18 +104,24 @@ Packs for the **tape screen**. Take the ones for what you want:
 | Markers: set, name, cue, jump, loop the parts of a song | `markers.pack` |
 | + the PERFORM face (a set list, a song arranger) and punch-in effects | + `perform.pack`, `punch.pack` |
 | + a look for the tape screen, the PERFORM face and the mixer | + `themes.pack` and **one** look (`theme_89mph.pack` or `theme_console.pack`) |
-| MIDI tracks on the tape | `miditracks.pack` (its insert browser needs `seqbank.pack` 20, in the seq 20 release) |
+| MIDI tracks on the tape | `miditracks.pack` |
+
+| 89MPH | CONSOLE | No look (lanes and markers on TE's screen) |
+| --- | --- | --- |
+| ![The tape screen in 89MPH: segment readouts, markers' flags, dot-matrix lanes](docs/screens/tape-views/89mph-tape.png) | ![The tape screen in CONSOLE: an elbow header, pill lanes with waveforms](docs/screens/tape-views/console-tape.png) | ![TE's tape screen with lanes' waveforms and markers' flags](docs/screens/tape-views/off-tape.png) |
+| ![The PERFORM face in 89MPH: the markers as a set list](docs/screens/tape-views/89mph-perform.png) | ![The PERFORM face in CONSOLE](docs/screens/tape-views/console-perform.png) | ![A punch-in effect (VERB) held on the PERFORM face, its four knobs shown](docs/screens/tape-views/89mph-punch.png) |
+| ![The mixer in 89MPH](docs/screens/tape-views/89mph-mixer.png) | ![The mixer in CONSOLE](docs/screens/tape-views/console-mixer.png) | |
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 106 |
-| [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 99 |
-| [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 6 |
-| [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 8 |
-| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 20 |
-| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 9 |
-| [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 9 |
-| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes. Needs nothing else. | 54 |
+| [lanes](packs/lanes/README.md) | Waveforms in TE's clip bars; HELP + 4th turn: 8 / 4 / 2 / 1 tracks; **tall lanes** (settings, off at first): tall lanes on TE's own tape screen, TE's loop sign, speed and input meter top right (not with a theme on the tape screen; with markers its flags hang above the moved ruler). A cut between two touching clips shows. | 126 |
+| [markers](packs/markers/README.md) | Up to 16 markers a tape: set, name, cue, jump, loop, move a section; a smooth time zoom, 0.25 to 32 bars. Needs nothing else. | 131 |
+| [perform](packs/perform/README.md) | The 4th knob's click: PERFORM, the markers as a set list; the song arranger and its EDIT. **Needs markers.** | 15 |
+| [punch](packs/punch/README.md) | 14 punch-in effects held on the white keys on the PERFORM face; each lets go over its own RELEASE time. | 10 |
+| [themes](packs/themes/README.md) | Draws the tape screen, the PERFORM face and the mixer in a look. **Needs a look.** | 41 |
+| [theme_89mph](packs/theme_89mph/README.md) | The look 89MPH: a car head unit's segment readouts and dot-matrix lanes; the mixer too. Needs themes. | 16 |
+| [theme_console](packs/theme_console/README.md) | The look CONSOLE: an elbow header and pill lanes. Needs themes. | 11 |
+| [miditracks](packs/miditracks/README.md) | Any tape track can be a MIDI track: record notes, play them to the synth, the drum, MIDI out; PUNCH lanes, a ROUTING page. Needs nothing else. | 76 |
 
 Every pack works alone except perform (needs markers) and a look (needs themes); each one that is there adds to the
 others (flags and notes drawn in a look, effects on the face, PUNCH lanes, ...).
@@ -171,14 +144,11 @@ base 54, with and without 8 tracks):
 older) there is no theme setting: the look is **on whenever it is installed**. Install **one** look there; to get TE's
 screen back, remove themes.pack.
 
-**Files kept per tape don't follow TE's tape copy and delete** on any base (open-field pull request #55, files per
-tape, was closed). The base doesn't copy or remove lanes' waveforms (`user/pf/lanes/`; a copy's waveform fills in again
-as it plays) or `user/pf/miditracks/tape<N>.mtk`. miditracks catches a copy itself once the original tape has been
-loaded with it installed (a tape copied before that starts empty); a deleted tape's file stays until a new tape takes
-its number. markers, perform and punch keep their data inside the tape: they follow copies on any base.
+**Copied tapes:** a copy of a tape has its MIDI notes, markers, song and punch settings. lanes' waveforms are not copied;
+they fill in again as the tape plays. A new tape starts empty.
 
-**Upgrading from tape views 1:** copy the new files over the old ones (perform 6 is the same file). punch's knob values
-kept with a tape carry over.
+**Upgrading from tape views 8:** copy the new `themes.pack` and `theme_89mph.pack` over the ones you have; the other packs
+have not changed. Tested on open-field 0.58 (base 88).
 
 ## Install
 
@@ -207,4 +177,4 @@ write the files on your unit: take packs only from people you trust.**
 ## Licence
 
 MIT, [LICENSE](LICENSE), 2026 hasis. Third-party parts keep their own licences: [THIRD-PARTY.md](THIRD-PARTY.md)
-(Field Sans inside cherd.pack, OFL: [OFL.txt](OFL.txt); the clarinet's and boarder's published sources). Not affiliated with Moog Music: "Moog-style" names a filter style only. History: [CHANGELOG.md](CHANGELOG.md).
+(the clarinet's and boarder's published sources). History: [CHANGELOG.md](CHANGELOG.md).

@@ -1,0 +1,1716 @@
+{
+  "packs": [
+    {
+      "id": "miditracks",
+      "name": "miditracks",
+      "version": 57,
+      "line": "Any tape track can be a MIDI track: record notes against the tape, play them to the synth, the drum or MIDI out.",
+      "gestures": [
+        {
+          "title": "Make a track MIDI",
+          "does": "The selected track AUDIO <-> MIDI.",
+          "steps": [
+            {
+              "say": "On the tape screen, pick a track",
+              "press": [
+                "tape",
+                "t3"
+              ],
+              "shot": "img/mt-t3.png"
+            },
+            {
+              "say": "Hold shift, click the 4th knob: the flash names it (T3 CH3 MIDI)",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "shot": "img/mt-t3-midi.png",
+              "why": "MIDI is the notes (which key, how hard, when), not the sound, so you can still change the instrument after recording. A MIDI track keeps such notes against the tape instead of audio and plays them to the synth, the drum or MIDI out. Any track 1-4 can be one; 8 tracks adds 5-8."
+            }
+          ]
+        },
+        {
+          "title": "Record notes",
+          "does": "REC held on a MIDI track records: play keys or send MIDI in. Playing without REC only auditions.",
+          "steps": [
+            {
+              "say": "Pick the MIDI track",
+              "press": [
+                "t3"
+              ],
+              "shot": "img/miditracks-record-notes-0.png"
+            },
+            {
+              "say": "Hold REC, play keys",
+              "hold": [
+                "rec"
+              ],
+              "press": [
+                "c4",
+                "e4",
+                "g4"
+              ],
+              "shot": "img/miditracks-record-notes-1.png"
+            }
+          ]
+        },
+        {
+          "title": "ROUTING page",
+          "does": "The ROUTING page of the selected MIDI track: channel, output, to track, section (a transpose).",
+          "steps": [
+            {
+              "say": "Hold the 4th knob, click the 3rd",
+              "hold": [
+                "k4"
+              ],
+              "press": [
+                "k3"
+              ],
+              "shot": "img/mt-routing.png",
+              "why": "The page shows where the track goes (e.g. T6 > SYNTH > T7), with a knob for each setting."
+            },
+            {
+              "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th SECTION",
+              "turn": [
+                "k1+",
+                "k2+",
+                "k3+",
+                "k4+"
+              ],
+              "shot": "img/mt-routing-set.png",
+              "why": "CHANNEL: the MIDI channel. OUTPUT: where the notes play: MIDI out, the synth, the drum, BOTH, or PUNCH (the notes hold punch's effects). TO TRACK: the audio track GO selects, kept with the tape. SECTION: transposes the loop, as the 3rd knob's hold does (shift: semitones)."
+            },
+            {
+              "say": "With a TO TRACK set, the 3rd click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there",
+              "press": [
+                "k3"
+              ],
+              "shot": "img/mt-routing-go.png",
+              "why": "To put a MIDI part onto an audio track: you hear it on the synth, and REC + PLAY records it there. GO only selects the track."
+            },
+            {
+              "say": "HELP, T1-T4, the tape key or the same gesture close it",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Insert browser",
+          "does": "Genres, slots, NOW / MIDI FILES (needs seqbank, which is no longer offered). A click on a slot inserts it (tape stopped).",
+          "steps": [
+            {
+              "say": "Hold shift, click the 1st knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k1"
+              ],
+              "shot": "img/mt-browser.png",
+              "why": "Inserting puts a slot from seqbank's genres, or a MIDI file, onto the MIDI track. The tape has to be stopped."
+            },
+            {
+              "say": "3rd knob: MIDI channel. 4th knob: output (MIDI, SYNTH, DRUM, BOTH, PUNCH)",
+              "turn": [
+                "k3+",
+                "k4+"
+              ],
+              "shot": "img/mt-browser.png"
+            }
+          ]
+        },
+        {
+          "title": "Insert the last pick again",
+          "does": "The last pick from the insert browser, once more.",
+          "steps": [
+            {
+              "say": "Hold shift, click the 2nd knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k2"
+              ],
+              "shot": "img/miditracks-insert-the-last-pick-again-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Transpose the loop",
+          "does": "Tape stopped: the loop (or the bar under the play-head) a step of CHERD's scale a detent (no CHERD: semitones). One TE undo takes the hold back.",
+          "steps": [
+            {
+              "say": "Hold the 3rd knob and turn it",
+              "hold": [
+                "k3"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "why": "Moves the notes up or down. With CHERD, a detent is a step of CHERD's scale, so the notes stay in its key; without CHERD, a semitone.",
+              "shot": "img/mt-transpose.png"
+            },
+            {
+              "say": "shift too: semitones",
+              "hold": [
+                "k3",
+                "shift"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/miditracks-transpose-the-loop-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Clear the MIDI track",
+          "does": "The whole MIDI track (tape stopped).",
+          "steps": [
+            {
+              "say": "Hold shift, click the 3rd knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k3"
+              ],
+              "shot": "img/miditracks-clear-the-midi-track-0.png"
+            },
+            {
+              "say": "Again within 1.5 s",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k3"
+              ],
+              "shot": "img/miditracks-clear-the-midi-track-1.png"
+            }
+          ]
+        },
+        {
+          "title": "EDIT in the PATTERN grid",
+          "does": "The MIDI track's bar in TE's grid.",
+          "steps": [
+            {
+              "say": "On the PATTERN screen: hold shift, click the 4th knob",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "why": "EDIT puts the MIDI track's bar into TE's PATTERN grid, so you change its notes there.",
+              "shot": "img/miditracks-edit-in-the-pattern-grid-0.png"
+            },
+            {
+              "say": "shift + 4th turn: next bar",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/miditracks-edit-in-the-pattern-grid-1.png"
+            },
+            {
+              "say": "shift + 4th click again: write it back",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k4"
+              ],
+              "why": "Writes the edited bar back onto the tape's MIDI track.",
+              "shot": "img/miditracks-edit-in-the-pattern-grid-2.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "markers",
+      "name": "markers",
+      "version": 113,
+      "line": "16 markers a tape: set, name, cue, jump, loop, move a section. A move moves the tape's audio; one undo takes it back.",
+      "gestures": [
+        {
+          "title": "Set and name a marker",
+          "does": "One marker a keyboard key, at the play-head, on the beat.",
+          "steps": [
+            {
+              "say": "Hold HELP, press a key (here G)",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "g3"
+              ],
+              "shot": "img/tape-flags.png",
+              "why": "A marker is a named place on the tape, one a keyboard key, up to 16 a tape, kept inside the tape itself (TE's tape copy and delete carry them)."
+            },
+            {
+              "say": "Keep HELP held, turn the 1st knob: INTRO, VERSE, PRE, CHORUS, BRIDGE, BREAK, BUILD, DROP, SOLO, OUTRO, or a letter",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/markers-name.png"
+            }
+          ]
+        },
+        {
+          "title": "Clear a marker",
+          "does": "A key that already has a marker is not moved: clear it, then set it.",
+          "steps": [
+            {
+              "say": "Hold HELP and shift, press the key",
+              "hold": [
+                "help",
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ],
+              "shot": "img/markers-clear-a-marker-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Cue and jump",
+          "does": "The tape goes there when the current section ends; twice quickly jumps now.",
+          "steps": [
+            {
+              "say": "Hold shift, press a marked key",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "A cue waits: the tape goes to that marker when the current section ends, not at once.",
+              "shot": "img/markers-cue-and-jump-0.png"
+            },
+            {
+              "say": "The same twice quickly: jump now",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "A jump goes there now, mid-section.",
+              "shot": "img/markers-cue-and-jump-1.png"
+            },
+            {
+              "say": "Any screen: hold TAPE, press a marked key: the same cue",
+              "hold": [
+                "tape"
+              ],
+              "press": [
+                "g3"
+              ],
+              "why": "The same cue without going to the tape screen."
+            }
+          ]
+        },
+        {
+          "title": "Loop a section",
+          "does": "Loops the section from that marker. Hold again inside that loop: release.",
+          "steps": [
+            {
+              "say": "Hold shift, hold a marked key 0.5 s",
+              "hold": [
+                "shift",
+                "g3"
+              ],
+              "shot": "img/tape-flags.png",
+              "why": "The tape repeats that section; inside a longer loop it loops this section."
+            }
+          ]
+        },
+        {
+          "title": "Previous / next marker",
+          "does": "Steps to the previous or next marker.",
+          "steps": [
+            {
+              "say": "Hold HELP, press left",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "left"
+              ]
+            },
+            {
+              "say": "Hold HELP, press right",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "right"
+              ],
+              "shot": "img/markers-previous-next-marker-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Time zoom",
+          "does": "0.25 to 32 bars across, an eighth of an octave a detent.",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 2nd knob (flash VIEW 9.5 BARS)",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/markers-zoom.png",
+              "why": "The time zoom sets how much of the tape the screen shows across: 0.25 to 32 bars."
+            },
+            {
+              "say": "Hold HELP, click the 2nd knob: back to AUTO",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k2"
+              ],
+              "why": "Lets go of your zoom: AUTO again.",
+              "shot": "img/markers-time-zoom-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Arrange: move a section",
+          "does": "Tape stopped. Arrange moves audio on the tape: try it on a copy of a tape first. One TE undo takes it back.",
+          "steps": [
+            {
+              "say": "Hold HELP, click the 3rd knob: pick a section",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k3"
+              ],
+              "why": "Arrange moves a whole section, its audio on the tape's tracks (1-4 without 8 tracks), to another place on the tape.",
+              "shot": "img/markers-arrange.png"
+            },
+            {
+              "say": "Turn the 3rd knob: move it",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/markers-arrange-move-a-section-1.png"
+            },
+            {
+              "say": "Click the 3rd knob: commit",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k3"
+              ],
+              "why": "Commit moves the audio. One TE undo takes it back."
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "lanes",
+      "name": "lanes",
+      "version": 114,
+      "line": "Waveforms in the tape screen's clips, a height zoom (HELP + 4th knob) and tall lanes, in TE's own look.",
+      "gestures": [
+        {
+          "title": "Waveforms",
+          "does": "Settings > PACKS > lanes > waveform on (off at first). The tape has to have been heard first; wave fill reads the rest with the tape stopped.",
+          "steps": [
+            {
+              "say": "Settings > PACKS > lanes > waveform",
+              "shot": "img/tape-flags.png",
+              "why": "Draws each clip's audio as a waveform inside TE's clip bars. A part not played since you switched it on shows a dotted line until the tape plays over it; wave fill (same menu) fills the rest with the tape stopped."
+            }
+          ]
+        },
+        {
+          "title": "Height zoom",
+          "does": "8 / 4 / 2 / 1 tracks (turning right shows more). The page follows the selected track.",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 4th knob (flash LANES 1-4)",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k4-"
+              ],
+              "shot": "img/lanes-zoom.png",
+              "why": "The height zoom shows fewer tracks, each taller: 8, 4, 2 or 1."
+            },
+            {
+              "say": "Zoomed in, the lanes shown follow the selected track: pick track 5 (T1-T4 with TAPE held for 5-8) and 4 lanes shows 5-8",
+              "press": [
+                "t1",
+                "t2",
+                "t3",
+                "t4"
+              ],
+              "shot": "img/lanes-zoom.png"
+            }
+          ]
+        },
+        {
+          "title": "Track names",
+          "does": "With markers: names the selected track (DRM, BAS, GTR, KEY ...).",
+          "steps": [
+            {
+              "say": "Hold HELP, turn the 3rd knob",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "why": "The name stands beside the track's digit and on the lanes' tags.",
+              "shot": "img/lanes-names.png"
+            }
+          ]
+        },
+        {
+          "title": "Tall lanes and DECK",
+          "does": "Settings > PACKS > lanes > tall lanes (off at first). DECK, by @atticusmas: settings > PACKS > lanes > look: tall / deck.",
+          "steps": [
+            {
+              "say": "Settings > PACKS > lanes > tall lanes",
+              "why": "Tall lanes: TE's header stays, its ruler moves up and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform and MIDI notes.",
+              "shot": "img/lanes-tall-lanes-and-deck-0.png"
+            },
+            {
+              "say": "HELP + the 4th turn zooms it: tall 8 / 4 / 2 / 1, TAPE, TAPE 1-4 / TAPE 5-8",
+              "hold": [
+                "help"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "why": "TAPE is TE's own screen with its 8 rows. DECK, by @atticusmas, is a second look for tall lanes: a header with the tape, timecode, bar and beat, tempo and the section, and numbered lanes.",
+              "shot": "img/lanes-tall-lanes-and-deck-1.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "perform",
+      "name": "perform",
+      "version": 11,
+      "line": "The 4th knob's click flips the tape screen to PERFORM, the markers as a set list, and a song arranger. Needs markers.",
+      "shot": "img/perform-face.png",
+      "gestures": [
+        {
+          "title": "Flip to the PERFORM face",
+          "does": "The tape's markers as a set list: name, start bar, length; the song plays while the face is up, on any screen.",
+          "steps": [
+            {
+              "say": "On the tape screen, click the 4th knob (no shift, no HELP). Click again to go back.",
+              "why": "Kept after a restart. With no theme, perform draws its own plain face.",
+              "press": [
+                "k4"
+              ],
+              "shot": "img/perform-plain.png"
+            }
+          ]
+        },
+        {
+          "title": "Queue the next part",
+          "does": "Jump to another part without cutting the playing one in the middle.",
+          "steps": [
+            {
+              "say": "Hold shift and press another part's marked key once (here C): it is queued.",
+              "why": "The playing part finishes its passes (x4 plays four times), then that part plays. A hollow triangle and a countdown show it.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "c4"
+              ]
+            },
+            {
+              "say": "Press it twice within 0.3 s instead: it is NEXT, after this pass.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "c4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open EDIT",
+          "does": "EDIT arranges the song: up to 8 rows, each a marker's section.",
+          "steps": [
+            {
+              "say": "On the face, hold HELP to peek at EDIT.",
+              "hold": [
+                "help"
+              ],
+              "shot": "img/perform-open-edit-0.png"
+            },
+            {
+              "say": "Or hold HELP and click the 4th knob to keep it open; click the 4th knob or tap HELP to close.",
+              "hold": [
+                "help"
+              ],
+              "press": [
+                "k4"
+              ],
+              "shot": "img/perform-edit.png"
+            }
+          ]
+        },
+        {
+          "title": "Pick, cue, move and copy rows",
+          "does": "Reorder the song's sections.",
+          "steps": [
+            {
+              "say": "Turn the 1st knob to PICK a row; click it to CUE it.",
+              "why": "A cued row plays when this pass ends; clicked twice quickly, now.",
+              "press": [
+                "k1"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-0.png"
+            },
+            {
+              "say": "Turn the 2nd knob to MOVE the row; click it to COPY it under itself.",
+              "press": [
+                "k2"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-1.png"
+            },
+            {
+              "say": "Hold shift and click the 2nd knob: OUT, the row is removed.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "k2"
+              ],
+              "shot": "img/perform-pick-cue-move-and-copy-rows-2.png"
+            }
+          ]
+        },
+        {
+          "title": "Set how often and how long",
+          "does": "Each row plays x1..x8, HOLD (until you let it go) or SKIP, for its own length or a number of bars.",
+          "steps": [
+            {
+              "say": "Turn the 3rd knob: TIMES, SKIP, x1..x8, HOLD. Click it: X2.",
+              "press": [
+                "k3"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/perform-set-how-often-and-how-long-0.png",
+              "why": "A pass is one time through the section: x4 plays a chorus four times, HOLD repeats it until you let it go, SKIP leaves it out."
+            },
+            {
+              "say": "Turn the 4th knob: BARS, shorter or longer than the section.",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/perform-set-how-often-and-how-long-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Add a section",
+          "does": "Put a marker's section into the song.",
+          "steps": [
+            {
+              "say": "In EDIT, press a marked key (here C): that section is added under the cursor.",
+              "why": "Each edit is one step of TE's undo.",
+              "press": [
+                "c4"
+              ],
+              "shot": "img/perform-add-a-section-0.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "punch",
+      "name": "punch",
+      "version": 8,
+      "line": "14 punch-in effects (LP, HP, JET, DUB, VERB ...) held on the white keys. Played on perform's face or a vu look: needs one.",
+      "shot": "img/punch-held.png",
+      "gestures": [
+        {
+          "title": "Bring up the PERFORM face",
+          "does": "punch's keys only play on perform's face (or a vu look with punch keys on), not on TE's own screens.",
+          "steps": [
+            {
+              "say": "On the tape screen, click the 4th knob.",
+              "why": "That is perform's switch: the tape screen <-> PERFORM.",
+              "press": [
+                "k4"
+              ],
+              "shot": "img/perform-face.png"
+            }
+          ]
+        },
+        {
+          "title": "Hold an effect",
+          "does": "A punch-in effect is on only while you hold its key, like a sustain pedal. Each of the 14 white keys from the lowest F is one, on everything the unit plays.",
+          "steps": [
+            {
+              "say": "Hold a white key (here the second F: VERB).",
+              "why": "From the lowest F: LP muffles, HP thins out the bass, JET swooshes, CRUSH turns lo-fi, GATE chops, RISE is a climbing noise (let go for the drop), DUB is an echo, VERB a big reverb, STUTR repeats a slice, GLITCH repeats, reverses or leaves gaps at random, DIVE bends the pitch, PUMP dips the volume in rhythm, ISO turns down bass, mids or highs, SCRATCH is a record scratch. Black keys still play the synth.",
+              "hold": [
+                "f4"
+              ],
+              "shot": "img/punch-held.png"
+            },
+            {
+              "say": "Let go: it goes back to dry over its release time.",
+              "shot": "img/punch-hold-an-effect-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Shape the held effect",
+          "does": "While a key is held the four knobs set that effect's values, kept per tape.",
+          "steps": [
+            {
+              "say": "Hold the key (here F: VERB) and turn a knob (here the 2nd).",
+              "why": "1st = where / time, 2nd = character, 3rd = shape, 4th = depth (ISO: LOW, MID, HIGH, crossover). The last key pressed owns the knobs.",
+              "hold": [
+                "f4"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/punch-shape-the-held-effect-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Stack effects",
+          "does": "Up to four effects can be held at once.",
+          "steps": [
+            {
+              "say": "Hold up to 4 white keys (here LP and VERB).",
+              "why": "A 5th key shows FULL and does nothing.",
+              "hold": [
+                "f3",
+                "f4"
+              ],
+              "shot": "img/punch-stack-effects-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Set the release",
+          "does": "How long an effect takes to go back to dry after you let go.",
+          "steps": [
+            {
+              "say": "Hold the effect's key (here VERB), hold shift and turn the 4th knob.",
+              "why": "1/64 of a beat to 2 bars; kept like the four values.",
+              "hold": [
+                "f4",
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/punch-set-the-release-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Record punches into a PUNCH lane",
+          "does": "With miditracks, a MIDI track set to the output PUNCH plays effects from its notes while the tape plays.",
+          "steps": [
+            {
+              "say": "On the face, with a PUNCH track selected, hold REC and play the effect keys (here VERB).",
+              "why": "The knobs you turn on a held effect are recorded too.",
+              "hold": [
+                "rec"
+              ],
+              "press": [
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Punch on vu's looks",
+          "does": "With vu installed, the keys can hold the effects over vu's mixer looks too.",
+          "steps": [
+            {
+              "say": "Go to settings > PACKS > vu and set punch keys on.",
+              "why": "Off at first.",
+              "shot": "img/punch-punch-on-vu-s-looks-0.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "themes",
+      "name": "themes",
+      "version": 32,
+      "line": "Draws the tape screen, the PERFORM face and the mixer in a look. Needs a look pack: theme_89mph or theme_console.",
+      "shot": "img/theme_89mph-tape.png",
+      "looks": [
+        {
+          "id": "theme_89mph",
+          "name": "89MPH",
+          "version": 14,
+          "line": "A car head unit's segment readouts and dot-matrix lanes on the tape screen, the face and the mixer.",
+          "shot": "img/theme_89mph-tape.png"
+        },
+        {
+          "id": "theme_console",
+          "name": "CONSOLE",
+          "version": 11,
+          "line": "An elbow header and pill lanes on the tape screen, a set list on the PERFORM face.",
+          "shot": "img/theme_console-tape.png"
+        }
+      ],
+      "gestures": [
+        {
+          "title": "Choose a look",
+          "does": "Picks which installed look draws the tape screen, or off for TE's own.",
+          "steps": [
+            {
+              "say": "Open settings > PACKS > themes > theme and pick off, 89MPH or CONSOLE.",
+              "why": "On a base with option words (Faust's stock base 54 and later). Only looks whose packs are installed are listed.",
+              "shot": "img/themes-setting.png"
+            },
+            {
+              "say": "On an older base (open-field 0.24, base 42 and older), install one look pack only.",
+              "why": "There is no theme setting there: the installed look is always on. Remove themes.pack or the look to go back to TE's screen."
+            }
+          ]
+        },
+        {
+          "title": "Tape screen and PERFORM face",
+          "does": "The word at the right edge says what the 4th knob's click does.",
+          "steps": [
+            {
+              "say": "On the tape screen, click the 4th knob for the PERFORM face.",
+              "press": [
+                "k4"
+              ],
+              "why": "Needs perform. The tape screen says 4TH: PERFORM.",
+              "shot": "img/themes-perform.png"
+            },
+            {
+              "say": "On the face, click it again for the lanes.",
+              "press": [
+                "k4"
+              ],
+              "why": "The face says 4TH: LANES.",
+              "shot": "img/themes-tape-screen-and-perform-face-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Record level",
+          "does": "Shows the record level you set as a small cap on the look's input meter.",
+          "steps": [
+            {
+              "say": "On the tape screen, turn the 4th knob.",
+              "turn": [
+                "k4+"
+              ],
+              "why": "The 4th knob sets TE's record level. While you turn and for 1.5 s after, its number 0 to 100 stands where the meter's label is.",
+              "shot": "img/themes-record-level-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Tape automation's level page",
+          "does": "With Faust's tape automation 13 or later, its level page is drawn in the look.",
+          "steps": [
+            {
+              "say": "On the tape screen, hold TAPE.",
+              "hold": [
+                "tape"
+              ],
+              "why": "The look keeps its header and draws the selected track's levels and fades under it. The knobs stay tape automation's.",
+              "shot": "img/themes-tape-automation-s-level-page-0.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "recstart",
+      "name": "recstart",
+      "version": 15,
+      "line": "With REC held or armed on a stopped tape, the first sound over TE's THRESHOLD starts the take; armed starts on a key too.",
+      "gestures": [
+        {
+          "title": "Set the level that starts a take",
+          "does": "recstart listens for the input going over TE's THRESHOLD (or its own level).",
+          "steps": [
+            {
+              "say": "Stop the tape, pick an audio track, and have a source on the input (line in, USB or the mic).",
+              "shot": "img/recstart-set-the-level-that-starts-a-take-0.png"
+            },
+            {
+              "say": "On TE's input screen, turn THRESHOLD.",
+              "why": "The threshold is how loud the input must be to count: too low and hum starts the take, too high and a soft first note is missed. The knob reads -24 to 0, -12 by default; the number x 2 is dBFS (decibels below the loudest the unit takes), so -48 to 0 dBFS."
+            }
+          ]
+        },
+        {
+          "title": "Let the sound start the take",
+          "does": "Hold REC and start your gear: the take begins with its first sound, e.g. an MPC or drum machine on line in.",
+          "steps": [
+            {
+              "say": "Hold REC on the stopped tape.",
+              "why": "WAITING: INPUT and the level show in the top right corner of the tape screen.",
+              "hold": [
+                "rec"
+              ],
+              "shot": "img/recstart-waiting.png"
+            },
+            {
+              "say": "Play your source: the first sound over the threshold starts the take.",
+              "why": "recstart presses PLAY for you, once per wait. Let go of REC before any sound and nothing happens.",
+              "hold": [
+                "rec"
+              ],
+              "shot": "img/recstart-let-the-sound-start-the-take-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Arm and let go",
+          "does": "Arming works like holding REC, so your hands are free: sound or a key starts the take.",
+          "steps": [
+            {
+              "say": "Hold shift and press REC, then let go: it stays armed.",
+              "why": "The take never starts while shift is held; with the input already loud it starts as you let go of shift, forward.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "rec"
+              ],
+              "shot": "img/recstart-arm-and-let-go-0.png"
+            },
+            {
+              "say": "Play your source, or press a key (here C) to start the take.",
+              "why": "A take started by a key begins where the head stood at the key.",
+              "press": [
+                "c4"
+              ],
+              "shot": "img/recstart-arm-and-let-go-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Cancel the wait",
+          "does": "Stop ends the wait; armed stays armed until then.",
+          "steps": [
+            {
+              "say": "Press STOP: it cancels with REC held, disarms when armed.",
+              "press": [
+                "stop"
+              ],
+              "shot": "img/recstart-cancel-the-wait-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Change recstart's settings",
+          "does": "Turn the sound start off, or use recstart's own level instead of TE's.",
+          "steps": [
+            {
+              "say": "Hold shift and press COM, then press T1: TE's settings.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "com",
+                "t1"
+              ],
+              "shot": "img/recstart-change-recstart-s-settings-0.png"
+            },
+            {
+              "say": "Go to PACKS > RECSTART.",
+              "why": "auto start: on / off (off: sound no longer starts a take, a key still starts an armed one). threshold: TE, or -60 to -24 dBFS of its own.",
+              "shot": "img/recstart-change-recstart-s-settings-1.png"
+            }
+          ]
+        }
+      ],
+      "section": "tape"
+    },
+    {
+      "id": "clarinet",
+      "name": "clarinet",
+      "version": 23,
+      "line": "A clarinet synth engine in the engine list: a reed and bore model, an animated face and five sounds. Long notes breathe, slurs change holes.",
+      "shot": "img/clarinet-face.png",
+      "gestures": [
+        {
+          "title": "Pick the clarinet",
+          "does": "Puts the clarinet engine on the current synth sound; T1 shows its face.",
+          "steps": [
+            {
+              "say": "Press synth.",
+              "press": [
+                "synth"
+              ],
+              "shot": "img/clarinet-pick-the-clarinet-1.png"
+            },
+            {
+              "say": "Hold shift and press T1: TE's engine list opens.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "t1"
+              ],
+              "shot": "img/clarinet-pick-the-clarinet-2.png"
+            },
+            {
+              "say": "Pick clarinet, then the sound swing from TE's sound list: the middle of every knob, a good start.",
+              "shot": "img/clarinet-face.png"
+            }
+          ]
+        },
+        {
+          "title": "Breath and brightness",
+          "does": "Sets how hard you blow and how bright the tube is.",
+          "steps": [
+            {
+              "say": "Turn the 1st knob: BREATH.",
+              "why": "Low is soft and woody, high loud, bright and buzzing.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/clarinet-breath-and-brightness-1.png"
+            },
+            {
+              "say": "Turn the 2nd knob: BRIGHT.",
+              "why": "Dark to bright: up, the tube loses less of its highs; down, the low notes go round and dark.",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/clarinet-breath-and-brightness-2.png"
+            }
+          ]
+        },
+        {
+          "title": "Vibrato and reed",
+          "does": "Sets the vibrato that grows into long notes, and how the lips hold the reed.",
+          "steps": [
+            {
+              "say": "Turn the 3rd knob: VIBRATO depth.",
+              "why": "It never starts at the attack: notes under about a third of a second stay straight, then it grows over the next second.",
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/clarinet-vibrato-and-reed-1.png"
+            },
+            {
+              "say": "Turn the 4th knob: REED.",
+              "why": "The embouchure, how tightly the lips hold the reed: down a loose reed, softer and rounder; up a firm one, edgier.",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/clarinet-vibrato-and-reed-2.png"
+            }
+          ]
+        },
+        {
+          "title": "Breath noise and vibrato speed (shift)",
+          "does": "The second page: the air in the tone and how fast the vibrato moves.",
+          "steps": [
+            {
+              "say": "Hold shift: the drops show NOISE, VIB RATE, SCOOP, SLURS.",
+              "hold": [
+                "shift"
+              ],
+              "shot": "img/clarinet-shift.png"
+            },
+            {
+              "say": "Hold shift and turn the 1st knob: NOISE. Fully down there is none.",
+              "why": "Breath noise and turbulence; it fades with each note, so nothing hisses between notes.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-2.png"
+            },
+            {
+              "say": "Hold shift and turn the 2nd knob: VIB RATE, about 4.6 to 6.4 vibrato cycles a second.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-3.png"
+            }
+          ]
+        },
+        {
+          "title": "Scoop and slurs (shift)",
+          "does": "Sets how tongued notes bend in from below, and whether overlapping notes slur.",
+          "steps": [
+            {
+              "say": "Hold shift and turn the 3rd knob: SCOOP.",
+              "why": "How far a tongued note bends up into pitch: lower half up to half a semitone; upper half up to 3 semitones on the first note of a phrase.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/clarinet-scoop-and-slurs-shift-1.png"
+            },
+            {
+              "say": "Hold shift and turn the 4th knob: SLURS, OFF or ON (upper half).",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/clarinet-scoop-and-slurs-shift-2.png"
+            }
+          ]
+        },
+        {
+          "title": "Slurred and tongued notes",
+          "does": "Phrase like a player: overlapping keys slur, detached keys are tongued.",
+          "steps": [
+            {
+              "say": "With SLURS on, hold a key (here C) and press the next (here D): a hole opens and D speaks at once, no glide.",
+              "why": "One voice: the last key wins; let it go and the clarinet goes back to the key still held.",
+              "hold": [
+                "c4"
+              ],
+              "press": [
+                "d4"
+              ]
+            },
+            {
+              "say": "Play keys detached (here C): each note is tongued, with a small scoop up into it.",
+              "press": [
+                "c4"
+              ],
+              "why": "A tongued note starts fresh, like a new bow stroke; a slurred one continues the same breath."
+            },
+            {
+              "say": "Hold a long note: it swells, then the vibrato grows into it. Velocity sets how hard it is blown.",
+              "hold": [
+                "c4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Five sounds",
+          "does": "ballad, chalumeau, creole, klezmer, swing: from soft and dark to loud and bright.",
+          "steps": [
+            {
+              "say": "Pick one from TE's sound list for the engine.",
+              "why": "ballad is soft; chalumeau is the clarinet's dark, woody low register; creole is New Orleans, round with a late wide vibrato; klezmer loud and bright with a fast vibrato; swing is the all-round one. Change any knob and save as usual.",
+              "shot": "img/clarinet-five-sounds-1.png"
+            }
+          ]
+        }
+      ],
+      "section": "synths & engines"
+    },
+    {
+      "id": "boarder",
+      "name": "boarder",
+      "version": 33,
+      "line": "An organ engine in the engine list. Tonewheels with drawbars, percussion and scanner, two combo-organ modes, twenty sounds.",
+      "shot": "img/boarder-chord.png",
+      "gestures": [
+        {
+          "title": "Pick boarder",
+          "does": "Puts the organ on the current synth sound; T1 shows the organist, who plays what you play.",
+          "steps": [
+            {
+              "say": "Press synth.",
+              "press": [
+                "synth"
+              ],
+              "shot": "img/boarder-pick-boarder-1.png"
+            },
+            {
+              "say": "Hold shift and press T1: TE's engine list opens.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "t1"
+              ],
+              "shot": "img/boarder-pick-boarder-2.png"
+            },
+            {
+              "say": "Pick boarder, then the sound jazz from TE's sound list, and play a chord.",
+              "shot": "img/boarder-chord.png"
+            }
+          ]
+        },
+        {
+          "title": "Drawbars",
+          "does": "Drawbars are an organ's tone controls: nine of them, each adding one pure tone at its own pitch. The numbers (16', 8' ...) are organ pipe lengths: the longer, the lower.",
+          "steps": [
+            {
+              "say": "Turn the 1st knob: LOW, the 16' then the 5 1/3' (00 to 80 to 88).",
+              "why": "Each key sounds nine pure tonewheels, one per drawbar, at nine footages. Each knob walks a fixed path, every step an exact registration.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/boarder-drawbars-1.png"
+            },
+            {
+              "say": "Turn the 2nd knob: MID, the 8', then 2 2/3', then 4'.",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/boarder-drawbars-2.png"
+            },
+            {
+              "say": "Turn the 3rd knob: HIGH, the 1 3/5', 1 1/3', 1', then 2'. Up for a brighter, whistling top.",
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/boarder-drawbars-3.png"
+            }
+          ]
+        },
+        {
+          "title": "Percussion",
+          "does": "Adds a ping at the start of each new phrase.",
+          "steps": [
+            {
+              "say": "Turn the 4th knob: PERC, OFF, 3RD FAST, 2ND FAST, 3RD SLOW, 2ND SLOW, then the same four soft.",
+              "why": "A short, higher ping on the attack, the jazz organ sound: 2ND or 3RD is which overtone pings, FAST or SLOW how quickly it fades. Only a key pressed with no other down gets it, so play detached to hear it on every note.",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/boarder-stab.png"
+            }
+          ]
+        },
+        {
+          "title": "Click, scanner and drive (shift)",
+          "does": "The organ's character: key click, vibrato or chorus, and preamp drive.",
+          "steps": [
+            {
+              "say": "Hold shift and turn the 1st knob: CLICK, the key click.",
+              "why": "At 0 a key fades in; turned up, its nine contacts close one after the other and bounce.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/boarder-shift.png"
+            },
+            {
+              "say": "Hold shift and turn the 2nd knob: VIB, OFF, V1 to V3, C1 to C3.",
+              "why": "The scanner is the organ's built-in shimmer. V is vibrato, a wavering pitch; C is chorus, which mixes the straight sound back in for a thicker one. 3 is the deepest.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/boarder-click-scanner-and-drive-shift-2.png"
+            },
+            {
+              "say": "Hold shift and turn the 3rd knob: DRIVE, clean at 0, a growl in the middle, overdriven at the top.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/boarder-click-scanner-and-drive-shift-3.png"
+            }
+          ]
+        },
+        {
+          "title": "Leakage",
+          "does": "Adds a faint wheel four octaves away, as worn wiring does.",
+          "steps": [
+            {
+              "say": "Hold shift and turn the 4th knob within its first two thirds: LEAK.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/boarder-leakage-1.png",
+              "why": "Old organs bleed a little of other wheels into each note. A touch makes it sound worn and alive."
+            }
+          ]
+        },
+        {
+          "title": "Combo organ modes",
+          "does": "Turns boarder into a sixties transistor combo organ: COMBO 1 bright and buzzy, COMBO 2 thin and piercing.",
+          "steps": [
+            {
+              "say": "Hold shift and turn the 4th knob past LEAK: MODE C1 (COMBO 1), then C2 (COMBO 2).",
+              "why": "The bright, buzzy portable organ of sixties garage bands. Equal-tempered, no leakage, no percussion, no contact chatter.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/boarder-combo-organ-modes-1.png"
+            },
+            {
+              "say": "Let shift go and turn the 4th knob: TONE, soft round flute at the left to full reed at the right.",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/boarder-combo.png"
+            }
+          ]
+        },
+        {
+          "title": "Twenty sounds",
+          "does": "Fifteen tonewheel registrations and five combo sounds (combo, fire, sixties, garage, surf).",
+          "steps": [
+            {
+              "say": "Pick one from TE's sound list for the engine.",
+              "why": "Made to play into a rotary effect: put the ROTARY wagon after it for the spinning-speaker sound.",
+              "shot": "img/boarder-twenty-sounds-1.png"
+            }
+          ]
+        }
+      ],
+      "section": "synths & engines"
+    },
+    {
+      "id": "tune",
+      "name": "TUNE",
+      "version": 30,
+      "line": "TUNE: pitch correction for the live input on its own page (shift + help), with harmonies, and a TUNE effect.",
+      "shot": "img/tune-page.png",
+      "gestures": [
+        {
+          "title": "Open the TUNE page",
+          "does": "TUNE corrects the live input (mic, line in, USB) to a key or to CHERD's chord, on its own page.",
+          "steps": [
+            {
+              "say": "On a screen other than tape (here synth), hold shift and press HELP.",
+              "why": "On the tape screen with markers installed, shift + HELP is markers', so open TUNE from another screen.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "help"
+              ],
+              "shot": "img/tune-page.png"
+            },
+            {
+              "say": "Press HELP (or shift + HELP again) to close it.",
+              "press": [
+                "help"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Set how hard it corrects",
+          "does": "The 1st knob sets the amount of correction, the 2nd how quickly it snaps.",
+          "steps": [
+            {
+              "say": "Turn the 1st knob: TUNE, from bypass up through 7 % to 100 %.",
+              "why": "It starts bypassed at power-on; settings last for the session.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/tune-set-how-hard-it-corrects-0.png"
+            },
+            {
+              "say": "Turn the 2nd knob: RETUNE, smooth or hard.",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/tune-set-how-hard-it-corrects-1.png",
+              "why": "RETUNE is how fast a note is pulled to pitch: smooth eases into the note and sounds natural, hard jumps there at once, the robotic effect."
+            }
+          ]
+        },
+        {
+          "title": "Pick the key",
+          "does": "The page's own key: chromatic, or a major or minor key C to B.",
+          "steps": [
+            {
+              "say": "Hold shift and turn the 1st knob: KEY.",
+              "hold": [
+                "shift"
+              ],
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/tune-pick-the-key-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Choose where the notes come from",
+          "does": "SNAP decides which notes the voice is pulled to.",
+          "steps": [
+            {
+              "say": "Click the 3rd knob: SNAP steps AUTO, SCALE, KEY.",
+              "why": "AUTO follows CHERD's sounding chord, else its scale; SCALE is CHERD's scale; KEY is the page's own key. The bottom line shows the result.",
+              "press": [
+                "k3"
+              ],
+              "shot": "img/tune-choose-where-the-notes-come-from-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Add harmonies",
+          "does": "Extra voices around the tuned one, with their own level.",
+          "steps": [
+            {
+              "say": "Turn the 3rd knob: HARMONY, off, 3rd up, 3rd down, double, thirds, triad, octaves, choir.",
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/tune-add-harmonies-0.png"
+            },
+            {
+              "say": "Turn the 4th knob: BLEND, the harmony level, 0 % to 100 %.",
+              "turn": [
+                "k4+"
+              ],
+              "shot": "img/tune-add-harmonies-1.png"
+            }
+          ]
+        },
+        {
+          "title": "Play the tuned voice through effects",
+          "does": "MONITOR sends the tuned voice through the synth bus so T3 and fx train play on it.",
+          "steps": [
+            {
+              "say": "Click the 4th knob: MONITOR on or off.",
+              "why": "MONITOR sends your corrected voice through the synth's path, so the synth's effect (T3) and fx train work on it, e.g. reverb on your vocal. Synth mode; it turns TE's input on.",
+              "press": [
+                "k4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Use TUNE as an effect",
+          "does": "TUNE is also in TE's T3 effect lists, with the same knobs, kept with the sound.",
+          "steps": [
+            {
+              "say": "On a sound, hold shift and press T3, then pick TUNE in the list.",
+              "why": "Its page's bottom line starts with \"effect\"; there is no MONITOR.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "t3"
+              ],
+              "shot": "img/tune-use-tune-as-an-effect-0.png"
+            }
+          ]
+        }
+      ],
+      "section": "effects"
+    },
+    {
+      "id": "vu",
+      "name": "VU",
+      "version": 39,
+      "line": "Visualizers of the master mix on the mixer. HELP picks a look, a tap of the mixer key turns it on and off. Needs a look pack.",
+      "shot": "img/vu-picker.png",
+      "looks": [
+        {
+          "id": "vu_sundown",
+          "name": "SUNDOWN",
+          "version": 1,
+          "line": "A synthwave sunset over mirrored mountains made of the bands, their water reflection below.",
+          "shot": "img/vu_sundown-look.png"
+        },
+        {
+          "id": "vu_spectrum",
+          "name": "SPECTRUM",
+          "version": 6,
+          "line": "An LED analyser with falling peaks.",
+          "shot": "img/vu_spectrum-look.png"
+        },
+        {
+          "id": "vu_classic",
+          "name": "CLASSIC",
+          "version": 4,
+          "line": "64 thin bars with falling peak caps; the wave as dots or lines too on bases with option words.",
+          "shot": "img/vu_classic-look.png"
+        },
+        {
+          "id": "vu_lcd",
+          "name": "LCD",
+          "version": 5,
+          "line": "A backlit dot-matrix panel with the tape, the BPM and 30 bars.",
+          "shot": "img/vu_lcd-look.png"
+        },
+        {
+          "id": "vu_console",
+          "name": "CONSOLE",
+          "version": 4,
+          "line": "A retro sci-fi computer panel: elbow frame, colour blocks, pill bars, a radar sweep, scrolling hex, readouts.",
+          "shot": "img/vu_console-look.png"
+        },
+        {
+          "id": "vu_meter",
+          "name": "VU",
+          "version": 4,
+          "line": "A pair of needle meters with PEAK lamps.",
+          "shot": "img/vu_meter-look.png"
+        },
+        {
+          "id": "vu_bella",
+          "name": "BELLA",
+          "version": 10,
+          "line": "MARY BELLE the cow on a 90s car stereo's LED panel, dancing on the tempo over a neon floor of the bands.",
+          "shot": "img/vu_bella-look.png"
+        },
+        {
+          "id": "vu_andy",
+          "name": "ANDY",
+          "version": 8,
+          "line": "An orange tabby in a red 26 jersey who does the Griddy on an LED pitch, plops when it goes quiet and MEOWs.",
+          "shot": "img/vu_andy-look.png"
+        },
+        {
+          "id": "vu_goodtimes",
+          "name": "GOOD TIMES",
+          "version": 3,
+          "line": "A feedback picture warped, faded and kicked by the beats, four presets (tunnel, swirl, ripple, bloom).",
+          "shot": "img/vu_goodtimes-look.png"
+        },
+        {
+          "id": "vu_scope",
+          "name": "SCOPE",
+          "version": 3,
+          "line": "The mix's wave, a round picture of how wide the stereo is (a goniometer) and a bar showing whether left and right agree (phase), on phosphor screens.",
+          "shot": "img/vu_scope-look.png"
+        }
+      ],
+      "gestures": [
+        {
+          "title": "Pick a look",
+          "does": "Opens a list of the looks you installed so you choose which one the mixer shows.",
+          "steps": [
+            {
+              "say": "Open the mixer's levels page.",
+              "press": [
+                "mixer"
+              ],
+              "why": "The press that brings the mixer up from another screen is never counted as a tap.",
+              "shot": "img/vu-pick-a-look-0.png"
+            },
+            {
+              "say": "Press HELP to open the picker.",
+              "press": [
+                "help"
+              ],
+              "why": "Every installed look in two columns; the picked one has a dot. shift + HELP stays TUNE's.",
+              "shot": "img/vu-picker.png"
+            },
+            {
+              "say": "Turn the 1st knob to move the box.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/vu-pick-a-look-2.png"
+            },
+            {
+              "say": "Click the 1st knob to pick that look.",
+              "press": [
+                "k1"
+              ],
+              "why": "It shows the look and closes the picker. HELP again, or a tap of the mixer key, closes without picking."
+            }
+          ]
+        },
+        {
+          "title": "Turn the look on and off",
+          "does": "Switches the mixer between the picked look and TE's own mixer.",
+          "steps": [
+            {
+              "say": "On the levels page, tap the mixer key (let go within 0.3 s).",
+              "press": [
+                "mixer"
+              ],
+              "why": "OFF is TE's own mixer. The look's name shows small at the top left for 1 s. Nothing picked yet: the first look installed. On / OFF and the pick come back at the next start.",
+              "shot": "img/vu-turn-the-look-on-and-off-0.png"
+            }
+          ]
+        },
+        {
+          "title": "TE's tracks 5-8",
+          "does": "Holding the mixer key still gives 8 tracks' page of tracks 5-8.",
+          "steps": [
+            {
+              "say": "Hold the mixer key longer than 0.3 s.",
+              "hold": [
+                "mixer"
+              ],
+              "why": "A hold, or a press with a knob turned or a key pressed meanwhile, is never a tap.",
+              "shot": "img/vu-te-s-tracks-5-8-0.png"
+            }
+          ]
+        },
+        {
+          "title": "Master EQ on a look",
+          "does": "The knobs on a look turn TE's master EQ, so you shape the mix while you watch it.",
+          "steps": [
+            {
+              "say": "Turn the 1st knob for LOW.",
+              "turn": [
+                "k1+"
+              ],
+              "shot": "img/vu-master-eq-on-a-look-0.png"
+            },
+            {
+              "say": "Turn the 2nd knob for MID.",
+              "turn": [
+                "k2+"
+              ],
+              "shot": "img/vu-master-eq-on-a-look-1.png"
+            },
+            {
+              "say": "Turn the 3rd knob for HIGH.",
+              "turn": [
+                "k3+"
+              ],
+              "shot": "img/vu-master-eq-on-a-look-2.png"
+            },
+            {
+              "say": "Turn the 4th knob for ALL.",
+              "turn": [
+                "k4-"
+              ],
+              "why": "EQ is bass, middle and treble for the whole mix. ALL moves the three bands together. A line at the bottom shows the values for 1.5 s; TE's EQ page (T2) shows the same. Set EQ knobs off in settings to keep TE's volumes.",
+              "shot": "img/vu-master-eq-on-a-look-3.png"
+            }
+          ]
+        },
+        {
+          "title": "Peek at TE's levels",
+          "does": "Shows TE's levels page for a moment without leaving the look.",
+          "steps": [
+            {
+              "say": "Click a knob.",
+              "press": [
+                "k1"
+              ],
+              "why": "TE's levels page shows for 1.5 s, then the look comes back."
+            }
+          ]
+        },
+        {
+          "title": "Punch's effects on a look",
+          "does": "Holds punch's effects on the white keys while a look is up, and the look reacts to them.",
+          "steps": [
+            {
+              "say": "Needs punch 3 or later and settings > packs > vu > punch keys on (off at first)."
+            },
+            {
+              "say": "Hold a white key from the lowest F, here LP.",
+              "hold": [
+                "f3"
+              ],
+              "why": "Up to 4 at once. The effect's name shows small beside the look's at the top left."
+            },
+            {
+              "say": "Turn its knobs to set its four values.",
+              "hold": [
+                "f3"
+              ],
+              "turn": [
+                "k4+"
+              ],
+              "why": "A thin line at the bottom shows the four values, the turned one boxed."
+            }
+          ]
+        },
+        {
+          "title": "Cue a marker on a look",
+          "does": "With markers, cues a section exactly as on the tape screen without leaving the look.",
+          "steps": [
+            {
+              "say": "Hold shift and press a marked key.",
+              "hold": [
+                "shift"
+              ],
+              "press": [
+                "f3"
+              ],
+              "why": "Once cues, twice quickly jumps, held 0.5 s loops. The marker's name flashes at the top left (NO MARKER for a key without one).",
+              "shot": "img/vu-cue-a-marker-on-a-look-0.png"
+            }
+          ]
+        },
+        {
+          "title": "vu's settings",
+          "does": "Sets how the knobs and keys act on a look, CLASSIC's style and the picked look.",
+          "steps": [
+            {
+              "say": "Open settings > packs > vu.",
+              "why": "EQ knobs on / off, punch keys on / off, classic bars / dots / lines, and look (the same as HELP's picker). classic and look show only on bases with option words.",
+              "shot": "img/vu-vu-s-settings-0.png"
+            }
+          ]
+        }
+      ],
+      "section": "looks"
+    }
+  ]
+}

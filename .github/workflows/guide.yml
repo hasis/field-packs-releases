@@ -1,0 +1,26 @@
+name: guide
+on:
+  push:
+    branches: [main]
+    paths: [guide/**, catalog.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp catalog.json guide/
+      - run: sed -i "s/\(style.css\|guide.js\)\"/\1?v=${GITHUB_SHA::7}\"/" guide/index.html  # a new deploy is never served the old files from a cache
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: guide
+      - id: d
+        uses: actions/deploy-pages@v4

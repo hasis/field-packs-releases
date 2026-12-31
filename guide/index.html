@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>field packs: the gestures</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+</head>
+<body>
+<header>
+  <h1>field packs</h1>
+  <p>The gestures, on the OP-1 Field.</p>
+  <input id="find" type="search" placeholder="Find a pack" aria-label="Find a pack" autocomplete="off">
+  <button id="theme" type="button"></button>
+</header>
+<main>
+  <section id="packs" aria-label="Packs"></section>
+  <aside id="stage" aria-label="The gesture on the device">
+    <div id="device"></div>
+    <div id="player">
+      <p id="who"></p>
+      <p id="count"></p>
+      <p id="say" aria-live="polite">Open a pack, then tap a gesture: the keys light up here, step by step, with what the screen shows.</p>
+      <p id="why" aria-live="polite"></p>
+      <div class="ctl" hidden>
+        <button id="prev" type="button" aria-label="Previous step">&#8249;</button>
+        <button id="pause" type="button" aria-label="Pause">&#10074;&#10074;</button>
+        <button id="next" type="button" aria-label="Next step">&#8250;</button>
+      </div>
+    </div>
+  </aside>
+</main>
+<dialog id="big" aria-label="The screen, large">
+  <img id="bigshot" alt="The screen at this step">
+  <p id="bigsay"></p>
+  <div class="ctl">
+    <button id="bigprev" type="button" aria-label="Previous step">&#8249;</button>
+    <button id="bigclose" type="button" aria-label="Close">&#10005;</button>
+    <button id="bignext" type="button" aria-label="Next step">&#8250;</button>
+  </div>
+</dialog>
+<script src="guide.js"></script>
+</body>
+</html>
