@@ -14,7 +14,7 @@ Without lanes it draws its notes itself; without punch a PUNCH track is silent.
 | **REC held** on a MIDI track | record: play keys or send MIDI in. Playing without REC only auditions |
 | **shift + REC**, then **PLAY** | record with TE's count-in; STOP or REC calls it off |
 | **SPLIT** (the scissors) | cuts the MIDI clip at the play-head; LIFT then takes just that piece |
-| **shift + 1st click** | the insert browser (needs seqbank): genres, slots, NOW / MIDI FILES. In it, **3rd knob** = MIDI channel, **4th knob** = output: **MIDI, SYNTH, DRUM, BOTH, PUNCH**. A click on a slot inserts it (tape stopped) |
+| **shift + 1st click** | the insert browser (needs seqbank, which is no longer offered): genres, slots, NOW / MIDI FILES. In it, **3rd knob** = MIDI channel, **4th knob** = output: **MIDI, SYNTH, DRUM, BOTH, PUNCH**. A click on a slot inserts it (tape stopped) |
 | **shift + 2nd click** | insert the last pick again |
 | **4th knob held + 3rd click** | the ROUTING page of the selected MIDI track: 1st knob CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track, kept with the tape; its click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there), 4th TRANSPOSE. HELP, T1-T4, the tape key or the same gesture close it |
 | **3rd knob held + turn** (tape stopped) | TRANSPOSE the loop (or the bar under the play-head): a step of CHERD's scale a detent (no CHERD: semitones; shift too: semitones). One TE undo takes the hold back |

@@ -1,58 +1,16 @@
 # field-packs releases
 
 Packs for the **OP-1 Field** on **OS 1.7.3** (the +0 and +1 releases both work) with Faust's [open-field](https://github.com/LaP0573/open-field), by
-hasis. This repository holds the released pack files only (no sources). Eight releases:
+hasis. This repository holds the released pack files only (no sources).
 
 **[The interactive guide](https://hasis.github.io/field-packs-releases/)**: every pack's gestures, step by step on a drawing of the Field, with the unit's own screen at each step.
 
-## fx 1.6: effect packs
+## TUNE 30: pitch correction
 
-| Pack | What it does | Version |
-| --- | --- | --- |
-| [wagons](packs/wagons/README.md) | Seven effects in TE's own effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY (a rotary speaker cabinet) and BEIGNET (a mastering sweetener: glue, tone, width, loud, a -1 dBFS limiter; presets). | 24 |
-| [TUNE](packs/tune/README.md) (`tune.pack`) | Pitch correction on the live input (shift + HELP) with harmonies, and a TUNE effect. | 30 |
+[TUNE](packs/tune/README.md) (`tune.pack`, version 30): pitch correction on the live input (shift + HELP) with harmonies, and a
+TUNE effect in TE's effect lists. Take the file from [`packs/`](packs); it came out with fx 1.5.1.
 
-**Upgrading from fx 1.5.1: copy the new `wagons.pack` over the old one.** wagons 24 draws its pages the way TE draws its own effect pages: the effect's picture in the middle, the four values in the corners in the knobs' colours, and TE's FX OFF while it is off. BEIGNET's presets list looks like TE's effect list. The knobs that pick a setting (JUNEAUX's MODE, GATE's PATTERN, FREEZE's PITCH and FOLLOW, ROTARY's SPEED) move one setting a detent. The sound is the same. The new pages are by [@atticusmas](https://github.com/atticusmas). TUNE 30 is fx 1.5.1's file.
-
-**Upgrading from fx 1.5: copy the new `tune.pack` over the old one.** TUNE 30 fixes MONITOR, which switched the input the wrong way (a live input went off, an off input stayed off).
-
-**Upgrading from fx 1.4: copy the new `wagons.pack` over the old one.** wagons 23 (fx 1.5): BEIGNET at under half the cycles and GATE at a quarter, the same sound bit for bit; BOOST's budget 36,000 cycles; the effect pages are made when first shown (a faster start, less memory); BEIGNET's blank page fixed.
-
-**snowtrain is retired** (December 2026; the fx 1.4 zip still holds snowtrain 24, fx 1.5 has none): delete `snowtrain.pack` from the unit. The effects ride Faust's fx train (the wagons pack's effects on its wagons) and the T3 effect list of each sound and the master.
-
-Upgrading from fx 1.2: copy `wagons.pack` and delete `beignet.pack` (BEIGNET now lives in wagons; saved sounds and presets keep working).
-
-GATE, FREEZE and TUNE follow CHERD's chord when CHERD is installed.
-
-| wagons | | |
-| --- | --- | --- |
-| ![BOOST](docs/screenshots/wagons-boost.png) | ![GATE](docs/screenshots/wagons-gate.png) | ![FREEZE](docs/screenshots/wagons-freeze.png) |
-| BOOST | GATE | FREEZE |
-| ![TAPE](docs/screenshots/wagons-tape.png) | ![JUNEAUX](docs/screenshots/wagons-juneaux.png) | ![ROTARY](docs/screenshots/wagons-rotary.png) |
-| TAPE | JUNEAUX | ROTARY |
-| ![wagons on fx train](docs/screenshots/wagons-train.png) | | |
-| on fx train: BOOST and JUNEAUX as wagons | | |
-
-| BEIGNET (in wagons) | | TUNE |
-| --- | --- | --- |
-| ![BEIGNET](docs/screenshots/wagons-beignet.png) | ![BEIGNET's presets](docs/screenshots/wagons-beignet-presets.png) | ![TUNE](docs/screens/tune.png) |
-| at POWDERED's values | its presets (HELP) | |
-| ![BEIGNET, GOLDEN](docs/screenshots/wagons-beignet-golden.png) | ![BEIGNET, LOFI](docs/screenshots/wagons-beignet-lofi.png) | |
-| GOLDEN loaded | LOFI loaded | |
-
-Screens captured on an OP-1 Field.
-
-## CHERD 57: the chord sequencer
-
-[CHERD](packs/cherd/README.md) (`cherd.pack`, version 57; CHERD 37 was the release before): chords from one key, a
-sequencer in the synth's sequencer list, with flavors, strum, comp, arp and a FEEL page. New since 37: **NEXT** (under
-the chord's name, the likeliest next chords, by name, ranked on the key picture), fakebook spelling, and **LOCK** (HELP
-held + a flavor key locks that flavor onto every chord). Chains are not in this release (coming in a later one). **[The CHERD manual](packs/cherd/MANUAL.md)**; a one-page
-[quick start](docs/CHERD-quickstart.pdf). The chord font (Field Sans) is inside the pack: nothing else to copy.
-
-| | |
-| --- | --- |
-| ![CHERD](docs/screens/cherd.png) | ![CHERD, another flavor](docs/screens/cherd2.png) |
+![TUNE](docs/screens/tune.png)
 
 ## recstart 15: sound starts the recording
 
@@ -65,34 +23,20 @@ on / off, threshold TE or -60 to -24 dBFS. No files of its own; a one-page [quic
 first key or the first sound starts the take; and a take the sound starts waits until shift is let go, so it never
 records backward. Upgrading from recstart 13: copy the new `recstart.pack` over the old one.
 
-## usage 13: which packs you use
+## engines 3: the clarinet and boarder, synth engines
 
-[usage](packs/usage/README.md) (`usage.pack`, version 13) counts the minutes each pack is used and ranks them on a page in
-settings (shift + COM, T1, 1st knob to PACKS, 2nd knob to USAGE, click the 2nd knob), so the packs you never touch can come
-off the unit. It shows numbers only. Nothing about the music is kept: no notes, no tapes, no sound names. Minutes and
-starts work on any base; the cost columns (sound, screen, memory) need a base that exports `op1f_usage_of` (base 81 or
-later of my own base), on Faust's stock base the page says so. A one-page [quick start](docs/quickstart/usage.pdf).
-
-**New in usage 13:** MINUTES now counts only the time sound or notes went through a pack. An open page no longer counts.
-Upgrading from usage 12: copy the new `usage.pack` over the old one.
-
-![usage's page](docs/screenshots/usage-page.png)
-
-## engines 3: lilith, the clarinet and boarder, synth engines
-
-Three engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
+Two engines in the unit's engine list (shift + T1), **native**: they render in the unit's own voices through
 open-field's engine interface, so TE's T3 effect and fx train apply to them directly, as to TE's own engines.
-TE's velocity sets lilith's loudness; TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
+TE's pitch bend and glide move the clarinet hole by hole. Saved sounds keep working.
 
 **New in engines 3** (`engines-3.zip`): the **clarinet** plays every note at one level and as loud as TE's own engines,
 with a new face and TE's knob row; **boarder**'s bend (shift + arrow) no longer clicks, it is 7.5 dB louder and costs
-about a third less, with a new face and the same knob row. lilith is engines 2's file.
+about a third less, with a new face and the same knob row.
 **Upgrading from engines 2: copy the new `clarinet.pack` and `boarder.pack` over the old ones.** They need base 37 or
 later (open-field 0.19): an older base leaves them out.
 
 | Pack | What it does | Version |
 | --- | --- | --- |
-| [lilith](packs/lilith/README.md) | A mono virtual-analog bass engine: two oscillators into a Moog-style ladder filter with its own decay envelope, an animated face, ten sounds. [Manual](packs/lilith/MANUAL.md), [quick start](docs/lilith-quickstart.pdf). | 16 |
 | [clarinet](packs/clarinet/README.md) | A clarinet: a physical model of the reed and the bore, not samples, an animated face, five sounds. One voice; long notes breathe, slurs change holes. [Manual](packs/clarinet/MANUAL.md), [quick start](docs/clarinet-quickstart.pdf). | 23 |
 | [boarder](packs/boarder/README.md) | An organ, six voices: tonewheels (nine drawbars, percussion, key click, scanner vibrato and chorus, a driven preamp) and two combo-organ modes; twenty sounds and a pianist on T1. Made for the ROTARY wagon. [Manual](packs/boarder/MANUAL.md), [quick start](docs/boarder-quickstart.pdf). | 33 |
 
@@ -100,9 +44,9 @@ The engines sit at TE's own engine level; the clarinet's and boarder's sounds ha
 version wrote into `user/synth_presets/<engine>/` stay as they were: delete that folder before you restart to get these.
 **synthbus is no longer needed:** if `synthbus.pack` is on your unit, delete it.
 
-| lilith | clarinet | boarder |
-| --- | --- | --- |
-| ![lilith's face](docs/screenshots/lilith-face.png) | ![the clarinet's face](docs/screenshots/clarinet-face.png) | ![boarder's face](docs/screenshots/boarder-face-chord.png) |
+| clarinet | boarder |
+| --- | --- |
+| ![the clarinet's face](docs/screenshots/clarinet-face.png) | ![boarder's face](docs/screenshots/boarder-face-chord.png) |
 
 ## vu 36: visualizers on the mixer
 
@@ -204,61 +148,7 @@ screen back, remove themes.pack.
 they fill in again as the tape plays. A new tape starts empty.
 
 **Upgrading from tape views 8:** copy the new `themes.pack` and `theme_89mph.pack` over the ones you have; the other packs
-have not changed. Tape chords on the tape screen need the CHERD 163 beta. Tested on open-field 0.58 (base 88).
-
-## Betas
-
-Packs that work on my unit but have not had enough players yet. Each is a pre-release with its `.pack` and manual; they
-live on the [`beta`](https://github.com/hasis/field-packs-releases/tree/beta) branch. If something breaks, tell me in
-[the issues](https://github.com/hasis/field-packs-releases/issues).
-
-- **SMPL 41**: a sampler engine for the synth and drum tracks. It plays SFZ instruments and SoundFonts you copy onto the
-  unit, and edits them on the unit: record a key, trim it, pitch it, lock it to the tempo, sample a whole synth over MIDI.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/smpl-41-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/smpl/MANUAL.md)
-- **SPOOL 12**: the same player as SMPL with no editor and 31 MiB of sample memory, for big SoundFonts.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/spool-12-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/spool/MANUAL.md)
-- **BTLS 26**: a sequencer of chance. You set how likely each note is, and at every step a spinning bottle picks one.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/btls-26-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/btls/MANUAL.md)
-- **Chief of Staff 37**: up to four sequencers in a row on the synth or the drum, drawn as a staff: chords into an
-  arpeggio, or a split that sends each hand a different way.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/chief-of-staff-37-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/chief%20of%20staff/MANUAL.md)
-- **CHERD 163**: chords from single keys, in your key and scale. pianoman puts chords on the left keys and a lead that
-  follows them on the right, and the tape remembers the chords you record. It works with Chief of Staff.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/cherd-163-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/cherd/MANUAL.md)
-- **seqslots 2**: each synth slot remembers its own sequencer, and it comes back when you switch slots.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/seqslots-2-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/seqslots/MANUAL.md)
-- **snap 9**: quantize while you record. Pick a grid with the 3rd knob's click on the tape screen, and the notes you play
-  wait for the next grid line. Works with CHERD and Chief of Staff 37.
-  [Pre-release](https://github.com/hasis/field-packs-releases/releases/tag/snap-9-beta) ·
-  [manual](https://github.com/hasis/field-packs-releases/blob/beta/packs/snap/MANUAL.md)
-
-| SMPL | | |
-| --- | --- | --- |
-| ![SMPL playing an instrument](docs/screens/betas/smpl-playing.png) | ![SMPL's browser](docs/screens/betas/smpl-browse.png) | ![SMPL editing a key](docs/screens/betas/smpl-edit.png) |
-| playing | browsing the instruments | editing a key |
-
-| BTLS | |
-| --- | --- |
-| ![BTLS playing](docs/screens/betas/btls-playing.png) | ![BTLS's saved patterns](docs/screens/betas/btls-patterns.png) |
-| playing: the bottle lands on Gb2 | saved patterns |
-
-| Chief of Staff | |
-| --- | --- |
-| ![Chief of Staff's staff](docs/screens/betas/chief-of-staff-staff.png) | ![Chief of Staff's presets](docs/screens/betas/chief-of-staff-presets.png) |
-| a split: one hand into CHERD, the other into MAQAM | the presets |
-
-| CHERD |
-| --- |
-| ![CHERD playing G7](docs/screens/betas/cherd-chord.png) |
-| G7, with the next chords to try |
-
-Screens captured on an OP-1 Field.
+have not changed. Tested on open-field 0.58 (base 88).
 
 ## Install
 
@@ -287,4 +177,4 @@ write the files on your unit: take packs only from people you trust.**
 ## Licence
 
 MIT, [LICENSE](LICENSE), 2026 hasis. Third-party parts keep their own licences: [THIRD-PARTY.md](THIRD-PARTY.md)
-(Field Sans inside cherd.pack, OFL: [OFL.txt](OFL.txt); the clarinet's and boarder's published sources). Not affiliated with Moog Music: "Moog-style" names a filter style only. History: [CHANGELOG.md](CHANGELOG.md).
+(the clarinet's and boarder's published sources). History: [CHANGELOG.md](CHANGELOG.md).

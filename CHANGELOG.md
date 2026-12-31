@@ -1,5 +1,8 @@
 # Changelog
 
+**Withdrawn 2026-12-31:** CHERD, lilith, wagons (with BEIGNET), usage, seqbank and every beta (BTLS, Chief of Staff, seqslots, SMPL,
+snap, SPOOL, ZOHAR). The entries below keep their history; the files are no longer here.
+
 ## tape views 9, 2026-12-27
 
 `tape-views-9.zip`: **themes 42** and **theme_89mph 17**; the other packs are tape views 8's files. Built with open-field's

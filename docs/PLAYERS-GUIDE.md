@@ -1,6 +1,6 @@
 # OP-1 Field: Player's Guide to field-packs
 
-Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **fx 1.6** (wagons 24 with BEIGNET, TUNE 30; snowtrain retired) is section 3; **CHERD 55** (cherd 55; named after the pack's version, as CHERD 37 was), its own release with its own [manual](../packs/cherd/MANUAL.md), is section 2; **engines** (native synth engines, each with its own manual: [lilith](../packs/lilith/MANUAL.md), the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md)) is sections 4 to 6; **recstart** is section 7; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
+Everything the released packs add to the OP-1 Field, and how to play them: OS 1.7.3 (+0 or +1) with Faust's open-field. **TUNE** is section 3; the engines (the [clarinet](../packs/clarinet/MANUAL.md) and [boarder](../packs/boarder/MANUAL.md), each with its own manual) are sections 5 and 6; **recstart** is section 7; **vu 34** (the mixer's visualizers, named after vu.pack's version) is section 9; **tape views 2** (the tape screen: lanes, markers, perform, punch, themes and its looks, miditracks) is section 10. Where a feature needs one of my forks of Faust's platform packs (fx train 18+, 8 tracks 13), the text says so; everything else runs on Faust's stock open-field. Pack versions: the [README](../README.md). Gestures were checked against each pack's input code (flash words are quoted as the code prints them).
 
 **How to read the gestures**
 
@@ -25,15 +25,11 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 ### Synth screens
 | Gesture | Does | Pack |
 |---|---|---|
-| T3 list | BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY, BEIGNET, TUNE | wagons, tune |
-| sequencer list | CHERD | cherd |
-| shift + T1 | engine list: lilith | lilith |
-| 1st..4th turn (+ shift) on lilith | cutoff, reso, eg amt, decay (tune, mix, wave, sync) | lilith |
+| T3 list | TUNE | tune |
 | shift + T1 | engine list: clarinet | clarinet |
 | 1st..4th turn (+ shift) on the clarinet | BREATH, BRIGHT, VIBRATO, REED (NOISE, RATE, SCOOP, LEGATO) | clarinet |
 | shift + T1 | engine list: boarder | boarder |
 | 1st..4th turn (+ shift) on boarder | LOW, MID, HIGH, PERC (CLICK, VIB, DRIVE, LEAK / MODE); in a combo mode the 4th is TONE | boarder |
-| HELP on PATTERN, ENDLESS or FINGER | seqbank's banks of patterns | seqbank |
 
 ### Tape screen (tape views 5)
 | Gesture | Does | Pack |
@@ -53,7 +49,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | PERFORM: hold one of the 14 white keys from the lowest F (+ 1st..4th turn) | a punch-in effect while held (and its four values) | punch |
 | PERFORM: a white key held + shift + 4th turn | that effect's RELEASE: 1/64 of a beat to 2 bars | punch |
 | shift + 4th click | the selected track AUDIO <-> MIDI | miditracks |
-| shift + 1st click | the insert browser (3rd knob = channel, 4th = output: MIDI, SYNTH, DRUM, BOTH, PUNCH) | miditracks + seqbank |
+| shift + 1st click | the insert browser, only with seqbank, which is no longer offered (3rd knob = channel, 4th = output: MIDI, SYNTH, DRUM, BOTH, PUNCH) | miditracks + seqbank |
 | shift + 2nd click / shift + 3rd click twice | insert the last pick again / clear the MIDI track | miditracks |
 | REC held on a MIDI track | record notes (without REC: audition only) | miditracks |
 | 3rd knob held + its turn (tape stopped, a MIDI track) | TRANSPOSE the loop or the bar: CHERD's scale steps (shift: semitones) | miditracks |
@@ -65,22 +61,6 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 | mixer key, theme 89MPH | TE's mixer in the 89MPH look | themes |
 | 1st..4th turn on a look | TE's master EQ: LOW, MID, HIGH, ALL | vu |
 
-### CHERD page
-| Gesture | Does |
-|---|---|
-| left octave keys (F..E) | chord flavors (silent) |
-| right octave keys | roots: each key plays a chord; the line under the name: the likely next chords, the big one first |
-| 1st..4th turn | Key, Scale, Spread, Flow |
-| 1st click | FEEL page on / off |
-| 2nd click | strum: off, up, down, alt (on FEEL: SNAP grid) |
-| 3rd click | comp on / off |
-| 4th click | arp on / off |
-| shift held | ARP page; shift + 4th click keeps it open |
-| HELP | one step back: the latched ARP page, then FEEL |
-| *internal builds:* HELP held + 1st / 2nd / 3rd / 4th click | CHAINS: play / stop the chain, save the phrase, chain to TE's PATTERN (seqx) or a MIDI lane (miditracks 47), clear the slot (twice) |
-| *internal builds:* HELP held + 2nd / 3rd / 4th turn | CHAINS: the step's length, the 3rd click's target (PATTERN / LANE), the slot, 1 to 16 |
-| *internal builds:* HELP held + a root | STEP ENTRY (cherd 55): that chord is the chain's next step |
-
 ---
 
 ## 1. Install, safe start, logs
@@ -88,7 +68,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 **Install** open-field first (0.24, base 42, with loader N1 or N2; older bases from 38 work too), with its install page ([open-field](https://github.com/LaP0573/open-field), `docs/guide.md`). Then take the packs you want:
 
 - **With the install page's packs section**, once these packs are in its catalog.
-- **The releases:** download the zip of the release you want from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). snowtrain is retired: delete `snowtrain.pack` if it is on the unit. Coming from fx 1.5.1: replace wagons.pack (wagons 24: the pages in the layout of TE's own effect pages, the same sound). Coming from fx 1.4: replace wagons.pack (wagons 23: BEIGNET and GATE cost less, the same sound). Coming from fx 1.2: replace wagons.pack and delete `beignet.pack` (BEIGNET is in wagons 18). Coming from fx 1.1: replace snowtrain.pack and wagons.pack too. Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
+- **The releases:** download the zip of the release you want from [the releases repository](https://github.com/hasis/field-packs-releases/releases), unzip, and copy the `.pack` files from its `packs/` folder (each zip's README says what is in it). Coming from fx 1.0: delete `autotune.pack` (TUNE is `tune.pack` now; with both there the loader keeps `autotune.pack` and leaves `tune.pack` out).
 - **By hand:** put the unit into disk mode, copy the `.pack` files (from the release zip, or built) into the folder `packs`, leave disk mode, switch the unit off and on. In the bootloader's drive mode the folder is `user/pk`. To take a pack away, delete its file there.
 
 **Safe start.** Hold **HELP** while you power on. No packs load. Use this when a pack stops the unit from starting; the disk mode still shows the folder `packs`, so you can delete or replace the file.
@@ -97,108 +77,7 @@ Everything the released packs add to the OP-1 Field, and how to play them: OS 1.
 
 ---
 
-## 2. CHERD: chords from one key
-
-CHERD is a sequencer. With it on, every key plays a full chord from the key and scale you set. It is its own release (`cherd-56.zip`; CHERD 37 before it). The full manual, chords, flows, scales and all: [packs/cherd/MANUAL.md](../packs/cherd/MANUAL.md); one-page quick start: [CHERD-quickstart.pdf](CHERD-quickstart.pdf). This chapter is the short version.
-
-**Turn it on.** In synth mode, open the sequencer list (shift + the sequencer key). CHERD is the eighth entry. Switching the sequencer off keeps CHERD's page.
-
-**The keyboard.**
-
-- **Left octave (F to E): flavors.** These are silent. Hold one or more while you play a root.
-  F add6, F# dim, G sus2, G# minor, A sus4, A# major, B add9, C 9th, C# ALT, D 7th, D# dom7, E Spice.
-  A quality (major, minor, dim, sus2, sus4) is one key, the latest held. Extensions add up.
-  A flavor held when you strike a root stays with that chord until you let go of the root. A flavor pressed after the strike only lasts while you hold it (tap sus4, let go to resolve).
-- **LOCK (cherd 50): HELP + a flavor key.** Hold HELP and press a left key (Spice, 7th, minor ...): that flavor is locked in, on every chord, as if you kept holding it. HELP + the same key again lets it go. Lock as many extensions as you like and one quality (locking another quality replaces it); a quality you hold still wins over the locked one, and keys you hold add on top. A locked key is a large white dot on the key picture and the top line flashes LOCK SPICE for a moment (UNLOCK SPICE when you let it go; hints off too; cherd 57: it no longer covers the left octave); with Spice locked the colours ripple just as while you hold it (cherd 52). The locks are saved with the tape. With REC held the gesture works too and never starts the tape.
-- **HELP alone** acts when you let it go: one step back (the latched ARP page, then FEEL); on the main page nothing. HELP with a key, click or turn under it does not step back. On CHERD's page HELP is CHERD's alone (cherd 54).
-- **Right octave: roots.** Each key plays its chord.
-- **Held flavors add up, all of them (cherd 49).** Every key you hold sounds and the name says it: sus4 + 9th is C9sus4, sus2 + 7th C7sus2, minor + add9 + add6 C-6/9, dom7 + add6 C13, dim + 9th the m9b5. Sus2 and Sus4 are fixed (1 2 5, 1 4 5) like Major and Minor; add6 is the major sixth on any degree. The few notes left out on purpose are listed in `packs/cherd/README.md` (Theory).
-- **Spelling (cherd 49).** A Key keeps one name whatever the Scale (major-type scales: Db Eb F# Ab Bb; minor-type: C# Eb F# G# Bb), and every scale note its own letter, double sharps included (G# harmonic minor has F##). Pentatonic and blues scales are spelled from their parent (C# minor pentatonic: C# E F# G# B; the blue note is the flat five). Chords outside the scale are spelled by their job: borrowed bII bIII bVI bVII flat (Cb and Fb in Ab major), the tritone substitute flat, a diminished leading-tone chord sharp (B#o in C# minor), flat when it comes down a semitone (Em7 Ebo7 Dm7); a borrowed chord that would need a double flat takes the plain letter (bVI in Db major is A). 7alt is spelled 1 b9 #9 3 #11 b13 b7. The key picture's letters follow (B# on the C key). The numeral: I7 IV7 V7, V/ii, ø7 and o7, + for augmented. Names only: the notes are the same.
-- **NEXT (cherd 47, in CHERD 55).** After a chord, the small line under its name is what to play next: the big white name first, then two smaller grey ones; play the key of a name's first letter or simply the key with the big white box 1 on the key picture (the Field's own keyboard, F to E twice, the right octave labelled with note names; 2 and 3 are the smaller grey boxes). To hide NEXT, the note names and the numeral: settings > PACKS > cherd > hints off. The names are the chords CHERD would play there now, flavors held included; before the first chord the line shows the key's own chord, with the sequencer off it is gone. They follow the chord's quality first (cherd 49: A7 goes to Dm, Db7 to C, the Neapolitan to V, G#o up to Am), then the key's harmony and the Flow (jazz: ii V and the tritone substitute; gospel: IV I; rock: I bVII IV; django: the Andalusian run ...). Under the 1st knob the page names the chord's place in the key (ii, V, bVII).
-- **Octave arrows** work over a held chord. For a second the page shows the octave under the 4th knob: OCT +1, OCT 0, OCT -2.
-- **Recording.** With **REC** held, the flavor keys go to CHERD only. Only a root starts the tape.
-
-**Main page knobs.**
-
-| Knob | Turn | Click |
-|---|---|---|
-| 1st | **Key** (circle of fifths) | FEEL page on / off |
-| 2nd | **Scale**: off, major, minor, dorian, mixolydian, lydian, phrygian, locrian, harmonic, melodic, and 25 more (the screen shortens them: dor, mixo, lyd, phr, loc, harm, mel) | **Strum**: off, up, down, alt |
-| 3rd | **Spread**: close, open, wide, bass, lead (lead = single notes) | **Comp** on / off |
-| 4th | **Flow**: off, color, jazz, pop, soul, gospel (gosp), bossa, ambient (amb), blues, rock, monk, django | **Arp** on / off |
-
-Chord names show in fakebook style (Field Sans, from Petaluma Script). The font is inside cherd.pack: nothing to copy.
-
-**FEEL page (1st click).** The knobs become Smooth (voice leading), Swing (even, swing, triplet), Human (tight, loose, drunk) and the comp pattern (stab, chrl, pump, sync, pompe; *pompe* is gypsy-jazz la pompe). The 2nd click on FEEL cycles **SNAP**: OFF, 1/16, 1/8, 1/4, 1/32, 1/8T, 1/16T. (While the tape records, the chords wait for the next grid line.)
-
-**ARP page.** Hold **shift** on the CHERD page. The knobs become mode (up, down, up-down, random), rate (1/4, 1/8, 1/8T, 1/16, 1/16T, 1/32), gate (10-100 %) and octaves (1-3). **shift + 4th click** keeps the ARP page open, so you can play with both hands; shift + 4th click again lets it go. While the ARP page is up, the 1st click only closes it. The 2nd and 3rd clicks stay strum and comp on the ARP page (the 2nd is SNAP if the FEEL page is under it).
-
-**HELP** steps back: first the kept ARP page, then the FEEL page. On the main page a HELP tap does nothing.
-
-**Saved:** `user/pf/cherd/cherd.bin`. Key, scale, flow and smooth are shared by all synth slots. Spread, strum, comp, arp and feel are per slot.
-
-**Chains (cherd 51; steps, clear, lanes and per tape in cherd 55).** *Coming in a later release; internal builds only (`make cherd-internal`). CHERD 56's `cherd.pack` has no chains: there HELP held + a click or the 2nd..4th knob does nothing, and HELP + a root plays the chord.* CHERD keeps the phrase you play: the last 16 chords you struck
-by hand, each with its root, the flavors it was struck with (held and locked), when it came and how long you held it
-(to the 16th); two bars with no key held start a new phrase. Hold **HELP** and the band under the knobs shows two
-lines: what a turn sets (STEP, TARGET, SLOT) over what a click does (PLAY, SAVE, TO PATTERN / TO LANE, CLEAR):
-
-| Gesture | Does |
-|---|---|
-| HELP + 2nd click | saves the phrase as a chain in the slot (SAVED 4 CHORDS) |
-| HELP + 4th turn | the slot, 1 to 16 (CHAIN 3 at the top right) |
-| HELP + 1st click | the chain plays round and round on CHERD's clock; again to stop (at once with the tape stopped, on the next downbeat while it rolls) |
-| HELP + 4th click, twice | clears the slot: AGAIN TO CLEAR, then within a second and a half CLEARED |
-| HELP + a root | **step entry**: the chord goes in as the chain's next step and sounds while you hold it (STEP 3/16 G7 2 BARS). No timing needed. Flavors: hold them before HELP, or lock them (HELP + a left key) |
-| HELP + 2nd turn | the length of a step: 1/16, 1/8, 1/4, 1/2, 1 BAR, 2 BARS |
-| HELP + 3rd turn | the 3rd click's target: left TO PATTERN, right TO LANE |
-| HELP + 3rd click | TO PATTERN: the chain becomes TE's synth PATTERN (needs seqx), replacing what was there: 16 steps, the chords' lengths as seqx's. TO LANE: the chords land as notes on the selected MIDI track at the play-head (needs miditracks 47, tape stopped): IN LANE 12 NOTES |
-
-A chain plays the way keys do: Key, Scale, Flow, Spread, strum, comp, arp and the flavors you hold now all apply.
-Save the pattern you had in seqbank first if you want to keep it. **Chains follow the tape** (16 slots a tape,
-`user/pf/cherd/tape<N>.chn`, with a base that keeps files per tape: open-field PR #55, pending); without it they are one set
-for the unit, `user/pf/cherd/chains.bin`. Details: [MANUAL.md, chapter 10b](../packs/cherd/MANUAL.md).
-
-**Works with:** GATE, FREEZE and TUNE follow CHERD's chord or scale when CHERD is installed.
-
----
-
-## 3. The fx packs: wagons (with BEIGNET), TUNE
-
-The **fx** release (fx 1.6): effect packs that work together (BEIGNET, beignet.pack in fx 1.2, is in wagons
-18; upgrading: delete beignet.pack), on Faust's stock open-field and on ours. GATE,
-FREEZE and TUNE follow CHERD's chord when CHERD (section 2) is installed.
-
-### 3.1 Where the effects ride
-
-**snowtrain is retired** (December 2026; fx 1.4's zip still holds snowtrain 24): delete `snowtrain.pack` from the
-unit. The effects ride **Faust's fx train**: the wagons pack's effects (3.2), BEIGNET and TUNE on its wagons, and in
-the T3 effect list of each synth sound, drum sound and the master. Trains per tape track in fx train are a follow-up.
-
-### 3.2 wagons: seven effects in TE's lists
-
-Seven effects in one pack (**wagons**: the six below and BEIGNET, 3.3), plus **TUNE** from tune.pack. They show up in TE's own effect lists (T3) for every synth sound, every drum sound and the master. They save with the sound, and TE's LFOs can move them. Each one shows its own face on T3, rides fx train's wagons, and on our fx train fork (19) shows its own wagon picture (Faust's fx train, 17 and 18, draws the TE effect it rides).
-
-On Faust's fx train 18 (the one the install page gives now) these effects, and BEIGNET, play on a wagon, but a tap on that wagon opens nothing: fx train 18 opens no pack effect's page, by its own rule. Pick the effect as the sound's own (shift + T3) or on the master to use its face.
-
-| Effect | 1st knob | 2nd knob | 3rd knob | 4th knob |
-|---|---|---|---|---|
-| **BOOST** (drive, rocket face) | drive | tone | level (to +12 dB) | mix |
-| **GATE** (tempo-synced chopper) | depth | pattern: 1/4, 1/8, 1/16, 1/8t, stab, chrl, sync, trnc | length | smooth |
-| **FREEZE** | hold | pitch | follow | smear |
-| **TAPE** | wow | flutter | saturate | age |
-| **JUNEAUX** (Juno chorus) | mode: I, II, I+II | mix | depth | tone |
-| **ROTARY** (rotary speaker cabinet) | speed: brake, chorale, tremolo | drive | balance (drum to horn) | accel (the rotors' weight) |
-| **TUNE** (tune.pack, 3.4) | tune | retune | harmony | blend |
-
-To leave an effect page, press **T3**. The knob clicks do nothing on effect pages, as on TE's own.
-
-**Limits.** Each effect stands in for one of TE's effects inside the firmware (BOOST: punch, GATE: nitro, FREEZE: grid, JUNEAUX and ROTARY: CWO, TAPE and TUNE: phone). It still appears under its own name.
-
-### 3.3 BEIGNET: a mastering sweetener (wagons.pack)
-
-**BEIGNET** (in wagons.pack since wagons 18; it was beignet.pack: delete that file when upgrading, sounds and presets keep working) is a mastering sweetener for the whole mix. On the mixer, open the master effect's list (T3) and pick `beignet`. It also shows in every synth and drum sound's list. Knobs: 1st GLUE (compressor), 2nd TONE (dark to bright tilt), 3rd WIDTH (mono to x2, the lows stay mono), 4th LOUD (drive and saturation). A -1 dBFS limiter is always on. **HELP** on its page opens the presets list: 1st knob turn moves, click loads, shift + click saves (twice over a full slot), HELP or T3 goes back. Files are `user/pf/beignet/NN.txt`, with nine factory presets: PLAIN, POWDERED, GOLDEN, CRISPY, PUFFY, LOFI, CLUB, DRUM BUS, EXTRA SUGAR. The face shows the preset's name top right, with `*` once you've turned a knob away from it. T3 switches it off and on, and the page flashes `FX OFF` / `FX ON`. Its face is a beignet: puffier with GLUE, a darker crust with TONE, wider with WIDTH, more sugar with LOUD. It rides punch.
-
-### 3.4 TUNE: pitch correction (tune.pack)
+## 3. TUNE: pitch correction (tune.pack)
 
 **shift + HELP** in any mode opens the TUNE page. Plain HELP or shift + HELP closes it. Since tune 29, on the tape screen while markers.pack is there, shift + HELP is markers' (HELP + shift + key clears a marker): open TUNE from any other screen.
 
@@ -215,28 +94,6 @@ To leave an effect page, press **T3**. The knob clicks do nothing on effect page
 - It starts bypassed at power-on. Settings last for the session only.
 
 **TUNE as an effect:** TUNE is also in TE's T3 lists. Its page shows these knobs, as TE's knobs move them. The bottom line then starts with "effect" and has no MONITOR (that belongs to the input).
-
----
-
-## 4. lilith: a synth engine (engines 3)
-
-**lilith** (lilith.pack) is a mono virtual-analog bass engine: two oscillators (saw to square; the second tunable, with
-hard sync) into a four-pole ladder low-pass in the Moog style, with a decay envelope on the cutoff. **shift + T1** opens
-TE's engine list: pick **lilith**. T1 then shows her animated face. Her own [manual](../packs/lilith/MANUAL.md) has every
-detail.
-
-| Knob | Turn | shift + turn |
-|---|---|---|
-| 1st | **cutoff** | **tune**: the second oscillator, an octave down to an octave up, unison in the middle |
-| 2nd | **reso** | **mix**: first oscillator, both, second |
-| 3rd | **eg amt**: how far each note opens the filter | **wave**: saw to square |
-| 4th | **decay** of that envelope | **sync**: off (lower half), on (upper half) |
-
-- **Sounds:** acid, bass, brass, funk bass, glide lead, prog lead, seq bass, squelch, sync, tortoise, in
-  `user/synth_presets/lilith/`. A sound saved on lilith keeps her.
-- TE's T2 (amplitude envelope) and T4 (LFO) work on her as on any engine. CHERD plays on her.
-- **T3:** TE's T3 effect and fx train work on her directly (native, as TE's own engines). TE's velocity sets
-  her loudness.
 
 ---
 
@@ -477,24 +334,6 @@ effects go to the speaker and outputs, not to a tape recording. While EDIT is op
   show muted in the lanes since lanes 104 / themes 19).
 
 Little time on a unit so far: the song's EDIT (partly passed), PUNCH lanes (partly passed) and their knob moves, the 89MPH mixer.
-
----
-
-## 11. usage: which packs you use (usage.pack)
-
-usage counts the minutes each pack is used and lists them on a page in settings, so the packs you never touch can come off
-the unit. It shows numbers only: nothing about the music is kept, no notes, no tapes, no sound names.
-
-**Open it:** shift + COM, T1 (settings), turn the 1st knob to the list PACKS, turn the 2nd knob to USAGE, click the 2nd knob.
-On the page the 1st knob scrolls, a click of the 1st knob switches the order (MINUTES or COST), and T1 goes back to the pack
-list. HELP shows a card that says what each column means. Any mode key (synth, drum, tape, the sequencer) also leaves the page.
-
-**What it shows:** the hours the unit has been on and the starts, then one row per pack: its MINUTES in use, and, on a base that exports
-`op1f_usage_of` (base 81 or later of my own base), its SOUND % and SCREEN % (its share of the sound's and the display's time) and
-MEM K (memory held). On Faust's stock base the page shows minutes and starts only, and the foot says NEEDS BASE 81+.
-
-**A dash in MINUTES means "not counted", not "unused".** A pack played only by hotkeys or tape hooks (markers, lanes, punch and
-similar) cannot be counted. 0 means counted and none. The counts live in `user/pf/usage/usage.txt`.
 
 ---
 

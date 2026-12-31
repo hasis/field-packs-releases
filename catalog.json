@@ -1,30 +1,5 @@
 [
   {
-    "id": "wagons",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "effects",
-      "mixer"
-    ],
-    "description": "Seven effects in TE's effect lists: BOOST, GATE, FREEZE, TAPE, JUNEAUX, ROTARY, and BEIGNET, a mastering sweetener for the master.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/wagons.pack",
-    "follow": "main",
-    "version": 24,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "beignet",
-        "place": "beignet"
-      }
-    ],
-    "picture": {
-      "path": "packs/wagons/picture.png"
-    }
-  },
-  {
     "id": "tune",
     "author": "hasis",
     "status": "listed",
@@ -60,49 +35,6 @@
     "folders": [],
     "picture": {
       "path": "packs/recstart/picture.png"
-    }
-  },
-  {
-    "id": "cherd",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "sequencing"
-    ],
-    "description": "CHERD: a chord sequencer in the synth's sequencer list. Keys play chords, with flavors, strum, comp, arp and a FEEL page.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/cherd.pack",
-    "follow": "main",
-    "version": 57,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "cherd",
-        "place": "cherd"
-      }
-    ],
-    "picture": {
-      "path": "packs/cherd/picture.png"
-    }
-  },
-  {
-    "id": "lilith",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "library"
-    ],
-    "description": "lilith: a mono virtual-analog bass engine in the synth's engine list, a ladder filter, an animated face and ten sounds.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/lilith.pack",
-    "follow": "main",
-    "version": 16,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [],
-    "picture": {
-      "path": "packs/lilith/picture.png"
     }
   },
   {
@@ -539,30 +471,6 @@
     ],
     "picture": {
       "path": "packs/miditracks/picture.png"
-    }
-  },
-  {
-    "id": "usage",
-    "author": "hasis",
-    "status": "listed",
-    "categories": [
-      "tools"
-    ],
-    "description": "usage: counts the minutes each pack is used and ranks them on a page in settings (PACKS > USAGE). On base 81+ also sound, screen, memory.",
-    "repository": "https://github.com/hasis/field-packs-releases",
-    "path": "packs/usage.pack",
-    "follow": "main",
-    "version": 13,
-    "firmware": "1.7.3",
-    "needs": [],
-    "folders": [
-      {
-        "name": "usage",
-        "place": "usage"
-      }
-    ],
-    "picture": {
-      "path": "packs/usage/picture.png"
     }
   }
 ]
