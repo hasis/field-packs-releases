@@ -17,8 +17,7 @@ Version 129, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs noth
   more). The page follows the selected track, so TE's track keys scroll it. A short flash names what you see:
   `LANES 8`, `LANES 5-8`, `LANE 6`.
 - **tall lanes** (settings > PACKS > lanes, off at first): on TE's own tape screen TE's header stays, its ruler moves up
-  under it and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform and MIDI
-  notes. TE's loop sign and speed (in per cent) sit top right, beside TE's input meter, squeezed into the header; TE's
+  under it and the lanes fill the screen below (8 tracks: about 15 px a lane instead of 5), with the waveform. TE's loop sign and speed (in per cent) sit top right, beside TE's input meter, squeezed into the header; TE's
   timecode stays where TE draws it. The zoom (HELP + 4th turn) then runs tall 8 / 4 / 2 / 1, `TAPE`
   (TE's screen with its 8 rows), `TAPE 1-4` / `TAPE 5-8`. Tall lanes stay off while a theme paints the tape screen. With
   **markers** installed its flags hang above the moved ruler (at the `TAPE` steps in TE's own layout again).
@@ -30,10 +29,9 @@ Version 129, OS 1.7.3 (the +0 and +1 releases both work), open-field. Needs noth
   stands beside the track's digit and on the lanes' tags.
 - **Packs that draw on the tape** (Faust's tape automation) put their marks on the lanes, on a base from 55.
 - **Cuts:** two clips touching on a track keep TE's own colours, so the cut between them shows.
-- With **miditracks** installed, MIDI tracks' notes are drawn in TE's rows.
 - With **themes** and a look installed, the look draws the tape screen; lanes then gives it the waveform and the zoom.
 - **Without the others:** no markers = no flags (lanes then does markers' time zoom, HELP + 2nd turn, itself: 1 to 32 bars,
-  doubling); no miditracks = no notes; no 8 tracks = 4 lanes.
+  doubling); no 8 tracks = 4 lanes.
 
 ## Files on the unit
 

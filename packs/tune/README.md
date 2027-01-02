@@ -2,8 +2,8 @@
 
 **Quick start (one page):** docs/quickstart/tune.pdf (preview).
 
-**TUNE: pitch correction on the input, and as an effect.** TUNE corrects the live input (mic, line in, USB) to a key or
-to CHERD's chord, with harmonies, on its own page; and it is a **TUNE** effect in TE's effect lists (T3) for every
+**TUNE: pitch correction on the input, and as an effect.** TUNE corrects the live input (mic, line in, USB) to a key,
+with harmonies, on its own page; and it is a **TUNE** effect in TE's effect lists (T3) for every
 sound, and a wagon on fx train. Part of the **fx** release. The pitch tracking and correction are Kristaps
 Dreija's Auto Tune for the OP-XY ([xy-machines](https://github.com/kristapskristaps/xy-machines), MIT; see the third-party notices).
 
@@ -19,7 +19,7 @@ Version 30, level 8, for OP-1 Field OS 1.7.3 (the +0 and +1 releases both work) 
 
 ![TUNE page](pictures/page.png)
 
-**shift + HELP page**: the microphone, the scale or chord it follows, the note it tunes to, the meter, TUNE, RETUNE,
+**shift + HELP page**: the microphone, the key it follows, the note it tunes to, the meter, TUNE, RETUNE,
 HARMONY, BLEND. A render (texts in a stand-in font).
 
 ## Gestures
@@ -34,8 +34,8 @@ markers.pack is there, shift + HELP is markers' (its HELP + shift + key clears a
 | 3rd | HARMONY: off, 3rd up, 3rd down, double, thirds, triad, octaves, choir | SNAP: AUTO, SCALE, KEY |
 | 4th | BLEND (harmony level) 0 % to 100 % | MONITOR on / off |
 
-SNAP is where the target notes come from: AUTO follows CHERD (its sounding chord, else its scale), SCALE CHERD's scale,
-KEY the page's own key; the bottom line shows the result ("cherd chord", "cherd scale", a key, "chromatic"). MONITOR
+SNAP is where the target notes come from. Pick **KEY** to use the key you set. AUTO and SCALE read a chord pack that is
+no longer offered; without it every semitone counts. The bottom line shows the result (a key, or "chromatic"). MONITOR
 sends the tuned voice through the synth bus so T3 and fx train play on it (synth mode; it turns TE's input on). It
 starts bypassed at power-on; settings last for the session.
 
@@ -46,7 +46,7 @@ Knobs are the 1st to 4th encoder from the left; "A + B" means hold A, then press
 ## Needs and works with
 
 - Needs: base.pack (level 8). Nothing else.
-- Works with (optional, none needed): cherd (the notes follow CHERD's chord or scale), synthbus (MONITOR through synthbus; without it TUNE takes the bus place itself), fx train 18+ (TUNE's own wagon picture).
+- Works with (optional, none needed): fx train 18+ (TUNE's own wagon picture).
 
 ## Settings
 
@@ -64,6 +64,5 @@ None.
 
 ## Install
 
-From the fx release zip (see the repository's README): unit in disk mode, copy `tune.pack` into the folder
-`packs` (drive mode: `user/pk`), leave disk mode, switch the unit off and on. Or with open-field's install page once it
-is listed. **Holding HELP while switching on starts with no packs.**
+From [`packs/`](..): unit in disk mode, copy `tune.pack` into the folder
+`packs` (drive mode: `user/pk`), leave disk mode, switch the unit off and on. Or with open-field's install page. **Holding HELP while switching on starts with no packs.**

@@ -65,7 +65,7 @@ In TE's settings (shift + COM, then T1), PACKS, RECSTART (the base keeps them in
 
 | Option | Choices | What it does |
 | --- | --- | --- |
-| auto start | **on** / off | off: sound no longer starts a take and there is no flash (miditracks then says WAITING: KEY OR PLAY); a key still starts an armed take, as with REC held |
+| auto start | **on** / off | off: sound no longer starts a take and there is no flash; a key still starts an armed take, as with REC held |
 | threshold | **TE**, -60, -54, -48, -42, -36, -30, -24 | TE: TE's THRESHOLD (-48 to 0 dBFS). A number: recstart's own level in dBFS, below TE's reach down to -60 |
 
 Eight words is the most a list may have; for a level above -24 dBFS use TE's THRESHOLD. On a base before 32 there is no
@@ -74,8 +74,7 @@ settings entry: auto start on, threshold TE.
 ## Needs and works with
 
 - Needs: base.pack (level 6; the settings entry on any base from 32, open-field's stock bases included). Nothing else: it draws its own waiting flash.
-- Works with (optional, none needed): cherd (recstart's PLAY goes through CHERD's key entry when both are there; nothing
-  to set); deck, a tape screen of its own (while it paints its header the flash stands aside: that
+- Works with (optional, none needed): deck, a tape screen of its own (while it paints its header the flash stands aside: that
   header says ARM).
 
 ## Bases

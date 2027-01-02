@@ -1,13 +1,11 @@
 # perform
 
 The PERFORM face and the song arranger on the tape screen. Part of **tape views 10**. Version 15. **Needs
-[markers](../markers/README.md).** Works with [themes](../themes/README.md) (the face in a look), [punch](../punch/README.md)
-(effects on the face), [miditracks](../miditracks/README.md). Without markers it does not load; without themes it
+[markers](../markers/README.md).** Works with [themes](../themes/README.md) (the face in a look) and [punch](../punch/README.md)
+(effects on the face). Without markers it does not load; without themes it
 draws its own plain face; without punch the face has no effects.
 
-| 89MPH | CONSOLE |
-| --- | --- |
-| ![The PERFORM face in 89MPH: the markers as a set list](89mph-perform.png) | ![The PERFORM face in CONSOLE](console-perform.png) |
+![The PERFORM face in 89MPH: the markers as a set list](89mph-perform.png)
 
 ## The face
 
