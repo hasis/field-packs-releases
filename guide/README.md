@@ -9,7 +9,7 @@ The packs' gestures, played on a line drawing of the OP-1 Field. Plain static fi
 python3 -m http.server 8765 --directory guide
 ```
 
-then open http://localhost:8765/ (`#cherd` etc. opens that pack's card).
+then open http://localhost:8765/ (`#markers` etc. opens that pack's card).
 
 ## Add a pack
 
@@ -46,6 +46,6 @@ only in the CSS. Body text is the system font.
 Gestures and words come from the packs' READMEs and CHANGELOG.md only.
 
 A pack may carry `section` (its heading; packs are listed in order, a heading where it changes), `shot` (a card picture),
-`looks` ([{id, name, version, line, shot}], a group card's looks), `beta: true` (a beta tag and note) and `doc` (the docs link, a path after github.com/hasis/field-packs-releases/blob/, e.g. `beta/packs/smpl/MANUAL.md`; default main's README). A step may carry `why`: one or two plain sentences under the step text, for a control that needs explaining (CHERD's Spread, Flow, FEEL).
+`looks` ([{id, name, version, line, shot}], a group card's looks), `beta: true` (a beta tag and note) and `doc` (the docs link, a path after github.com/hasis/field-packs-releases/blob/, e.g. `main/packs/vu/README.md`; default main's README). A step may carry `why`: one or two plain sentences under the step text, for a control that needs explaining.
 
 Light / dark: the system setting, or the header toggle (kept in localStorage). Colours are CSS custom properties in `style.css` (`:root` and `:root[data-theme="dark"]`); the device and the shots look the same in both.

@@ -1,240 +1,6 @@
 {
   "packs": [
     {
-      "id": "miditracks",
-      "name": "miditracks",
-      "version": 57,
-      "line": "Any tape track can be a MIDI track: record notes against the tape, play them to the synth, the drum or MIDI out.",
-      "gestures": [
-        {
-          "title": "Make a track MIDI",
-          "does": "The selected track AUDIO <-> MIDI.",
-          "steps": [
-            {
-              "say": "On the tape screen, pick a track",
-              "press": [
-                "tape",
-                "t3"
-              ],
-              "shot": "img/mt-t3.png"
-            },
-            {
-              "say": "Hold shift, click the 4th knob: the flash names it (T3 CH3 MIDI)",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k4"
-              ],
-              "shot": "img/mt-t3-midi.png",
-              "why": "MIDI is the notes (which key, how hard, when), not the sound, so you can still change the instrument after recording. A MIDI track keeps such notes against the tape instead of audio and plays them to the synth, the drum or MIDI out. Any track 1-4 can be one; 8 tracks adds 5-8."
-            }
-          ]
-        },
-        {
-          "title": "Record notes",
-          "does": "REC held on a MIDI track records: play keys or send MIDI in. Playing without REC only auditions.",
-          "steps": [
-            {
-              "say": "Pick the MIDI track",
-              "press": [
-                "t3"
-              ],
-              "shot": "img/miditracks-record-notes-0.png"
-            },
-            {
-              "say": "Hold REC, play keys",
-              "hold": [
-                "rec"
-              ],
-              "press": [
-                "c4",
-                "e4",
-                "g4"
-              ],
-              "shot": "img/miditracks-record-notes-1.png"
-            }
-          ]
-        },
-        {
-          "title": "ROUTING page",
-          "does": "The ROUTING page of the selected MIDI track: channel, output, to track, section (a transpose).",
-          "steps": [
-            {
-              "say": "Hold the 4th knob, click the 3rd",
-              "hold": [
-                "k4"
-              ],
-              "press": [
-                "k3"
-              ],
-              "shot": "img/mt-routing.png",
-              "why": "The page shows where the track goes (e.g. T6 > SYNTH > T7), with a knob for each setting."
-            },
-            {
-              "say": "1st CHANNEL (1-16), 2nd OUTPUT (MIDI, SYNTH, DRUM, BOTH, PUNCH), 3rd TO TRACK (off or an audio track), 4th SECTION",
-              "turn": [
-                "k1+",
-                "k2+",
-                "k3+",
-                "k4+"
-              ],
-              "shot": "img/mt-routing-set.png",
-              "why": "CHANNEL: the MIDI channel. OUTPUT: where the notes play: MIDI out, the synth, the drum, BOTH, or PUNCH (the notes hold punch's effects). TO TRACK: the audio track GO selects, kept with the tape. SECTION: transposes the loop, as the 3rd knob's hold does (shift: semitones)."
-            },
-            {
-              "say": "With a TO TRACK set, the 3rd click is GO: that track is selected, the MIDI track plays on to the synth, so REC + PLAY records it there",
-              "press": [
-                "k3"
-              ],
-              "shot": "img/mt-routing-go.png",
-              "why": "To put a MIDI part onto an audio track: you hear it on the synth, and REC + PLAY records it there. GO only selects the track."
-            },
-            {
-              "say": "HELP, T1-T4, the tape key or the same gesture close it",
-              "press": [
-                "help"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Insert browser",
-          "does": "Genres, slots, NOW / MIDI FILES (needs seqbank, which is no longer offered). A click on a slot inserts it (tape stopped).",
-          "steps": [
-            {
-              "say": "Hold shift, click the 1st knob",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k1"
-              ],
-              "shot": "img/mt-browser.png",
-              "why": "Inserting puts a slot from seqbank's genres, or a MIDI file, onto the MIDI track. The tape has to be stopped."
-            },
-            {
-              "say": "3rd knob: MIDI channel. 4th knob: output (MIDI, SYNTH, DRUM, BOTH, PUNCH)",
-              "turn": [
-                "k3+",
-                "k4+"
-              ],
-              "shot": "img/mt-browser.png"
-            }
-          ]
-        },
-        {
-          "title": "Insert the last pick again",
-          "does": "The last pick from the insert browser, once more.",
-          "steps": [
-            {
-              "say": "Hold shift, click the 2nd knob",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k2"
-              ],
-              "shot": "img/miditracks-insert-the-last-pick-again-0.png"
-            }
-          ]
-        },
-        {
-          "title": "Transpose the loop",
-          "does": "Tape stopped: the loop (or the bar under the play-head) a step of CHERD's scale a detent (no CHERD: semitones). One TE undo takes the hold back.",
-          "steps": [
-            {
-              "say": "Hold the 3rd knob and turn it",
-              "hold": [
-                "k3"
-              ],
-              "turn": [
-                "k3+"
-              ],
-              "why": "Moves the notes up or down. With CHERD, a detent is a step of CHERD's scale, so the notes stay in its key; without CHERD, a semitone.",
-              "shot": "img/mt-transpose.png"
-            },
-            {
-              "say": "shift too: semitones",
-              "hold": [
-                "k3",
-                "shift"
-              ],
-              "turn": [
-                "k3+"
-              ],
-              "shot": "img/miditracks-transpose-the-loop-1.png"
-            }
-          ]
-        },
-        {
-          "title": "Clear the MIDI track",
-          "does": "The whole MIDI track (tape stopped).",
-          "steps": [
-            {
-              "say": "Hold shift, click the 3rd knob",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k3"
-              ],
-              "shot": "img/miditracks-clear-the-midi-track-0.png"
-            },
-            {
-              "say": "Again within 1.5 s",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k3"
-              ],
-              "shot": "img/miditracks-clear-the-midi-track-1.png"
-            }
-          ]
-        },
-        {
-          "title": "EDIT in the PATTERN grid",
-          "does": "The MIDI track's bar in TE's grid.",
-          "steps": [
-            {
-              "say": "On the PATTERN screen: hold shift, click the 4th knob",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k4"
-              ],
-              "why": "EDIT puts the MIDI track's bar into TE's PATTERN grid, so you change its notes there.",
-              "shot": "img/miditracks-edit-in-the-pattern-grid-0.png"
-            },
-            {
-              "say": "shift + 4th turn: next bar",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/miditracks-edit-in-the-pattern-grid-1.png"
-            },
-            {
-              "say": "shift + 4th click again: write it back",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "k4"
-              ],
-              "why": "Writes the edited bar back onto the tape's MIDI track.",
-              "shot": "img/miditracks-edit-in-the-pattern-grid-2.png"
-            }
-          ]
-        }
-      ],
-      "section": "tape"
-    },
-    {
       "id": "markers",
       "name": "markers",
       "version": 113,
@@ -753,22 +519,6 @@
           ]
         },
         {
-          "title": "Record punches into a PUNCH lane",
-          "does": "With miditracks, a MIDI track set to the output PUNCH plays effects from its notes while the tape plays.",
-          "steps": [
-            {
-              "say": "On the face, with a PUNCH track selected, hold REC and play the effect keys (here VERB).",
-              "why": "The knobs you turn on a held effect are recorded too.",
-              "hold": [
-                "rec"
-              ],
-              "press": [
-                "f4"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Punch on vu's looks",
           "does": "With vu installed, the keys can hold the effects over vu's mixer looks too.",
           "steps": [
@@ -786,7 +536,7 @@
       "id": "themes",
       "name": "themes",
       "version": 32,
-      "line": "Draws the tape screen, the PERFORM face and the mixer in a look. Needs a look pack: theme_89mph or theme_console.",
+      "line": "Draws the tape screen, the PERFORM face and the mixer in a look. Needs its look pack, theme_89mph.",
       "shot": "img/theme_89mph-tape.png",
       "looks": [
         {
@@ -795,13 +545,6 @@
           "version": 14,
           "line": "A car head unit's segment readouts and dot-matrix lanes on the tape screen, the face and the mixer.",
           "shot": "img/theme_89mph-tape.png"
-        },
-        {
-          "id": "theme_console",
-          "name": "CONSOLE",
-          "version": 11,
-          "line": "An elbow header and pill lanes on the tape screen, a set list on the PERFORM face.",
-          "shot": "img/theme_console-tape.png"
         }
       ],
       "gestures": [
@@ -810,7 +553,7 @@
           "does": "Picks which installed look draws the tape screen, or off for TE's own.",
           "steps": [
             {
-              "say": "Open settings > PACKS > themes > theme and pick off, 89MPH or CONSOLE.",
+              "say": "Open settings > PACKS > themes > theme and pick off or 89MPH.",
               "why": "On a base with option words (Faust's stock base 54 and later). Only looks whose packs are installed are listed.",
               "shot": "img/themes-setting.png"
             },
@@ -979,357 +722,6 @@
       "section": "tape"
     },
     {
-      "id": "clarinet",
-      "name": "clarinet",
-      "version": 23,
-      "line": "A clarinet synth engine in the engine list: a reed and bore model, an animated face and five sounds. Long notes breathe, slurs change holes.",
-      "shot": "img/clarinet-face.png",
-      "gestures": [
-        {
-          "title": "Pick the clarinet",
-          "does": "Puts the clarinet engine on the current synth sound; T1 shows its face.",
-          "steps": [
-            {
-              "say": "Press synth.",
-              "press": [
-                "synth"
-              ],
-              "shot": "img/clarinet-pick-the-clarinet-1.png"
-            },
-            {
-              "say": "Hold shift and press T1: TE's engine list opens.",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "t1"
-              ],
-              "shot": "img/clarinet-pick-the-clarinet-2.png"
-            },
-            {
-              "say": "Pick clarinet, then the sound swing from TE's sound list: the middle of every knob, a good start.",
-              "shot": "img/clarinet-face.png"
-            }
-          ]
-        },
-        {
-          "title": "Breath and brightness",
-          "does": "Sets how hard you blow and how bright the tube is.",
-          "steps": [
-            {
-              "say": "Turn the 1st knob: BREATH.",
-              "why": "Low is soft and woody, high loud, bright and buzzing.",
-              "turn": [
-                "k1+"
-              ],
-              "shot": "img/clarinet-breath-and-brightness-1.png"
-            },
-            {
-              "say": "Turn the 2nd knob: BRIGHT.",
-              "why": "Dark to bright: up, the tube loses less of its highs; down, the low notes go round and dark.",
-              "turn": [
-                "k2+"
-              ],
-              "shot": "img/clarinet-breath-and-brightness-2.png"
-            }
-          ]
-        },
-        {
-          "title": "Vibrato and reed",
-          "does": "Sets the vibrato that grows into long notes, and how the lips hold the reed.",
-          "steps": [
-            {
-              "say": "Turn the 3rd knob: VIBRATO depth.",
-              "why": "It never starts at the attack: notes under about a third of a second stay straight, then it grows over the next second.",
-              "turn": [
-                "k3+"
-              ],
-              "shot": "img/clarinet-vibrato-and-reed-1.png"
-            },
-            {
-              "say": "Turn the 4th knob: REED.",
-              "why": "The embouchure, how tightly the lips hold the reed: down a loose reed, softer and rounder; up a firm one, edgier.",
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/clarinet-vibrato-and-reed-2.png"
-            }
-          ]
-        },
-        {
-          "title": "Breath noise and vibrato speed (shift)",
-          "does": "The second page: the air in the tone and how fast the vibrato moves.",
-          "steps": [
-            {
-              "say": "Hold shift: the drops show NOISE, VIB RATE, SCOOP, SLURS.",
-              "hold": [
-                "shift"
-              ],
-              "shot": "img/clarinet-shift.png"
-            },
-            {
-              "say": "Hold shift and turn the 1st knob: NOISE. Fully down there is none.",
-              "why": "Breath noise and turbulence; it fades with each note, so nothing hisses between notes.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k1+"
-              ],
-              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-2.png"
-            },
-            {
-              "say": "Hold shift and turn the 2nd knob: VIB RATE, about 4.6 to 6.4 vibrato cycles a second.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k2+"
-              ],
-              "shot": "img/clarinet-breath-noise-and-vibrato-speed-shift-3.png"
-            }
-          ]
-        },
-        {
-          "title": "Scoop and slurs (shift)",
-          "does": "Sets how tongued notes bend in from below, and whether overlapping notes slur.",
-          "steps": [
-            {
-              "say": "Hold shift and turn the 3rd knob: SCOOP.",
-              "why": "How far a tongued note bends up into pitch: lower half up to half a semitone; upper half up to 3 semitones on the first note of a phrase.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k3+"
-              ],
-              "shot": "img/clarinet-scoop-and-slurs-shift-1.png"
-            },
-            {
-              "say": "Hold shift and turn the 4th knob: SLURS, OFF or ON (upper half).",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/clarinet-scoop-and-slurs-shift-2.png"
-            }
-          ]
-        },
-        {
-          "title": "Slurred and tongued notes",
-          "does": "Phrase like a player: overlapping keys slur, detached keys are tongued.",
-          "steps": [
-            {
-              "say": "With SLURS on, hold a key (here C) and press the next (here D): a hole opens and D speaks at once, no glide.",
-              "why": "One voice: the last key wins; let it go and the clarinet goes back to the key still held.",
-              "hold": [
-                "c4"
-              ],
-              "press": [
-                "d4"
-              ]
-            },
-            {
-              "say": "Play keys detached (here C): each note is tongued, with a small scoop up into it.",
-              "press": [
-                "c4"
-              ],
-              "why": "A tongued note starts fresh, like a new bow stroke; a slurred one continues the same breath."
-            },
-            {
-              "say": "Hold a long note: it swells, then the vibrato grows into it. Velocity sets how hard it is blown.",
-              "hold": [
-                "c4"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Five sounds",
-          "does": "ballad, chalumeau, creole, klezmer, swing: from soft and dark to loud and bright.",
-          "steps": [
-            {
-              "say": "Pick one from TE's sound list for the engine.",
-              "why": "ballad is soft; chalumeau is the clarinet's dark, woody low register; creole is New Orleans, round with a late wide vibrato; klezmer loud and bright with a fast vibrato; swing is the all-round one. Change any knob and save as usual.",
-              "shot": "img/clarinet-five-sounds-1.png"
-            }
-          ]
-        }
-      ],
-      "section": "synths & engines"
-    },
-    {
-      "id": "boarder",
-      "name": "boarder",
-      "version": 33,
-      "line": "An organ engine in the engine list. Tonewheels with drawbars, percussion and scanner, two combo-organ modes, twenty sounds.",
-      "shot": "img/boarder-chord.png",
-      "gestures": [
-        {
-          "title": "Pick boarder",
-          "does": "Puts the organ on the current synth sound; T1 shows the organist, who plays what you play.",
-          "steps": [
-            {
-              "say": "Press synth.",
-              "press": [
-                "synth"
-              ],
-              "shot": "img/boarder-pick-boarder-1.png"
-            },
-            {
-              "say": "Hold shift and press T1: TE's engine list opens.",
-              "hold": [
-                "shift"
-              ],
-              "press": [
-                "t1"
-              ],
-              "shot": "img/boarder-pick-boarder-2.png"
-            },
-            {
-              "say": "Pick boarder, then the sound jazz from TE's sound list, and play a chord.",
-              "shot": "img/boarder-chord.png"
-            }
-          ]
-        },
-        {
-          "title": "Drawbars",
-          "does": "Drawbars are an organ's tone controls: nine of them, each adding one pure tone at its own pitch. The numbers (16', 8' ...) are organ pipe lengths: the longer, the lower.",
-          "steps": [
-            {
-              "say": "Turn the 1st knob: LOW, the 16' then the 5 1/3' (00 to 80 to 88).",
-              "why": "Each key sounds nine pure tonewheels, one per drawbar, at nine footages. Each knob walks a fixed path, every step an exact registration.",
-              "turn": [
-                "k1+"
-              ],
-              "shot": "img/boarder-drawbars-1.png"
-            },
-            {
-              "say": "Turn the 2nd knob: MID, the 8', then 2 2/3', then 4'.",
-              "turn": [
-                "k2+"
-              ],
-              "shot": "img/boarder-drawbars-2.png"
-            },
-            {
-              "say": "Turn the 3rd knob: HIGH, the 1 3/5', 1 1/3', 1', then 2'. Up for a brighter, whistling top.",
-              "turn": [
-                "k3+"
-              ],
-              "shot": "img/boarder-drawbars-3.png"
-            }
-          ]
-        },
-        {
-          "title": "Percussion",
-          "does": "Adds a ping at the start of each new phrase.",
-          "steps": [
-            {
-              "say": "Turn the 4th knob: PERC, OFF, 3RD FAST, 2ND FAST, 3RD SLOW, 2ND SLOW, then the same four soft.",
-              "why": "A short, higher ping on the attack, the jazz organ sound: 2ND or 3RD is which overtone pings, FAST or SLOW how quickly it fades. Only a key pressed with no other down gets it, so play detached to hear it on every note.",
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/boarder-stab.png"
-            }
-          ]
-        },
-        {
-          "title": "Click, scanner and drive (shift)",
-          "does": "The organ's character: key click, vibrato or chorus, and preamp drive.",
-          "steps": [
-            {
-              "say": "Hold shift and turn the 1st knob: CLICK, the key click.",
-              "why": "At 0 a key fades in; turned up, its nine contacts close one after the other and bounce.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k1+"
-              ],
-              "shot": "img/boarder-shift.png"
-            },
-            {
-              "say": "Hold shift and turn the 2nd knob: VIB, OFF, V1 to V3, C1 to C3.",
-              "why": "The scanner is the organ's built-in shimmer. V is vibrato, a wavering pitch; C is chorus, which mixes the straight sound back in for a thicker one. 3 is the deepest.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k2+"
-              ],
-              "shot": "img/boarder-click-scanner-and-drive-shift-2.png"
-            },
-            {
-              "say": "Hold shift and turn the 3rd knob: DRIVE, clean at 0, a growl in the middle, overdriven at the top.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k3+"
-              ],
-              "shot": "img/boarder-click-scanner-and-drive-shift-3.png"
-            }
-          ]
-        },
-        {
-          "title": "Leakage",
-          "does": "Adds a faint wheel four octaves away, as worn wiring does.",
-          "steps": [
-            {
-              "say": "Hold shift and turn the 4th knob within its first two thirds: LEAK.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/boarder-leakage-1.png",
-              "why": "Old organs bleed a little of other wheels into each note. A touch makes it sound worn and alive."
-            }
-          ]
-        },
-        {
-          "title": "Combo organ modes",
-          "does": "Turns boarder into a sixties transistor combo organ: COMBO 1 bright and buzzy, COMBO 2 thin and piercing.",
-          "steps": [
-            {
-              "say": "Hold shift and turn the 4th knob past LEAK: MODE C1 (COMBO 1), then C2 (COMBO 2).",
-              "why": "The bright, buzzy portable organ of sixties garage bands. Equal-tempered, no leakage, no percussion, no contact chatter.",
-              "hold": [
-                "shift"
-              ],
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/boarder-combo-organ-modes-1.png"
-            },
-            {
-              "say": "Let shift go and turn the 4th knob: TONE, soft round flute at the left to full reed at the right.",
-              "turn": [
-                "k4+"
-              ],
-              "shot": "img/boarder-combo.png"
-            }
-          ]
-        },
-        {
-          "title": "Twenty sounds",
-          "does": "Fifteen tonewheel registrations and five combo sounds (combo, fire, sixties, garage, surf).",
-          "steps": [
-            {
-              "say": "Pick one from TE's sound list for the engine.",
-              "why": "Made to play into a rotary effect: put the ROTARY wagon after it for the spinning-speaker sound.",
-              "shot": "img/boarder-twenty-sounds-1.png"
-            }
-          ]
-        }
-      ],
-      "section": "synths & engines"
-    },
-    {
       "id": "tune",
       "name": "TUNE",
       "version": 30,
@@ -1338,7 +730,7 @@
       "gestures": [
         {
           "title": "Open the TUNE page",
-          "does": "TUNE corrects the live input (mic, line in, USB) to a key or to CHERD's chord, on its own page.",
+          "does": "TUNE corrects the live input (mic, line in, USB) to a key, on its own page.",
           "steps": [
             {
               "say": "On a screen other than tape (here synth), hold shift and press HELP.",
@@ -1403,7 +795,7 @@
           "steps": [
             {
               "say": "Click the 3rd knob: SNAP steps AUTO, SCALE, KEY.",
-              "why": "AUTO follows CHERD's sounding chord, else its scale; SCALE is CHERD's scale; KEY is the page's own key. The bottom line shows the result.",
+              "why": "Pick KEY to use the key you set. AUTO and SCALE read a chord pack that is no longer offered; without it every semitone counts. The bottom line shows the result.",
               "press": [
                 "k3"
               ],
@@ -1500,32 +892,11 @@
           "shot": "img/vu_lcd-look.png"
         },
         {
-          "id": "vu_console",
-          "name": "CONSOLE",
-          "version": 4,
-          "line": "A retro sci-fi computer panel: elbow frame, colour blocks, pill bars, a radar sweep, scrolling hex, readouts.",
-          "shot": "img/vu_console-look.png"
-        },
-        {
           "id": "vu_meter",
           "name": "VU",
           "version": 4,
           "line": "A pair of needle meters with PEAK lamps.",
           "shot": "img/vu_meter-look.png"
-        },
-        {
-          "id": "vu_bella",
-          "name": "BELLA",
-          "version": 10,
-          "line": "MARY BELLE the cow on a 90s car stereo's LED panel, dancing on the tempo over a neon floor of the bands.",
-          "shot": "img/vu_bella-look.png"
-        },
-        {
-          "id": "vu_andy",
-          "name": "ANDY",
-          "version": 8,
-          "line": "An orange tabby in a red 26 jersey who does the Griddy on an LED pitch, plops when it goes quiet and MEOWs.",
-          "shot": "img/vu_andy-look.png"
         },
         {
           "id": "vu_goodtimes",
